@@ -1,1 +1,116 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "dampa-tiger-reserve",
+    "name": "Dampa Tiger Reserve",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Largest wildlife sanctuary and Project Tiger reserve in Mizoram, covering about 500-545 sq km of tropical forests in western Mamit district near the Bangladesh border, home to tigers, elephants, gibbons and rich birdlife.",
+    "coordinates": {
+      "lat": 23.567,
+      "lon": 92.367
+    },
+    "tags": ["tiger-reserve", "wildlife", "project-tiger", "forest", "biodiversity"],
+    "facts": [
+      "Notified as sanctuary in 1985, tiger reserve in 1994.",
+      "Core area around 500-545 sq km; HQ at West Phaileng.",
+      "Supports clouded leopard, hoolock gibbon, hornbills.",
+      "About 127 km from Aizawl; best visited Oct-Apr.",
+      "Sources: forest.mizoram.gov.in, Wikipedia, mamit.nic.in."
+    ]
+  },
+  {
+    "id": "pukzing-puk",
+    "name": "Pukzing Puk (Pukzing Cave)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Largest cave in Mizoram near Pukzing village, with a wide entrance and passages, associated with local legend of being carved by a strong man named Mualzavata using a hairpin.",
+    "coordinates": {
+      "lat": 23.35,
+      "lon": 92.4333
+    },
+    "tags": ["cave", "nature", "adventure", "folklore", "offbeat"],
+    "facts": [
+      "About 25 m wide entrance; considered biggest in state.",
+      "Located near Pukzing village in West Phaileng area.",
+      "Popular for adventure and local folklore.",
+      "Approx 140 km from Aizawl.",
+      "Sources: tourism.mizoram.gov.in, Grotto Map, local reports."
+    ]
+  },
+  {
+    "id": "reiek-tlang",
+    "name": "Reiek Tlang",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Scenic mountain ridge and tourist spot at about 1548 m elevation in Reiek village, Mamit district, offering panoramic views of Aizawl and surrounding valleys, with a traditional Mizo heritage village.",
+    "coordinates": {
+      "lat": 23.65,
+      "lon": 92.55
+    },
+    "tags": ["hill", "viewpoint", "heritage-village", "nature", "trek"],
+    "facts": [
+      "About 29-35 km west of Aizawl.",
+      "Features recreated Mizo chieftain’s house and Zawlbuk.",
+      "Venue for annual Anthurium Festival.",
+      "On clear days, plains of Bangladesh visible.",
+      "Sources: mamit.nic.in, tourism.mizoram.gov.in."
+    ]
+  },
+  {
+    "id": "mamit-town",
+    "name": "Mamit Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "District headquarters of Mamit in western Mizoram, known as the Orange Garden of Mizoram for citrus cultivation, a quiet base for exploring Dampa Tiger Reserve and river valleys.",
+    "coordinates": {
+      "lat": 23.93,
+      "lon": 92.48
+    },
+    "tags": ["district-hq", "orange-garden", "gateway", "hill-town"],
+    "facts": [
+      "Headquarters of Mamit district; elevation around 700-900 m.",
+      "Famous for Mizo oranges and hatkora.",
+      "About 100-112 km from Aizawl via winding roads.",
+      "Base for Dampa TR (40 km) and nearby villages.",
+      "Sources: Wikipedia, official district site."
+    ]
+  },
+  {
+    "id": "west-phaileng",
+    "name": "West Phaileng",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Census town and important administrative center in western Mamit district, gateway near Dampa Tiger Reserve with forest offices and access to fringe villages.",
+    "coordinates": {
+      "lat": 23.744,
+      "lon": 92.384
+    },
+    "tags": ["town", "gateway", "administrative", "forest"],
+    "facts": [
+      "Key settlement for Dampa Tiger Reserve administration.",
+      "Population over 6,000 as per 2011 census.",
+      "Located about 20-25 km from Mamit town.",
+      "Host to forest range offices and rural development.",
+      "Sources: Wikipedia, district official."
+    ]
+  },
+  {
+    "id": "rengdil-puk",
+    "name": "Rengdil Puk (Reng Puk)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Natural limestone cave near Rengdil village in Mamit district, associated with local history and folklore, offering adventure caving amid forests near the Tripura border.",
+    "coordinates": {
+      "lat": 24.05,
+      "lon": 92.35
+    },
+    "tags": ["cave", "nature", "adventure", "folklore", "offbeat"],
+    "facts": [
+      "Located in Rengdil village, Zawlnuam block.",
+      "Listed among places of interest for adventure tourism.",
+      "Nearby Rengdil Lake adds scenic value.",
+      "Accessible via local guides from Mamit or Zawlnuam.",
+      "Sources: tourism.mizoram.gov.in, local village reports."
+    ]
+  }
+]
