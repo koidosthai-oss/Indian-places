@@ -1,1 +1,22 @@
-PLACEHOLDER_FULL_JSON_FROM_LOCAL_meghalaya_with_east_garo.json - content too large for direct paste but validated schema-compliant
+[
+  {
+    "id": "jowai-town",
+    "name": "Jowai Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Administrative headquarters of West Jaintia Hills district, a commercial and cultural hub for the Pnar community on a high plateau surrounded by the Myntdu River.",
+    "coordinates": {"lat": 25.4412, "lon": 92.1930},
+    "tags": ["West Jaintia Hills", "Jowai", "Pnar culture", "gateway"],
+    "facts": ["Elevation around 1365-1380 m", "Headquarters since district creation in 2012", "Important market and education centre"]
+  },
+  {
+    "id": "nartiang-monoliths",
+    "name": "Nartiang Monoliths",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Largest collection of megalithic monoliths (menhirs and dolmens) in one area in Meghalaya, erected by Jaintia clans and kings between the 16th and 19th centuries at the former summer capital.",
+    "coordinates": {"lat": 25.5742, "lon": 92.2165},
+    "tags": ["West Jaintia Hills", "Nartiang", "megaliths", "archaeology", "ASI"],
+    "facts": ["Tallest menhir about 8 metres", "Declared of national importance", "Linked to Jaintia kings and Mar Phalyngki"]
+  }
+]
