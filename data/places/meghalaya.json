@@ -1,1 +1,115 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "jowai-town",
+    "name": "Jowai Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Administrative headquarters of West Jaintia Hills district, a commercial and cultural hub for the Pnar community on a high plateau surrounded by the Myntdu River.",
+    "coordinates": {"lat": 25.4412, "lon": 92.1930},
+    "tags": ["West Jaintia Hills", "Jowai", "Pnar culture", "gateway"],
+    "facts": ["Elevation around 1365-1380 m", "Headquarters since district creation in 2012", "Important market and education centre"]
+  },
+  {
+    "id": "nartiang-monoliths",
+    "name": "Nartiang Monoliths",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Largest collection of megalithic monoliths (menhirs and dolmens) in one area in Meghalaya, erected by Jaintia clans and kings between the 16th and 19th centuries at the former summer capital.",
+    "coordinates": {"lat": 25.5742, "lon": 92.2165},
+    "tags": ["West Jaintia Hills", "Nartiang", "megaliths", "archaeology", "ASI"],
+    "facts": ["Tallest menhir about 8 metres", "Declared of national importance", "Linked to Jaintia kings and Mar Phalyngki"]
+  },
+  {
+    "id": "nartiang-durga-temple",
+    "name": "Nartiang Durga Temple",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Approximately 600-year-old temple in Nartiang village, one of the 51 Shakti Peethas, reflecting unique blend of Hindu and local Jaintia traditions.",
+    "tags": ["West Jaintia Hills", "Nartiang", "Shakti Peeth", "Durga", "syncretic"],
+    "facts": ["One of 51 Shakta pithas", "Managed with local priestly traditions", "Near the monolith garden"]
+  },
+  {
+    "id": "thadlaskein-lake",
+    "name": "Thadlaskein Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Historic man-made lake near Mukhla on NH6, created according to legend by Sajar Nangli and followers; popular for picnics and boating.",
+    "coordinates": {"lat": 25.4970, "lon": 92.1730},
+    "tags": ["West Jaintia Hills", "lake", "folklore", "picnic"],
+    "facts": ["Also known as Pung Sajar Nangli", "On National Highway 6", "About 13-15 km from Jowai"]
+  },
+  {
+    "id": "tyrshi-falls",
+    "name": "Tyrshi Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Multi-tiered waterfall near Jowai on the Shillong-Jowai road, cascading over rocks with views of terraced paddy fields in the Pynthor Nein valley.",
+    "coordinates": {"lat": 25.4851, "lon": 92.1724},
+    "tags": ["West Jaintia Hills", "waterfall", "Jowai", "accessible"],
+    "facts": ["About 5-8 km from Jowai", "Often compared to Elephant Falls", "Short walk from highway"]
+  },
+  {
+    "id": "krang-suri-falls",
+    "name": "Krang Suri Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Iconic turquoise-blue waterfall in Amlarem subdivision, cascading into a clear pool amid limestone cliffs and forest; popular for swimming and photography.",
+    "coordinates": {"lat": 25.2874, "lon": 92.1254},
+    "tags": ["West Jaintia Hills", "Amlarem", "waterfall", "turquoise", "swimming"],
+    "facts": ["About 30 km from Jowai", "Entry fee applies", "Life jackets available for swimming"]
+  },
+  {
+    "id": "syntu-ksiar",
+    "name": "Syntu Ksiar",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic riverside area on the Myntdu River near Jowai meaning 'golden flower', with suspension bridge, picnic spots, and historical link to freedom fighter U Kiang Nangbah.",
+    "tags": ["West Jaintia Hills", "Myntdu River", "picnic", "heritage-linked"],
+    "facts": ["Site associated with Kiang Nangbah", "Suspension bridge present", "Popular local picnic spot"]
+  },
+  {
+    "id": "ialong-park",
+    "name": "Ialong Park",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Ecological park about 8 km from Jowai featuring sacred grove and panoramic views over the Pynthorwah Valley and Myntdu River.",
+    "tags": ["West Jaintia Hills", "eco-park", "sacred grove", "viewpoint"],
+    "facts": ["Overlooks Pynthorwah Valley", "Developed under DRDA tourism project", "Includes walking paths and facilities"]
+  },
+  {
+    "id": "thlu-muwi",
+    "name": "Thlu Muwi Stone Bridge",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Historic megalithic stone bridge built of large granite slabs over the Muwi stream, constructed for the Jaintia kings' travel between Jaintiapur and Nartiang; adjacent waterfall.",
+    "tags": ["West Jaintia Hills", "stone bridge", "megalithic", "Amlarem"],
+    "facts": ["About 15-16 km from Jowai on Dawki road", "Built by Mar Phalyngki and others", "Beside Muwi Waterfalls"]
+  },
+  {
+    "id": "phe-phe-falls",
+    "name": "Phe Phe Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Two-tiered secluded waterfall with turquoise plunge pool, requiring a moderate trek; known locally as a paradise-like spot near Paradise Adventure Camp.",
+    "tags": ["West Jaintia Hills", "waterfall", "offbeat", "trek", "Amlarem"],
+    "facts": ["Name means paradise in local dialect", "Near Muvi river", "Less crowded alternative to main falls"]
+  },
+  {
+    "id": "umngot-river-dawki",
+    "name": "Umngot River at Dawki and Shnongpdeng",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Crystal-clear Umngot River at the India-Bangladesh border town of Dawki, famous for transparent waters where boats appear to float, with boating, suspension bridge and camping at Shnongpdeng.",
+    "coordinates": {"lat": 25.1833, "lon": 92.0167},
+    "tags": ["West Jaintia Hills", "Dawki", "Umngot River", "border", "boating", "clear water"],
+    "facts": ["One of India's cleanest rivers", "Dawki Bridge built 1932", "Popular for transparent water photography"]
+  },
+  {
+    "id": "shangpung-fish-reservoir",
+    "name": "Shangpung Fish Reservoir",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic fish reservoir near Shangpung offering peaceful waterside views and local recreation in the hills.",
+    "tags": ["West Jaintia Hills", "reservoir", "Shangpung", "nature"]
+  }
+]
