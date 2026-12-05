@@ -18,5 +18,85 @@
     "coordinates": {"lat": 25.5742, "lon": 92.2165},
     "tags": ["West Jaintia Hills", "Nartiang", "megaliths", "archaeology", "ASI"],
     "facts": ["Tallest menhir about 8 metres", "Declared of national importance", "Linked to Jaintia kings and Mar Phalyngki"]
+  },
+  {
+    "id": "mairang-town-eastern-west-khasi-hills",
+    "name": "Mairang Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "District headquarters of Eastern West Khasi Hills (formed 2021 from West Khasi Hills), a hill town on the Shillong-Nongstoin highway at about 1564 m elevation, serving as gateway to Mawthadraishan Peak, Kyllang Rock and local heritage sites.",
+    "coordinates": {"lat": 25.56186, "lon": 91.63492},
+    "tags": ["headquarters", "gateway", "hill-town", "khasi"],
+    "facts": ["HQ since district creation on 10 November 2021", "About 40 km from Shillong on NH-106", "Elevation 1,564 m", "Population around 11,500 (2001 census base)"]
+  },
+  {
+    "id": "mawthadraishan-peak-eastern-west-khasi-hills",
+    "name": "Mawthadraishan Peak",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Highest point in the district at 1,924.5 m, part of the Mawthadraishan Range running east-west. Offers panoramic views of Khasi and Garo Hills, Assam plains and distant Bangladesh on clear days; features natural fish ponds on the summit.",
+    "coordinates": {"lat": 25.5402225, "lon": 91.449449},
+    "tags": ["peak", "viewpoint", "trekking", "nature", "highest"],
+    "facts": ["Elevation 1,924.5 m (6,314 ft)", "Located midway between Mairang and Nongstoin", "Official tourist place of the district", "Short trek from road access"]
+  },
+  {
+    "id": "markham-remkhla-valley-eastern-west-khasi-hills",
+    "name": "Markham and Remkhla Valley",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Rolling hills and valleys locally known as Laitmurok viewpoint, situated in Markham and Mawkyllei villages. Known for misty mornings, green meadows, grazing lands and tranquil rural landscapes near the South West Khasi Hills border.",
+    "coordinates": {"lat": 25.4628122, "lon": 91.5454803},
+    "tags": ["valley", "viewpoint", "meadows", "offbeat", "scenic"],
+    "facts": ["Official tourist place", "Also called Laitmurok viewpoint", "Rolling green hills ideal for photography and nature walks", "Near Markham and Mawkyllei villages"]
+  },
+  {
+    "id": "tirot-sing-ecological-park-eastern-west-khasi-hills",
+    "name": "Tirot Sing Ecological Park",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Park at Mairangbah village featuring a colonial-era pine tree, statue of freedom fighter U Tirot Sing Syiem, children's play area and views of sunrise/sunset over Mairang Town. Commemorates local history of the Anglo-Khasi War.",
+    "coordinates": {"lat": 25.5698338, "lon": 91.6377431},
+    "tags": ["heritage", "park", "tirot-sing", "freedom-fighter", "ecological"],
+    "facts": ["Named after Khasi chief U Tirot Sing who fought British (1829-1833)", "Old pine tree dates to colonial period", "Official tourist place", "Offers views of Mairang Town"]
+  },
+  {
+    "id": "ka-phan-nonglait-falls-eastern-west-khasi-hills",
+    "name": "Ka Phan Nonglait Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Serene waterfall named after an unsung warrior who fought against the British, surrounded by lush green forests. A peaceful spot for nature lovers in the district.",
+    "coordinates": {"lat": 25.6145664, "lon": 91.6144092},
+    "tags": ["waterfall", "nature", "heritage", "offbeat"],
+    "facts": ["Named after historical warrior", "Official tourist place", "Surrounded by dense forest", "Accessible via intermediate roads from NH-44E"]
+  },
+  {
+    "id": "kyllang-rock-eastern-west-khasi-hills",
+    "name": "Kyllang Rock",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Massive dome-shaped granite monolith (Lum Kyllang) rising prominently near Mairang, surrounded by pine forests and rare white rhododendrons. Popular for short climbs offering 360-degree views; steeped in Khasi folklore about a legendary battle with Symper Rock.",
+    "coordinates": {"lat": 25.6034705, "lon": 91.5582653},
+    "tags": ["rock", "monolith", "viewpoint", "folklore", "trekking"],
+    "facts": ["About 10-11 km from Mairang", "Elevation around 1,650 m", "Giant grey granite dome", "Featured on Meghalaya Tourism site", "Rare white rhododendrons at base"]
+  },
+  {
+    "id": "kynshi-river-eastern-west-khasi-hills",
+    "name": "Kynshi River",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Major river coursing through the district with rapids, waterfalls and stunning riverine terrain. Silver reeds enhance its beauty in season; important for the region's hydrology and scenic tourism.",
+    "coordinates": {"lat": 25.52, "lon": 91.45},
+    "tags": ["river", "rapids", "nature", "scenic"],
+    "facts": ["Key river of the district with tributaries", "Features mightiest rapids and waterfalls", "Mentioned in official district tourism", "Coordinates approximate for central section"]
+  },
+  {
+    "id": "sacred-groves-lawbyrtun-eastern-west-khasi-hills",
+    "name": "Sacred Groves of Lawbyrtun and Peinlang",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Traditional sacred forests (law kyntang) protected by Khasi communities, including the largest at Lawbyrtun-Mawkyllei (~42 ha) and others at Peinlang, Mawlong and Mawnai. Home to rare, threatened and endemic plant and animal species.",
+    "coordinates": {"lat": 25.50, "lon": 91.55},
+    "tags": ["sacred-grove", "biodiversity", "spiritual", "conservation", "khasi"],
+    "facts": ["Lawbyrtun-Mawkyllei is the largest (~42 hectares)", "Protected by traditional religious sanction", "Official mention in district tourism", "Coordinates approximate for Lawbyrtun area"]
   }
 ]
