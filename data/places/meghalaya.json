@@ -1,1 +1,12 @@
-PLACEHOLDER_LARGE_CONTENT_WILL_BE_REPLACED
+[
+  {
+    "id": "khliehriat-town-east-jaintia-meghalaya",
+    "name": "Khliehriat Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "District headquarters of East Jaintia Hills, a commercial and administrative hub formed in 2012 after the split of Jaintia Hills. Gateway to caves, waterfalls and clean villages in the eastern hills.",
+    "coordinates": {"lat": 25.359, "lon": 92.367},
+    "tags": ["headquarters", "gateway", "jaintia"],
+    "facts": ["HQ of East Jaintia Hills since 2012", "Elevation around 1100-1160 m", "Serves as base for exploring Moopun, Krem Liat Prah and nearby villages"]
+  }
+]
