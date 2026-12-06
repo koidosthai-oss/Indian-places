@@ -1,1 +1,3301 @@
-PLACEHOLDER - full updated content with Saitual (9 places) and prior districts (~166 total) prepared locally at artifacts/mizoram_updated_with_saitual.json. Replace with real JSON in next step.
+[
+  {
+    "id": "phawngpui-national-park-lawngtlai",
+    "name": "Phawngpui National Park (Blue Mountain)",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Phawngpui National Park, also known as Blue Mountain National Park, is one of two national parks in Mizoram, centered on the state's highest peak Phawngpui (2157 m) near the Myanmar border, known for its blue appearance from clouds, rhododendrons, orchids, and rich birdlife including Blyth\u2019s tragopan.",
+    "coordinates": {
+      "lat": 22.65,
+      "lon": 93.03
+    },
+    "tags": [
+      "wildlife",
+      "national-park",
+      "blue-mountain",
+      "highest-peak",
+      "lawngtlai",
+      "trekking"
+    ],
+    "facts": [
+      "Highest peak in Mizoram at 2157 meters.",
+      "Established in 1992, covers about 50 sq km.",
+      "Best visited October to March; access via Sangau.",
+      "Home to rare birds and mammals like hoolock gibbon."
+    ]
+  },
+  {
+    "id": "ngengpui-wildlife-sanctuary-lawngtlai",
+    "name": "Ngengpui Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Ngengpui Wildlife Sanctuary is a 110 sq km protected area in southern Mizoram near the Bangladesh and Myanmar borders, featuring dense subtropical forests along the Ngengpui River, home to elephants, gaur, clouded leopards, and diverse primates.",
+    "coordinates": {
+      "lat": 22.43083,
+      "lon": 92.77472
+    },
+    "tags": [
+      "wildlife",
+      "sanctuary",
+      "ngengpui",
+      "lawngtlai",
+      "biodiversity"
+    ],
+    "facts": [
+      "Established in 1991, area 110 sq km.",
+      "Elevation ranges from about 120 to 1200 m.",
+      "Located about 40-45 km southwest of Lawngtlai town.",
+      "Supports elephants, gaur, and various primates."
+    ]
+  },
+  {
+    "id": "lawngtlai-town",
+    "name": "Lawngtlai Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Lawngtlai is the administrative headquarters of Lawngtlai district in southern Mizoram, founded in 1880 by Lai chief Haihmunga Hlawncheu, serving as a gateway to the district's wildlife sanctuaries and natural attractions, with a significant Lai population.",
+    "coordinates": {
+      "lat": 22.532,
+      "lon": 92.899
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "lawngtlai",
+      "gateway",
+      "lai"
+    ],
+    "facts": [
+      "District HQ and Lai Autonomous District Council seat.",
+      "Population around 20,800 (2011).",
+      "Named after seizing a boat on the Kaladan River.",
+      "About 296 km south of Aizawl by road."
+    ]
+  },
+  {
+    "id": "castle-of-bawinu-beino-lawngtlai",
+    "name": "Castle of Bawinu (Castle of Beino)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "The Castle of Bawinu, also called Castle of Beino, is a striking natural rock formation along the Kaladan (Chhimtuipui/Kolodyne) River, with towering 8-10 meter sedimentary rock structures resembling a fortress or grand canyon, surrounded by local folklore of being cursed.",
+    "coordinates": {
+      "lat": 22.3087,
+      "lon": 92.8233
+    },
+    "tags": [
+      "nature",
+      "rock-formation",
+      "kaladan",
+      "offbeat",
+      "lawngtlai",
+      "geology"
+    ],
+    "facts": [
+      "Natural geological marvel resembling a castle.",
+      "Located near Hruitezawl village along the river.",
+      "Best visited in dry season; monsoon access difficult.",
+      "Known locally with folklore about river spirits."
+    ]
+  },
+  {
+    "id": "paithar-tlang-lawngtlai",
+    "name": "Paithar Tlang",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Paithar Tlang is a scenic hill and viewpoint in Paithar village, Lawngtlai district, offering panoramic views of the surrounding Mizo hills and valleys, often with sea of clouds in winter, popular for adventure and photography.",
+    "coordinates": {
+      "lat": 22.45,
+      "lon": 92.85
+    },
+    "tags": [
+      "nature",
+      "viewpoint",
+      "hill",
+      "paithar",
+      "lawngtlai",
+      "adventure"
+    ],
+    "facts": [
+      "Listed in official Mizoram tourism places of interest for Lawngtlai.",
+      "Offers panoramic views of hills and rivers.",
+      "Accessible from Lawngtlai town.",
+      "Coordinates approximate; exact summit TBD."
+    ]
+  },
+  {
+    "id": "tialpari-puk-lawngtlai",
+    "name": "Tialpari Puk",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Tialpari Puk is an adventure and nature spot near Sangau in Lawngtlai district, listed among official tourist attractions, suitable for exploration in the hilly terrain near Phawngpui.",
+    "coordinates": {
+      "lat": 22.6,
+      "lon": 93.0
+    },
+    "tags": [
+      "nature",
+      "adventure",
+      "cave",
+      "sangau",
+      "lawngtlai"
+    ],
+    "facts": [
+      "Official tourist attraction in Lawngtlai district.",
+      "Near Sangau, gateway to Phawngpui.",
+      "Adventure tourism site.",
+      "Coordinates approximate based on nearby areas."
+    ]
+  },
+  {
+    "id": "champhai-town-mizoram",
+    "name": "Champhai Town",
+    "state": "Mizoram",
+    "category": "hill-station",
+    "description": "Border town and district headquarters known as the Rice Bowl of Mizoram, set amid terraced paddy fields and hills near the India-Myanmar border at about 1,678 m elevation.",
+    "coordinates": {
+      "lat": 23.47444,
+      "lon": 93.32556
+    },
+    "tags": [
+      "hill-station",
+      "border",
+      "rice-valley",
+      "gateway"
+    ],
+    "facts": [
+      "Third largest town in Mizoram; elevation about 1678 m.",
+      "Known for wet rice cultivation and grape vineyards.",
+      "Important trade corridor with Myanmar via Zokhawthar.",
+      "Base for exploring Rih Dil viewpoint and Murlen NP.",
+      "Sources: Wikipedia, official district site."
+    ]
+  },
+  {
+    "id": "murlen-national-park-mizoram",
+    "name": "Murlen National Park",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "National park covering about 100-200 km\u00b2 of subtropical evergreen and semi-montane forests near the Myanmar border, home to hoolock gibbon, black bear and rich birdlife.",
+    "coordinates": {
+      "lat": 23.61694,
+      "lon": 93.3
+    },
+    "tags": [
+      "wildlife",
+      "national-park",
+      "biodiversity",
+      "trek"
+    ],
+    "facts": [
+      "Established 1991; altitude 400-1850 m.",
+      "One of the least-visited NPs; dense forest with limited sunlight penetration.",
+      "Important for Mrs. Hume\u2019s Pheasant and other threatened species.",
+      "About 245 km east of Aizawl via Champhai.",
+      "Sources: Wikipedia, official notifications."
+    ]
+  },
+  {
+    "id": "kawtchhuah-ropui-vangchhia",
+    "name": "Kawtchhuah Ropui (Vangchhia Monoliths)",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mizoram\u2019s first ASI-protected archaeological site near Vangchhia village featuring about 170-171 engraved menhirs with human, animal and floral motifs, plus necropolis and caves.",
+    "coordinates": {
+      "lat": 23.2967,
+      "lon": 93.3776
+    },
+    "tags": [
+      "heritage",
+      "archaeology",
+      "menhirs",
+      "asi-protected"
+    ],
+    "facts": [
+      "Declared Monument of National Importance in 2012.",
+      "Menhirs up to 15 ft with embossed figures; possible earlier Neolithic occupation.",
+      "Located close to Myanmar border; also known as Lost City of Vangchhia.",
+      "Includes rock shelters and water pavilion remnants.",
+      "Sources: Wikipedia, ASI Guwahati Circle."
+    ]
+  },
+  {
+    "id": "rih-dil-viewpoint-champhai",
+    "name": "Rih Dil Viewpoint",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Viewpoint overlooking the legendary heart-shaped Rih Dil lake in Myanmar, sacred in Mizo folklore as the passage for souls to the afterlife; accessible from Indian side with permission.",
+    "coordinates": {
+      "lat": 23.45,
+      "lon": 93.35
+    },
+    "tags": [
+      "nature",
+      "spiritual",
+      "border",
+      "viewpoint",
+      "folklore"
+    ],
+    "facts": [
+      "Lake is about 1 km long, 70 m wide; no external inflow yet always clear.",
+      "About 22-27 km from Champhai; requires DC permission for closer views.",
+      "Central to traditional Mizo animist beliefs.",
+      "Best on clear days for views into Myanmar.",
+      "Sources: champhai.nic.in, tourism guides."
+    ]
+  },
+  {
+    "id": "mura-puk-zote",
+    "name": "Mura Puk Caves",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Series of six caves in Zote village, about 10 km from Champhai, traditionally used as hideouts from a legendary giant eagle; adventure and historical interest.",
+    "coordinates": {
+      "lat": 23.48,
+      "lon": 93.32
+    },
+    "tags": [
+      "offbeat",
+      "caves",
+      "adventure",
+      "legend"
+    ],
+    "facts": [
+      "Legend of villagers hiding from Mura the eagle.",
+      "Located in Zote village near Champhai.",
+      "Popular for local adventure tourism.",
+      "Sources: official district places-of-interest."
+    ]
+  },
+  {
+    "id": "lianchhiari-lunglen-tlang",
+    "name": "Lianchhiari Lunglen Tlang",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Rocky ledge on a high cliff associated with the legendary love story of Lianchhiari; a scenic heritage viewpoint near Duntlang or Champhai area.",
+    "coordinates": {
+      "lat": 23.4,
+      "lon": 93.3
+    },
+    "tags": [
+      "heritage",
+      "viewpoint",
+      "legend",
+      "cliff"
+    ],
+    "facts": [
+      "Named after the tragic love tale of Lianchhiari.",
+      "Offers panoramic views.",
+      "Listed among official tourist attractions in Champhai district.",
+      "Sources: tourism.mizoram.gov.in."
+    ]
+  },
+  {
+    "id": "fiara-tui-vaphai",
+    "name": "Fiara Tui",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Beautiful natural spring near Vaphai village, sourced from Tan Tlang mountain, about 65 km from Champhai; scenic nature spot.",
+    "coordinates": {
+      "lat": 23.35,
+      "lon": 93.4
+    },
+    "tags": [
+      "nature",
+      "spring",
+      "offbeat"
+    ],
+    "facts": [
+      "Source in Tan Tlang Mountain.",
+      "Approximately 65 km from Champhai.",
+      "Heritage and nature interest.",
+      "Sources: district tourism lists."
+    ]
+  },
+  {
+    "id": "hla-kungpui-mual-khawbung",
+    "name": "Hla Kungpui Mual",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Monument commemorating Mizo classical composers, established in 1986 at the southern edge of Khawbung village near Champhai; cultural heritage site.",
+    "coordinates": {
+      "lat": 23.3,
+      "lon": 93.25
+    },
+    "tags": [
+      "heritage",
+      "culture",
+      "monument",
+      "music"
+    ],
+    "facts": [
+      "Set up in 1986 to honour Mizo classical composers.",
+      "Located near Khawbung village.",
+      "Translates to \u2018place of inspiration\u2019.",
+      "Sources: tourism guides and official lists."
+    ]
+  },
+  {
+    "id": "kungawrhi-puk-farkawn",
+    "name": "Kungawrhi Puk",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Deep and wide cave or gaping hole on a hillside near Farkawn village, traditionally believed to be the entrance to an underground spirit village.",
+    "coordinates": {
+      "lat": 23.25,
+      "lon": 93.4
+    },
+    "tags": [
+      "offbeat",
+      "cave",
+      "folklore",
+      "heritage"
+    ],
+    "facts": [
+      "Day excursion from Champhai to Farkawn.",
+      "Associated with local spirit legends.",
+      "Listed on official district places of interest.",
+      "Sources: champhai.nic.in."
+    ]
+  },
+  {
+    "id": "lamsial-puk-farkawn",
+    "name": "Lamsial Puk",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Cave near Farkawn village where a large heap of skeletons was found, linked to a historical inter-village conflict.",
+    "coordinates": {
+      "lat": 23.26,
+      "lon": 93.39
+    },
+    "tags": [
+      "heritage",
+      "cave",
+      "history",
+      "offbeat"
+    ],
+    "facts": [
+      "Skeletons from ancient fight between neighboring villages.",
+      "Near Farkawn in Champhai district.",
+      "Adventure and historical interest.",
+      "Sources: official tourism lists."
+    ]
+  },
+  {
+    "id": "thasiama-seno-neihna",
+    "name": "Thasiama Seno Neihna",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Plateau on a rugged hillock near Vaphai village associated with Mizo legend of a fairy\u2019s gift; offers spectacular views after a climb.",
+    "coordinates": {
+      "lat": 23.32,
+      "lon": 93.42
+    },
+    "tags": [
+      "nature",
+      "viewpoint",
+      "legend",
+      "trek"
+    ],
+    "facts": [
+      "About 86 km from Champhai near Vaphai.",
+      "Linked to folk tale of herdsman and fairy.",
+      "Scenic plateau with sheer sides.",
+      "Sources: tourism guides and official lists."
+    ]
+  },
+  {
+    "id": "zokhawthar-border-town",
+    "name": "Zokhawthar",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Border township on the Indo-Myanmar frontier, gateway for trade and views into Myanmar; about 27 km from Champhai.",
+    "coordinates": {
+      "lat": 23.45,
+      "lon": 93.4
+    },
+    "tags": [
+      "offbeat",
+      "border",
+      "trade",
+      "viewpoint"
+    ],
+    "facts": [
+      "Important Indo-Myanmar trade point.",
+      "Offers views of Myanmar hills.",
+      "Requires coordination for full border access.",
+      "Sources: tourism.mizoram.gov.in, district sites."
+    ]
+  },
+  {
+    "id": "aizawl-mizoram",
+    "name": "Aizawl",
+    "state": "Mizoram",
+    "category": "hill-station",
+    "description": "Aizawl is a capital of Mizoram, India.",
+    "coordinates": {
+      "lat": 23.73333,
+      "lon": 92.71667
+    },
+    "tags": [
+      "hill-station",
+      "museum"
+    ],
+    "facts": [
+      "Stands at about 1,132 m elevation",
+      "Covers about 457 km\u00b2",
+      "Lies in Aizawl district, Mizoram"
+    ]
+  },
+  {
+    "id": "aizwal-mosque-mizoram",
+    "name": "Aizwal Mosque",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Aizwal Mosque is a mosque in Mizoram, India.",
+    "coordinates": {
+      "lat": 23.73124,
+      "lon": 92.71732
+    },
+    "tags": [
+      "mosque"
+    ],
+    "facts": [
+      "Dates from 1909",
+      "Part of list of mosques in Mizoram",
+      "Lies in Aizawl, Mizoram"
+    ]
+  },
+  {
+    "id": "barak-river-mizoram",
+    "name": "Barak River",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Barak River is a river in India.",
+    "coordinates": {
+      "lat": 24.87611,
+      "lon": 92.48917
+    },
+    "facts": [
+      "Known as a nature destination in Mizoram"
+    ]
+  },
+  {
+    "id": "bawrhsap-office-mizoram",
+    "name": "Bawrhsap Office",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Bawrhsap Office is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "blue-mountain-mizoram",
+    "name": "Blue Mountain",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Blue Mountain is a mountain in Mizoram, India.",
+    "facts": [
+      "Listed in geographic records as a mountain in Mizoram",
+      "Mapped elevation is about 2,143 m",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "mountain"
+    ],
+    "coordinates": {
+      "lat": 22.63166,
+      "lon": 93.03908
+    }
+  },
+  {
+    "id": "buizova-zaina-sunhlu-kung-mizoram",
+    "name": "Buizova Zaina Sunhlu Kung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Buizova Zaina Sunhlu Kung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "capt-t-h-lewin-lungphun-mizoram",
+    "name": "Capt. T.H. Lewin Lungphun",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Capt. T.H. Lewin Lungphun is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "chawngvungi-thlan-mizoram",
+    "name": "Chawngvungi thlan",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Chawngvungi thlan is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "chhura-chi-rawt-lung-mizoram",
+    "name": "Chhura Chi Rawt Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Chhura Chi Rawt Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "chhura-farep-mizoram",
+    "name": "Chhura farep",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Chhura farep is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "chhura-leh-na-a-vawk-mizoram",
+    "name": "Chhura leh Na-a Vawk",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Chhura leh Na-a Vawk is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "dampa-tiger-reserve-mizoram",
+    "name": "Dampa Tiger Reserve",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Dampa Tiger Reserve is a tiger reserve in Mizoram, India.",
+    "coordinates": {
+      "lat": 23.41667,
+      "lon": 92.33333
+    },
+    "tags": [
+      "tiger-reserve"
+    ],
+    "facts": [
+      "Stands at about 606 m elevation"
+    ]
+  },
+  {
+    "id": "diltang-mizoram",
+    "name": "D\u012blt\u0101ng",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "D\u012blt\u0101ng is a mountain in Mizoram, India.",
+    "facts": [
+      "Listed in geographic records as a mountain in Mizoram",
+      "Mapped elevation is about 775 m",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "mountain"
+    ],
+    "coordinates": {
+      "lat": 22.46667,
+      "lon": 92.68333
+    }
+  },
+  {
+    "id": "dullai-sial-mizoram",
+    "name": "Dullai Sial",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Dullai Sial is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "evangelical-church-of-maraland-mizoram",
+    "name": "Evangelical Church of Maraland",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Evangelical Church of Maraland is a christian denomination in India.",
+    "tags": [
+      "church"
+    ],
+    "facts": [
+      "Known as a spiritual destination in Mizoram"
+    ]
+  },
+  {
+    "id": "hmuifang-mizoram",
+    "name": "Hmuifang",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Hmuifang is a mountain in India.",
+    "coordinates": {
+      "lat": 23.44989,
+      "lon": 92.75769
+    },
+    "tags": [
+      "hill-station"
+    ],
+    "facts": [
+      "Set on Lushai hills",
+      "Part of Lushai hills",
+      "Stands at about 1,619 m elevation",
+      "Lies in Aizawl district, Mizoram"
+    ]
+  },
+  {
+    "id": "hualtungamtawna-uino-neihna-mizoram",
+    "name": "Hualtungamtawna uino neihna",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Hualtungamtawna uino neihna is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "kawilam-chhir-kawn-mizoram",
+    "name": "Kawilam Chhir-kawn",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Kawilam Chhir-kawn is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "kawtchhuah-ropui-mizoram",
+    "name": "Kawtchhuah Ropui",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Kawtchhuah Ropui is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "keilami-grave-mizoram",
+    "name": "Keilami grave",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Keilami grave is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "khawnglung-wildlife-sanctuary-mizoram",
+    "name": "Khawnglung Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Khawnglung Wildlife Sanctuary is a wildlife sanctuary in Mizoram, India.",
+    "coordinates": {
+      "lat": 23.1234,
+      "lon": 92.9468
+    },
+    "tags": [
+      "wildlife-sanctuary"
+    ],
+    "facts": [
+      "Known as a wildlife destination in Mizoram"
+    ]
+  },
+  {
+    "id": "khuangchera-puk-mizoram",
+    "name": "Khuangchera Puk",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Khuangchera Puk is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "kohhran-thianghlim-mizoram",
+    "name": "Kohhran Thianghlim",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Kohhran Thianghlim is a church in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a church in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "church"
+    ],
+    "coordinates": {
+      "lat": 23.7461,
+      "lon": 92.6917
+    }
+  },
+  {
+    "id": "lalnu-tialpari-lung-mizoram",
+    "name": "Lalnu Tialpari Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lalnu Tialpari Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lalsavunga-park-mizoram",
+    "name": "Lalsavunga Park",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Lalsavunga Park is a tourist spot.",
+    "coordinates": {
+      "lat": 23.67161,
+      "lon": 92.71808
+    },
+    "facts": [
+      "Stands at about 1,179 m elevation"
+    ]
+  },
+  {
+    "id": "lalthangpull-lung-mizoram",
+    "name": "Lalthangpull Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lalthangpull Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lengteng-wildlife-sanctuary-mizoram",
+    "name": "Lengteng Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Lengteng Wildlife Sanctuary is a protected area in Mizoram, India.",
+    "coordinates": {
+      "lat": 23.8333,
+      "lon": 93.2167
+    },
+    "tags": [
+      "wildlife-sanctuary"
+    ],
+    "facts": [
+      "Known as a wildlife destination in Mizoram"
+    ]
+  },
+  {
+    "id": "lianchhiari-puantahna-mizoram",
+    "name": "Lianchhiari Puantahna",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lianchhiari Puantahna is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lianpuihmun-mizoram",
+    "name": "Lianpuihmun",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lianpuihmun is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lung-leihlawn-mizoram",
+    "name": "Lung leihlawn",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lung leihlawn is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lung-milem-mizoram",
+    "name": "Lung milem",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lung milem is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lungkeiphawtial-mizoram",
+    "name": "Lungkeiphawtial",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lungkeiphawtial is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lungkulh-mizoram",
+    "name": "Lungkulh",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lungkulh is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lunglei-mizoram",
+    "name": "Lunglei",
+    "state": "Mizoram",
+    "category": "hill-station",
+    "description": "Lunglei is a town in Lunglei district, Mizoram, India.",
+    "coordinates": {
+      "lat": 22.88657,
+      "lon": 92.7451
+    },
+    "tags": [
+      "hill-station"
+    ],
+    "facts": [
+      "Stands at about 722 m elevation",
+      "Covers about 44 km\u00b2",
+      "Lies in Lunglei district, Mizoram"
+    ]
+  },
+  {
+    "id": "lungleng-lal-khamliana-sailo-in-mizoram",
+    "name": "Lungleng Lal Khamliana Sailo in",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lungleng Lal Khamliana Sailo in is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lungpher-puk-mizoram",
+    "name": "Lungpher Puk",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lungpher Puk is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lungphunlian-mizoram",
+    "name": "Lungphunlian",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lungphunlian is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "lungreng-tlang-mizoram",
+    "name": "Lungreng Tl\u0101ng",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Lungreng Tl\u0101ng is a peak in Mizoram, India.",
+    "facts": [
+      "Listed in geographic records as a peak in Mizoram",
+      "Mapped elevation is about 1,859 m",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "peak"
+    ],
+    "coordinates": {
+      "lat": 23.06246,
+      "lon": 93.06264
+    }
+  },
+  {
+    "id": "lungvando-mizoram",
+    "name": "Lungvando",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Lungvando is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "maheswaram-temple-mizoram",
+    "name": "Maheswaram Temple",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Maheswaram Temple is a temple in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a temple in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "temple"
+    ],
+    "coordinates": {
+      "lat": 8.36793,
+      "lon": 77.09776
+    }
+  },
+  {
+    "id": "mangkhaia-lung-mizoram",
+    "name": "Mangkhaia Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mangkhaia Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "maruthathoor-mahaalakshmee-kshethram-mizoram",
+    "name": "Maruthathoor Mahaalakshmee Kshethram",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Maruthathoor Mahaalakshmee Kshethram is a temple in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a temple in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "temple"
+    ],
+    "coordinates": {
+      "lat": 8.40813,
+      "lon": 77.10107
+    }
+  },
+  {
+    "id": "menhirs-and-caves-in-vangchhia-mizoram",
+    "name": "menhirs and caves in Vangchhia",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "menhirs and caves in Vangchhia is a cave in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a cave in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "cave"
+    ],
+    "coordinates": {
+      "lat": 23.20136,
+      "lon": 93.34173
+    }
+  },
+  {
+    "id": "menhirs-and-caves-mizoram",
+    "name": "Menhirs and Caves",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Menhirs and Caves is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in Vangchhia, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "missionary-te-in-mizoram",
+    "name": "Missionary te in",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Missionary te in is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "mizo-hlakungpui-mual-mizoram",
+    "name": "Mizo Hlakungpui Mual",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mizo Hlakungpui Mual is a monument in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a monument in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "monument"
+    ],
+    "coordinates": {
+      "lat": 23.16188,
+      "lon": 93.21885
+    }
+  },
+  {
+    "id": "mizoram-presbyterian-church-synod-mizoram",
+    "name": "Mizoram Presbyterian Church Synod",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Mizoram Presbyterian Church Synod is a christian denomination.",
+    "coordinates": {
+      "lat": 23.7203,
+      "lon": 92.7222
+    },
+    "tags": [
+      "church"
+    ],
+    "facts": [
+      "Dates from 11 January 1894"
+    ]
+  },
+  {
+    "id": "mizoram-state-museum-mizoram",
+    "name": "Mizoram State Museum",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mizoram State Museum is an ethnographic museum in Mizoram, India.",
+    "coordinates": {
+      "lat": 23.7381,
+      "lon": 92.7156
+    },
+    "tags": [
+      "museum"
+    ],
+    "facts": [
+      "Dates from April 1977",
+      "Lies in Aizawl, Mizoram"
+    ]
+  },
+  {
+    "id": "mura-puk-mizoram",
+    "name": "Mura Puk",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mura Puk is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "nauzuarzo-tlang-mizoram",
+    "name": "Nauzuarzo Tl\u0101ng",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Nauzuarzo Tl\u0101ng is a mountain in Mizoram, India.",
+    "facts": [
+      "Listed in geographic records as a mountain in Mizoram",
+      "Mapped elevation is about 2,116 m",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "mountain"
+    ],
+    "coordinates": {
+      "lat": 23.8379,
+      "lon": 93.25538
+    }
+  },
+  {
+    "id": "oldham-lungkher-mizoram",
+    "name": "Oldham Lungkher",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Oldham Lungkher is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "our-lady-of-assumption-church-mizoram",
+    "name": "Our lady of Assumption Church",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Our lady of Assumption Church is a church in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a church in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "church"
+    ],
+    "coordinates": {
+      "lat": 8.36608,
+      "lon": 77.09154
+    }
+  },
+  {
+    "id": "paikhai-bungalow-mizoram",
+    "name": "Paikhai Bungalow",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Paikhai Bungalow is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "palak-dil-mizoram",
+    "name": "Palak Dil",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Palak Dil is a lake in India.",
+    "coordinates": {
+      "lat": 22.20247,
+      "lon": 92.88889
+    },
+    "tags": [
+      "lake"
+    ],
+    "facts": [
+      "Known as a nature destination in Mizoram"
+    ]
+  },
+  {
+    "id": "paruallung-mizoram",
+    "name": "Paruallung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Paruallung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "phawngpui-mizoram",
+    "name": "Phawngpui",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Phawngpui is a mountain peak in Mizoram, India.",
+    "coordinates": {
+      "lat": 22.73333,
+      "lon": 93.13333
+    },
+    "facts": [
+      "Set on Arakan Mountains",
+      "Part of Lushai hills",
+      "Stands at about 2,157 m elevation"
+    ]
+  },
+  {
+    "id": "phawngpui-national-park-mizoram",
+    "name": "Phawngpui National Park",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Phawngpui National Park is a national park in India.",
+    "coordinates": {
+      "lat": 22.66667,
+      "lon": 93.05
+    },
+    "tags": [
+      "national-park"
+    ],
+    "facts": [
+      "Dates from 1992",
+      "Lies in Saiha district, Mizoram"
+    ]
+  },
+  {
+    "id": "phingnu-amp-phingpa-mizoram",
+    "name": "Phingnu &amp; Phingpa",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Phingnu &amp; Phingpa is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "pi-pu-kawtchhuah-mizoram",
+    "name": "Pi Pu Kawtchhuah",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Pi Pu Kawtchhuah is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "pualreng-wildlife-sanctuary-mizoram",
+    "name": "Pualreng Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Pualreng Wildlife Sanctuary is a wildlife sanctuary in Mizoram, India.",
+    "coordinates": {
+      "lat": 24.136,
+      "lon": 92.838
+    },
+    "tags": [
+      "wildlife-sanctuary"
+    ],
+    "facts": [
+      "Known as a wildlife destination in Mizoram"
+    ]
+  },
+  {
+    "id": "raj-bhawan-mizoram",
+    "name": "Raj Bhawan",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Raj Bhawan is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "ralven-puk4-mizoram",
+    "name": "Ralven Puk4",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Ralven Puk4 is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "reiek-mizoram",
+    "name": "Reiek",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Reiek is a mountain and tourist spot in Mizoram.",
+    "coordinates": {
+      "lat": 23.678,
+      "lon": 92.603
+    },
+    "tags": [
+      "hill-station"
+    ],
+    "facts": [
+      "Set on Lushai hills",
+      "Part of Lushai hills",
+      "Stands at about 1,548 m elevation",
+      "Lies in Mamit district, Mizoram"
+    ]
+  },
+  {
+    "id": "reng-dil-mizoram",
+    "name": "Reng Dil",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Reng Dil is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "rulchawm-kua-puk-mizoram",
+    "name": "Rulchawm Kua (Puk)",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Rulchawm Kua (Puk) is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "sahlam-mizoram",
+    "name": "Sahlam",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Sahlam is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "sakawrhmuituai-mizoram",
+    "name": "Sakawrhmuituai",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Sakawrhmuituai is a mountain in India.",
+    "coordinates": {
+      "lat": 23.85184,
+      "lon": 92.74236
+    },
+    "facts": [
+      "Known as a nature destination in Mizoram"
+    ]
+  },
+  {
+    "id": "serlui-b-dam-mizoram",
+    "name": "Serlui B Dam",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Serlui B Dam is a dam in Serlui.",
+    "coordinates": {
+      "lat": 24.33838,
+      "lon": 92.76847
+    },
+    "facts": [
+      "Known as a nature destination in Mizoram"
+    ]
+  },
+  {
+    "id": "sibuta-lung-mizoram",
+    "name": "Sibuta Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Sibuta Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "sikpui-lung-mizoram",
+    "name": "Sikpui Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Sikpui Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "sikpui-lung-raja-laisanga-khua-mizoram",
+    "name": "Sikpui Lung, Raja Laisanga khua",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Sikpui Lung, Raja Laisanga khua is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "solomon-s-temple-aizawl-mizoram",
+    "name": "Solomon's Temple, Aizawl",
+    "state": "Mizoram",
+    "category": "spiritual",
+    "description": "Solomon's Temple, Aizawl is a building in India.",
+    "coordinates": {
+      "lat": 23.7479,
+      "lon": 92.6884
+    },
+    "tags": [
+      "temple",
+      "church"
+    ],
+    "facts": [
+      "Known as a spiritual destination in Mizoram"
+    ]
+  },
+  {
+    "id": "tam-dil-mizoram",
+    "name": "Tam Dil",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Tam Dil is a lake in India.",
+    "coordinates": {
+      "lat": 23.73889,
+      "lon": 92.95278
+    },
+    "tags": [
+      "lake"
+    ],
+    "facts": [
+      "Known as a nature destination in Mizoram"
+    ]
+  },
+  {
+    "id": "tawi-wildlife-sanctuary-mizoram",
+    "name": "Tawi Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Tawi Wildlife Sanctuary is a wildlife sanctuary in Mizoram.",
+    "coordinates": {
+      "lat": 23.5376,
+      "lon": 92.9485
+    },
+    "tags": [
+      "wildlife-sanctuary"
+    ],
+    "facts": [
+      "Known as a wildlife destination in Mizoram"
+    ]
+  },
+  {
+    "id": "thlanpial-mizoram",
+    "name": "Thlanpial",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Thlanpial is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "thorangtlang-wildlife-sanctuary-mizoram",
+    "name": "Thorangtlang Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Thorangtlang Wildlife Sanctuary is a wildlife sanctuary in Mizoram.",
+    "coordinates": {
+      "lat": 23.3052,
+      "lon": 92.5441
+    },
+    "tags": [
+      "wildlife-sanctuary"
+    ],
+    "facts": [
+      "Known as a wildlife destination in Mizoram"
+    ]
+  },
+  {
+    "id": "tourism-in-mizoram-mizoram",
+    "name": "Tourism in Mizoram",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Tourism in Mizoram is a state in Northeast India, India.",
+    "coordinates": {
+      "lat": 23.36,
+      "lon": 92.8
+    },
+    "facts": [
+      "Lies in Northeast India, Mizoram"
+    ]
+  },
+  {
+    "id": "tualvungi-vawkthleng-mizoram",
+    "name": "Tualvungi vawkthleng",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Tualvungi vawkthleng is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "tuilut-mizoram",
+    "name": "Tuilut",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Tuilut is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "tuirial-dam-mizoram",
+    "name": "Tuirial Dam",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Tuirial Dam is a dam in India.",
+    "coordinates": {
+      "lat": 24.3565,
+      "lon": 92.886
+    },
+    "facts": [
+      "Dates from 2017"
+    ]
+  },
+  {
+    "id": "tuirihiau-falls-mizoram",
+    "name": "Tuirihiau Falls",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Tuirihiau Falls is a waterfall in Mizoram, India.",
+    "coordinates": {
+      "lat": 23.237,
+      "lon": 92.7491
+    },
+    "tags": [
+      "waterfall"
+    ],
+    "facts": [
+      "Lies in Serchhip district, Mizoram"
+    ]
+  },
+  {
+    "id": "tuirihiau-waterfall-mizoram",
+    "name": "Tuirihiau waterfall",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Tuirihiau waterfall is a waterfall in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a waterfall in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "waterfall"
+    ],
+    "coordinates": {
+      "lat": 23.23718,
+      "lon": 92.74802
+    }
+  },
+  {
+    "id": "vai-kulh-mizoram",
+    "name": "Vai kulh",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Vai kulh is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "vaipuanpho-falls-mizoram",
+    "name": "Vaipuanpho Falls",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Vaipuanpho Falls is a waterfall in Mizoram, India.",
+    "facts": [
+      "Listed in structured geographic data as a waterfall in Mizoram",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "waterfall"
+    ],
+    "coordinates": {
+      "lat": 23.70164,
+      "lon": 92.63542
+    }
+  },
+  {
+    "id": "vanhnuailiana-lung-mizoram",
+    "name": "Vanhnuailiana Lung",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Vanhnuailiana Lung is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "vantawng-falls-mizoram",
+    "name": "Vantawng Falls",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Vantawng Falls is a highest waterfall in Mizoram state of India.",
+    "coordinates": {
+      "lat": 23.25692,
+      "lon": 92.76246
+    },
+    "tags": [
+      "waterfall"
+    ],
+    "facts": [
+      "Lies in Serchhip district, Mizoram"
+    ]
+  },
+  {
+    "id": "vapar-tlang-mizoram",
+    "name": "Vap\u0101r Tl\u0101ng",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Vap\u0101r Tl\u0101ng is a peak in Mizoram, India.",
+    "facts": [
+      "Listed in geographic records as a peak in Mizoram",
+      "Mapped elevation is about 1,857 m",
+      "Included because mapped sites often stay off visitor itineraries"
+    ],
+    "tags": [
+      "lesser-known",
+      "mapped",
+      "peak"
+    ],
+    "coordinates": {
+      "lat": 23.62122,
+      "lon": 93.29016
+    }
+  },
+  {
+    "id": "zawlpala-thlan-mizoram",
+    "name": "Zawlpala thlan",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Zawlpala thlan is a protected monument in Mizoram, India.",
+    "facts": [
+      "Recognised as a State Protected Monument",
+      "Lies in | address =, Mizoram"
+    ],
+    "tags": [
+      "lesser-known",
+      "state-protected"
+    ]
+  },
+  {
+    "id": "siaha-town-mizoram",
+    "name": "Siaha Town (Saiha)",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Administrative headquarters of Siaha District and the Mara Autonomous District Council in southern Mizoram. Name derives from Mara language meaning 'elephant tooth'. Gateway to Palak Lake and southern attractions.",
+    "coordinates": {
+      "lat": 22.4918,
+      "lon": 92.9814
+    },
+    "tags": [
+      "district-hq",
+      "mara-culture",
+      "gateway"
+    ],
+    "facts": [
+      "HQ of Siaha District and Mara Autonomous District Council",
+      "Elevation around 1,225 m",
+      "Popularly known as Saiha in Mizo",
+      "Lies in Siaha district, Mizoram"
+    ]
+  },
+  {
+    "id": "tokalo-wildlife-sanctuary-mizoram",
+    "name": "Tokalo Wildlife Sanctuary",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Protected area of 250 km\u00b2 in Siaha District near the Myanmar border, administered by Mara Autonomous District Council. Home to clouded leopard, hoolock gibbon, and diverse butterflies; encompasses Palak Lake.",
+    "coordinates": {
+      "lat": 22.033,
+      "lon": 92.9
+    },
+    "tags": [
+      "wildlife-sanctuary",
+      "biodiversity",
+      "border"
+    ],
+    "facts": [
+      "Established 2007, area 250 km\u00b2",
+      "Altitude 700-940 m, moist deciduous and semi-evergreen forests",
+      "Fringe villages include Phura and Lopu",
+      "Lies in Siaha district, Mizoram"
+    ]
+  },
+  {
+    "id": "mount-mawma-mizoram",
+    "name": "Mount Mawma",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Third-highest peak in Mizoram and highest within the Mara Autonomous District Council at about 2,050 m. Offers views of Bangladesh plains and western Myanmar in clear winter conditions. Near Chakhei town.",
+    "coordinates": {
+      "lat": 22.2975,
+      "lon": 93.13222
+    },
+    "tags": [
+      "mountain",
+      "trek",
+      "viewpoint",
+      "highest-in-district"
+    ],
+    "facts": [
+      "Elevation 6,725 ft (2,050 m)",
+      "Highest peak in Mara Autonomous District Council",
+      "About 78 km by road from Siaha Town, 15 km from Myanmar border",
+      "Lies in Siaha district, Mizoram"
+    ]
+  },
+  {
+    "id": "lorrainville-saikao-mizoram",
+    "name": "Lorrainville Mission Bungalow (Saikao)",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Historic missionary headquarters in Saikao village, Tipa block, Siaha District. The mission house built over 60 years ago and associated cemetery remain key cultural and spiritual sites linked to the introduction of Christianity among the Mara people.",
+    "coordinates": {
+      "lat": 22.365,
+      "lon": 92.983
+    },
+    "tags": [
+      "missionary",
+      "heritage",
+      "spiritual",
+      "mara-history"
+    ],
+    "facts": [
+      "Mission headquarters chosen for location and language",
+      "House and cemetery of early Mara missionaries (from ~1907)",
+      "One of the most visited tourist sites in the district",
+      "Lies in Siaha district (Tipa block), Mizoram"
+    ]
+  },
+  {
+    "id": "phura-village-mizoram",
+    "name": "Phura Village",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Village in western Siaha District near Pala Tipo (Palak Lake), serving as the main access point for the largest lake in Mizoram. Surrounded by forest and part of the Tokalo Sanctuary fringe; offers authentic Mara rural experience.",
+    "coordinates": {
+      "lat": 22.35,
+      "lon": 92.93
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "lake-access",
+      "mara"
+    ],
+    "facts": [
+      "Nearest settlement and gateway to Palak Dil / Pala Tipo",
+      "Within or near Tokalo Wildlife Sanctuary area",
+      "Supports local tourism lodge under Mara Autonomous District Council",
+      "Lies in Siaha district, Mizoram"
+    ]
+  },
+  {
+    "id": "chhimtuipui-river-siaha-mizoram",
+    "name": "Chhimtuipui River (Kaladan) Siaha Section",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Section of the largest river in Mizoram (also called Kaladan or Kolodyne) flowing through Siaha District. Known for angling, scenic boat journeys, and proximity to rock formations near the district border.",
+    "coordinates": {
+      "lat": 22.1,
+      "lon": 92.9
+    },
+    "tags": [
+      "river",
+      "angling",
+      "nature",
+      "kaladan"
+    ],
+    "facts": [
+      "Largest river by volume in Mizoram",
+      "Shared with Lawngtlai District; flows to Myanmar",
+      "Supports fishing and adventure boat trips",
+      "Lies partly in Siaha district, Mizoram"
+    ]
+  },
+  {
+    "id": "pukzing-cave",
+    "name": "Pukzing Cave (Pukzing Puk)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Largest cave in Mizoram near Pukzing village, with a wide entrance and passages, associated with local legend of being carved by a strong man named Mualzavata using a hairpin.",
+    "coordinates": {
+      "lat": 23.35,
+      "lon": 92.43
+    },
+    "tags": [
+      "cave",
+      "nature",
+      "adventure",
+      "folklore",
+      "offbeat"
+    ],
+    "facts": [
+      "About 25 m wide entrance; considered biggest in state.",
+      "Located near Pukzing village in West Phaileng area.",
+      "Popular for adventure and local folklore.",
+      "Approx 140 km from Aizawl.",
+      "Sources: tourism guides, Grotto Map, local reports."
+    ]
+  },
+  {
+    "id": "mamit-town",
+    "name": "Mamit Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "District headquarters of Mamit in western Mizoram, known as the Orange Garden of Mizoram for citrus cultivation, a quiet base for exploring Dampa Tiger Reserve and river valleys.",
+    "coordinates": {
+      "lat": 23.93,
+      "lon": 92.48
+    },
+    "tags": [
+      "district-hq",
+      "orange-garden",
+      "gateway",
+      "hill-town"
+    ],
+    "facts": [
+      "Headquarters of Mamit district; elevation around 700-900 m.",
+      "Famous for Mizo oranges and hatkora.",
+      "About 100-112 km from Aizawl via winding roads.",
+      "Base for Dampa TR (40 km) and nearby villages.",
+      "Sources: Wikipedia, official district site."
+    ]
+  },
+  {
+    "id": "west-phaileng",
+    "name": "West Phaileng",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Census town and important administrative center in western Mamit district, gateway near Dampa Tiger Reserve with forest offices and access to fringe villages.",
+    "coordinates": {
+      "lat": 23.744,
+      "lon": 92.384
+    },
+    "tags": [
+      "town",
+      "gateway",
+      "administrative",
+      "forest"
+    ],
+    "facts": [
+      "Key settlement for Dampa Tiger Reserve administration.",
+      "Population over 6,000 as per 2011 census.",
+      "Located about 20-25 km from Mamit town.",
+      "Host to forest range offices and rural development.",
+      "Sources: Wikipedia, district official."
+    ]
+  },
+  {
+    "id": "teirei-river-mamit",
+    "name": "Teirei River (Mamit section)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Major tributary of the Tlawng River flowing through scenic, biodiverse valleys in Mamit district, offering eco-tourism, birdwatching and river access near forest areas.",
+    "coordinates": null,
+    "tags": [
+      "river",
+      "nature",
+      "eco-tourism",
+      "valley",
+      "birdwatching"
+    ],
+    "facts": [
+      "Tributary of Tlawng; originates near Saithah at high elevation.",
+      "Flows through steep forested slopes connected to Dampa TR.",
+      "Supports local fishing and emerging adventure tourism.",
+      "Accessible with local guides from West Phaileng or Mamit.",
+      "Sources: district tourism notes, hydrological studies."
+    ]
+  },
+  {
+    "id": "vangchhia-kawtchhuah-ropui-enhanced",
+    "name": "Kawtchhuah Ropui (Vangchhia)",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mizoram\u2019s first centrally protected archaeological site near Vangchhia village, featuring ~170 engraved menhirs (standing stones) with human figures, animals, weapons and motifs. Known as the Great Entranceway; part of a larger necropolis area.",
+    "coordinates": {
+      "lat": 23.20355,
+      "lon": 93.33323
+    },
+    "tags": [
+      "heritage",
+      "archaeology",
+      "menhirs",
+      "asi-protected",
+      "megalith"
+    ],
+    "facts": [
+      "Declared ASI protected in 2012.",
+      "Near Vangchhia village, Khawbung block.",
+      "Menhirs up to 15 feet with embossed carvings.",
+      "Associated with ancient Mizo settlements.",
+      "Sources: Wikipedia, ASI, champhai.nic.in."
+    ]
+  },
+  {
+    "id": "hnahlan-village-mizoram",
+    "name": "Hnahlan Village",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Border village in Champhai district known for grape cultivation, vineyards and local wine production (e.g., Zawlaidi). One of the border haats; pleasant climate and cultural experiences.",
+    "coordinates": {
+      "lat": 23.69379,
+      "lon": 93.38173
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "grapes",
+      "wine",
+      "border",
+      "agriculture"
+    ],
+    "facts": [
+      "Major grape-growing area in Mizoram.",
+      "Elevation ~1,522 m.",
+      "Border haat for local trade.",
+      "About 25-30 km from Champhai.",
+      "Sources: Wikipedia, local reports."
+    ]
+  },
+  {
+    "id": "rih-dil-viewpoint-champhai",
+    "name": "Rih Dil (accessible from Champhai)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Legendary heart-shaped lake just across the border in Myanmar (~22 km from Champhai), believed in Mizo tradition as the passage of souls to the eternal abode. Visits require permission from Champhai DC; clear waters with no external inflow.",
+    "coordinates": {
+      "lat": 23.34,
+      "lon": 93.385
+    },
+    "tags": [
+      "nature",
+      "lake",
+      "folklore",
+      "border",
+      "offbeat",
+      "sacred"
+    ],
+    "facts": [
+      "Located in Chin State, Myanmar; ~22 km from Champhai.",
+      "Heart-shaped, ~1.6 km long.",
+      "Sacred in Mizo/Chin folklore as path to Pialral.",
+      "Permission obtainable from Champhai Deputy Commissioner.",
+      "Sources: champhai.nic.in, Wikipedia."
+    ]
+  },
+  {
+    "id": "champhai-valley-rice-terraces",
+    "name": "Champhai Valley Rice Terraces",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Expansive terraced paddy fields filling the wide valley below Champhai town, earning the area the title Rice Bowl of Mizoram. Scenic golden stubble or green paddies with views toward Myanmar hills; best at harvest or early morning.",
+    "coordinates": {
+      "lat": 23.47,
+      "lon": 93.32
+    },
+    "tags": [
+      "nature",
+      "terraces",
+      "agriculture",
+      "viewpoint",
+      "scenic"
+    ],
+    "facts": [
+      "Defines Champhai as Rice Bowl of Mizoram.",
+      "Wide valley with extensive wet rice cultivation.",
+      "Beautiful in golden harvest season.",
+      "Visible from town viewpoints.",
+      "Sources: tourism guides, Wikipedia."
+    ]
+  },
+  {
+    "id": "vantawng-falls-serchhip",
+    "name": "Vantawng Falls (Vantawng Khawhthla)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Highest waterfall in Mizoram, a two-tiered cascade of about 229\u2013230 m (750 ft) on the Vanva River near Thenzawl, viewed from a dedicated tower amid dense forest.",
+    "coordinates": {
+      "lat": 23.25692,
+      "lon": 92.76246
+    },
+    "tags": [
+      "nature",
+      "waterfall",
+      "highest-in-state",
+      "viewpoint",
+      "serchhip"
+    ],
+    "facts": [
+      "Named after legendary swimmer Vantawnga who drowned here.",
+      "About 5 km south of Thenzawl and 137 km from Aizawl.",
+      "Viewing tower provides safe panorama; close approach limited by terrain.",
+      "Best October to March for clear views; fuller flow post-monsoon.",
+      "Sources: Wikipedia, serchhip.nic.in, tourism.mizoram.gov.in."
+    ]
+  },
+  {
+    "id": "thenzawl-town-serchhip",
+    "name": "Thenzawl Town",
+    "state": "Mizoram",
+    "category": "hill-station",
+    "description": "Scenic census town in Serchhip district known as the handloom hub of Mizoram, with traditional puan weaving, nearby waterfalls, deer park and golf course.",
+    "coordinates": {
+      "lat": 23.32,
+      "lon": 92.75
+    },
+    "tags": [
+      "hill-station",
+      "handloom",
+      "crafts",
+      "gateway",
+      "thenzawl"
+    ],
+    "facts": [
+      "Elevation about 783 m; population centre for traditional weaving.",
+      "Famous for Mizo puan textiles and local workshops.",
+      "Base for Vantawng Falls (5 km) and Tuirihiau Falls.",
+      "Hosts Thenzawl Golf Course and Deer Park.",
+      "Sources: Wikipedia, tourism.mizoram.gov.in."
+    ]
+  },
+  {
+    "id": "thenzawl-deer-park",
+    "name": "Thenzawl Deer Park",
+    "state": "Mizoram",
+    "category": "wildlife",
+    "description": "Community and forest department protected area near Thenzawl housing sambar and spotted deer in a natural wooded setting, ideal for short nature visits.",
+    "coordinates": {
+      "lat": 23.32,
+      "lon": 92.76
+    },
+    "tags": [
+      "wildlife",
+      "deer-park",
+      "nature",
+      "family"
+    ],
+    "facts": [
+      "Established for conservation of local deer species including sambar.",
+      "Managed with Environment & Forest Department support.",
+      "Short drive or walk from Thenzawl town centre.",
+      "Pairs well with handloom visits and nearby waterfalls.",
+      "Sources: serchhip.nic.in, local tourism reports."
+    ]
+  },
+  {
+    "id": "thenzawl-golf-course",
+    "name": "Thenzawl Golf Course and Resort",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Well-regarded all-season golf course and resort on the plains near Thenzawl, one of the better facilities in Northeast India, set amid scenic hills.",
+    "coordinates": {
+      "lat": 23.31,
+      "lon": 92.74
+    },
+    "tags": [
+      "other",
+      "golf",
+      "resort",
+      "recreation",
+      "thenzawl"
+    ],
+    "facts": [
+      "Spread over substantial acreage with quality fairways.",
+      "Popular for leisure stays combined with nature and craft tourism.",
+      "Located within easy reach of Thenzawl town.",
+      "Rated among the better golf courses in the Northeast.",
+      "Sources: tourism guides, local reports."
+    ]
+  },
+  {
+    "id": "chhingpuii-thlan-serchhip",
+    "name": "Chhingpuii Thlan",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Stone memorial on the Aizawl\u2013Lunglei road commemorating the tragic love story of Chhingpuii and Kaptuanga from 19th-century tribal conflicts, a site of Mizo folklore.",
+    "coordinates": {
+      "lat": 23.32,
+      "lon": 92.82
+    },
+    "tags": [
+      "heritage",
+      "memorial",
+      "folklore",
+      "history"
+    ],
+    "facts": [
+      "Marks the site linked to the lovers who died during inter-chief wars.",
+      "Often called a local symbol of devotion; free entry.",
+      "Located on NH-54 between Serchhip and surrounding villages.",
+      "Quiet viewpoint with surrounding green hills.",
+      "Sources: local tourism guides, Holidify, district references."
+    ]
+  },
+  {
+    "id": "serchhip-town",
+    "name": "Serchhip Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "District headquarters of Serchhip in central Mizoram, a peaceful hill town with high literacy, green valleys, and access to waterfalls and cultural sites.",
+    "coordinates": {
+      "lat": 23.309,
+      "lon": 92.857
+    },
+    "tags": [
+      "other",
+      "district-hq",
+      "hill-town",
+      "gateway"
+    ],
+    "facts": [
+      "Headquarters of Serchhip district; central location in the state.",
+      "Known for literacy and serene surroundings.",
+      "Base for day trips to Vantawng Falls and Thenzawl.",
+      "Markets and local Mizo culture accessible.",
+      "Sources: Wikipedia, district portal."
+    ]
+  },
+  {
+    "id": "chawngchilhi-puk-serchhip",
+    "name": "Chawngchilhi Puk (Chawngchilhi Cave)",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Historic cave near Thenzawl associated with a Mizo folk legend of a woman and a large snake, part of the area\u2019s oral tradition and heritage sites.",
+    "coordinates": {
+      "lat": 23.3,
+      "lon": 92.74
+    },
+    "tags": [
+      "heritage",
+      "cave",
+      "folklore",
+      "offbeat"
+    ],
+    "facts": [
+      "Linked to the legend of Chawngchilhi and her unusual companion.",
+      "One of several traditional sites around Thenzawl.",
+      "Accessible as part of local heritage circuit.",
+      "Pairs with waterfalls and memorials in the district.",
+      "Sources: Wikipedia Thenzawl page, local guides."
+    ]
+  },
+  {
+    "id": "pukzing-puk",
+    "name": "Pukzing Puk (Pukzing Cave)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Largest cave in Mizoram near Pukzing village, with a wide entrance and passages, associated with local legend of being carved by a strong man named Mualzavata using a hairpin.",
+    "coordinates": {
+      "lat": 23.35,
+      "lon": 92.4333
+    },
+    "tags": [
+      "cave",
+      "nature",
+      "adventure",
+      "folklore",
+      "offbeat"
+    ],
+    "facts": [
+      "About 25 m wide entrance; considered biggest in state.",
+      "Located near Pukzing village in West Phaileng area.",
+      "Popular for adventure and local folklore.",
+      "Approx 140 km from Aizawl.",
+      "Sources: tourism.mizoram.gov.in, Grotto Map, local reports."
+    ]
+  },
+  {
+    "id": "reiek-tlang",
+    "name": "Reiek Tlang",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Scenic mountain ridge and tourist spot at about 1548 m elevation in Reiek village, Mamit district, offering panoramic views of Aizawl and surrounding valleys, with a traditional Mizo heritage village.",
+    "coordinates": {
+      "lat": 23.65,
+      "lon": 92.55
+    },
+    "tags": [
+      "hill",
+      "viewpoint",
+      "heritage-village",
+      "nature",
+      "trek"
+    ],
+    "facts": [
+      "About 29-35 km west of Aizawl.",
+      "Features recreated Mizo chieftain\u2019s house and Zawlbuk.",
+      "Venue for annual Anthurium Festival.",
+      "On clear days, plains of Bangladesh visible.",
+      "Sources: mamit.nic.in, tourism.mizoram.gov.in."
+    ]
+  },
+  {
+    "id": "rengdil-puk",
+    "name": "Rengdil Puk (Reng Puk)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Natural limestone cave near Rengdil village in Mamit district, associated with local history and folklore, offering adventure caving amid forests near the Tripura border.",
+    "coordinates": {
+      "lat": 24.05,
+      "lon": 92.35
+    },
+    "tags": [
+      "cave",
+      "nature",
+      "adventure",
+      "folklore",
+      "offbeat"
+    ],
+    "facts": [
+      "Located in Rengdil village, Zawlnuam block.",
+      "Listed among places of interest for adventure tourism.",
+      "Nearby Rengdil Lake adds scenic value.",
+      "Accessible via local guides from Mamit or Zawlnuam.",
+      "Sources: tourism.mizoram.gov.in, local village reports."
+    ]
+  },
+  {
+    "id": "ailawng-village",
+    "name": "Ailawng Village",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Scenic village in Reiek block of Mamit district known for numerous caves (including Khuangchera Puk), hilltop views, and trekking routes connecting to Reiek Tlang.",
+    "coordinates": {
+      "lat": 23.686,
+      "lon": 92.602
+    },
+    "tags": [
+      "village",
+      "caves",
+      "trekking",
+      "offbeat",
+      "nature"
+    ],
+    "facts": [
+      "Home to several adventure caves listed by tourism.mizoram.gov.in.",
+      "About 27-30 km from Aizawl; near Reiek.",
+      "Popular for hiking and local folklore around caves.",
+      "Elevation around 800-1000 m with panoramic views.",
+      "Sources: tourism.mizoram.gov.in, villageinfo, GeoNames."
+    ]
+  },
+  {
+    "id": "tuisen-tlabung-falls",
+    "name": "Tuisen Tlabung Falls",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Multi-tiered waterfall hidden in forests between Ailawng and Reiek villages in Mamit district, cascading over moss-covered rocks into a natural pool.",
+    "coordinates": {
+      "lat": 23.65,
+      "lon": 92.55
+    },
+    "tags": [
+      "waterfall",
+      "nature",
+      "trek",
+      "offbeat",
+      "adventure"
+    ],
+    "facts": [
+      "Situated near Reiek and Ailawng; short trek from villages.",
+      "Main drop around 25 m with multiple tiers.",
+      "Featured by Incredible India and Mizoram Tourism.",
+      "Best visited post-monsoon for good flow.",
+      "Sources: tourism.mizoram.gov.in, Incredible India, local reports."
+    ]
+  },
+  {
+    "id": "lallen-khawthlabung",
+    "name": "Lallen Khawthlabung Waterfall",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Remote waterfall in Lallen village, Mamit district, fed by the Teirei River and plunging over rocky cliffs amid dense forests, managed by local YMA and Village Council.",
+    "coordinates": {
+      "lat": 23.621,
+      "lon": 92.461
+    },
+    "tags": [
+      "waterfall",
+      "nature",
+      "offbeat",
+      "eco-tourism",
+      "adventure"
+    ],
+    "facts": [
+      "Drop approximately 30-40 meters with base pool.",
+      "Located in Lallen village, West Phaileng block.",
+      "Community-managed for conservation.",
+      "About 4-hour drive from Lengpui Airport.",
+      "Sources: tourism.mizoram.gov.in (Khawthlabung), local tourism sites."
+    ]
+  },
+  {
+    "id": "rengdil-lake",
+    "name": "Rengdil Lake",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Historic man-made lake near Rengdil and Zamuang villages in northern Mamit district, surrounded by hills and areca nut plantations, with cultural significance for local communities.",
+    "coordinates": {
+      "lat": 24.12,
+      "lon": 92.4
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "heritage",
+      "offbeat",
+      "birding"
+    ],
+    "facts": [
+      "Created historically; named after a chief or clan.",
+      "Near Rengdil village, Zawlnuam block; about 5 km from village.",
+      "Part of Lungkulh biodiversity area in some records.",
+      "Popular for picnics, boating and village immersion.",
+      "Sources: forest.mizoram.gov.in reports, local tourism, Wikipedia-related."
+    ]
+  },
+  {
+    "id": "kanghmun-village",
+    "name": "Kanghmun Village",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Picturesque Mizo village in Reiek block of Mamit district, known for scenic hills, traditional lifestyle, orange plantations and proximity to Dampa Tiger Reserve and Reiek.",
+    "coordinates": {
+      "lat": 23.55,
+      "lon": 92.57
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "cultural",
+      "nature",
+      "eco-tourism"
+    ],
+    "facts": [
+      "Population around 1,100 as per 2011 census.",
+      "About 45 km from Aizawl; near Reiek circuit.",
+      "Offers village walks, bird watching and local cuisine.",
+      "Elevation around 850 m with valley views.",
+      "Sources: tourism guides, Census, GeoNames."
+    ]
+  },
+  {
+    "id": "saitlaw-village",
+    "name": "Saitlaw Village",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Small quiet village near Mamit town in Mamit district, offering traditional Mizo rural life amid lush hills and easy access to orange gardens and nearby nature spots.",
+    "coordinates": {
+      "lat": 23.972,
+      "lon": 92.575
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "cultural",
+      "rural",
+      "gateway"
+    ],
+    "facts": [
+      "About 11 km from Mamit town.",
+      "Elevation around 800 m.",
+      "Known for peaceful atmosphere and local handicrafts.",
+      "Base for exploring northern Mamit villages.",
+      "Sources: tourism.mizoram.gov.in lists, GeoNames, Census."
+    ]
+  },
+  {
+    "id": "zawlnuam-town",
+    "name": "Zawlnuam Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Census town and block headquarters in northern Mamit district near the Tripura border, serving as a gateway for Rengdil area and western Mizoram exploration.",
+    "coordinates": {
+      "lat": 24.127,
+      "lon": 92.345
+    },
+    "tags": [
+      "town",
+      "border",
+      "gateway",
+      "administrative",
+      "offbeat"
+    ],
+    "facts": [
+      "Population about 3,700 as per 2011 census.",
+      "About 176 km from Aizawl; near Kanhmun border.",
+      "Host to tourist lodge and access to Rengdil Lake/Cave.",
+      "Connected by regular maxicabs.",
+      "Sources: Wikipedia, mamit.nic.in, Census."
+    ]
+  },
+  {
+    "id": "tamdil-lake",
+    "name": "Tamdil Lake (Tam Dil)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Picturesque mustard lake and reservoir near Saitual town, one of the most visited natural lakes in Mizoram, developed for pisciculture and holiday resorts with boating facilities amid forested hills.",
+    "coordinates": {
+      "lat": 23.7389,
+      "lon": 92.9528
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "eco-tourism",
+      "boating",
+      "pisciculture"
+    ],
+    "facts": [
+      "Literally 'Lake of Mustard'; about 6-12 km from Saitual, 110 km from Aizawl.",
+      "Managed by Fisheries and Tourism departments; unique frog Leptobrachella tamdil discovered here.",
+      "Elevation around 717 m; best visited Oct-Mar.",
+      "Sources: Wikipedia, forest.mizoram.gov.in, saitual.nic.in."
+    ]
+  },
+  {
+    "id": "saitual-town",
+    "name": "Saitual Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "District headquarters of Saitual, a quiet hill town on NH-6 serving as base for Tamdil Lake, Lengteng and eastern circuits, with markets, churches and scenic viewpoints.",
+    "coordinates": {
+      "lat": 23.6896,
+      "lon": 92.9557
+    },
+    "tags": [
+      "district-hq",
+      "hill-town",
+      "gateway",
+      "market"
+    ],
+    "facts": [
+      "HQ of Saitual district (formed ~2019-2021); elevation ~900-1000 m.",
+      "About 77-110 km from Aizawl; regular bus/maxicab service.",
+      "Base for Tamdil (6-12 km) and other eastern attractions.",
+      "Sources: Wikipedia, saitual.nic.in, GeoNames."
+    ]
+  },
+  {
+    "id": "rungdil-lake",
+    "name": "Rungdil Lake (Rung Dil)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Unique twin lakes near Suangpuilawn village, separated by a narrow strip, historically habitat of partridges, offering serene birdwatching and nature experiences in forested surroundings.",
+    "coordinates": {
+      "lat": 23.85,
+      "lon": 93.05
+    },
+    "tags": [
+      "lake",
+      "twin-lakes",
+      "nature",
+      "birdwatching",
+      "offbeat"
+    ],
+    "facts": [
+      "About 14 km from Suangpuilawn; area ~2.5 ha each.",
+      "Name from 'rung' (partridge) and 'dil' (lake).",
+      "Popular for picnics and eco-tourism; subterranean connection believed.",
+      "Coords approximate based on village proximity.",
+      "Sources: dcsaitual.mizoram.gov.in, tourism.mizoram.gov.in, local reports."
+    ]
+  },
+  {
+    "id": "teikhang-village",
+    "name": "Teikhang Village and Kurung",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Remote village in Ngopa area known for Teikhang Kurung natural rock wonder, agricultural specialties like ground apple, and nearby high peaks like Surtlang on Sialkal range.",
+    "coordinates": {
+      "lat": 23.9495,
+      "lon": 93.3024
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "cave",
+      "agriculture",
+      "peak"
+    ],
+    "facts": [
+      "Elevation ~1531 m; population ~1700-2500.",
+      "Teikhang Kurung is a deep rocky natural attraction ~8 hours from Aizawl.",
+      "Specialty crops: purunzung, ground apple.",
+      "Sources: Wikipedia, mistic.mizoram.gov.in, saitual.nic.in."
+    ]
+  },
+  {
+    "id": "hriangmual-peak",
+    "name": "Hriangmual Peak",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Majestic lesser-explored peak near Phuaibuang village named after hriang evergreen tree, rich in flora-fauna, with caves like Fangfar Puk and monolith remains, ideal for offbeat trekking.",
+    "coordinates": {
+      "lat": 23.9,
+      "lon": 93.1
+    },
+    "tags": [
+      "peak",
+      "nature",
+      "trek",
+      "cave",
+      "heritage"
+    ],
+    "facts": [
+      "About 125-180 km from Aizawl, near Phuaibuang.",
+      "Home to deer, wild boar, monkeys; Talan River flows nearby.",
+      "Fangfar Puk cave with stalagmites used locally for healing water.",
+      "Coords approximate.",
+      "Sources: saitual district tourism pages, mizoramtourism.com."
+    ]
+  },
+  {
+    "id": "mawmrang-tlang",
+    "name": "Mawmrang Tlang",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "High peak at 1812 m ranking among state's top, near Pawlrang, known for cliffs, caves, unique spiders and panoramic views, popular for adventure and birdwatching.",
+    "coordinates": {
+      "lat": 23.85,
+      "lon": 93.0
+    },
+    "tags": [
+      "peak",
+      "cliff",
+      "nature",
+      "adventure",
+      "viewpoint"
+    ],
+    "facts": [
+      "11th highest in Mizoram; ~44 km from Saitual, 123 km from Aizawl.",
+      "Numerous caves; unique spider species origin of name.",
+      "Best for trekking Oct-Mar.",
+      "Coords approximate based on area.",
+      "Sources: saitual.nic.in, local adventure reports."
+    ]
+  },
+  {
+    "id": "kolasib-town",
+    "name": "Kolasib Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "District headquarters of Kolasib in northern Mizoram, a quiet hill town at about 888 m elevation serving as a gateway from Assam, known for its market, views and as a base for nearby nature spots.",
+    "coordinates": {
+      "lat": 24.2274,
+      "lon": 92.6789
+    },
+    "tags": [
+      "hill-town",
+      "gateway",
+      "market",
+      "district-hq"
+    ],
+    "facts": [
+      "Headquarters of Kolasib district.",
+      "Elevation approximately 888 metres.",
+      "Important transit point connecting Mizoram with Assam via NH.",
+      "Agriculture including betel nut and oil palm is key to the local economy."
+    ]
+  },
+  {
+    "id": "serlui-b-dam",
+    "name": "Serlui B Dam and Reservoir",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Earthfill and gravity dam on the Serlui River creating a scenic forested reservoir of about 53 km, with a tourist lodge, boating and fishing options; the main lake attraction in the district.",
+    "coordinates": {
+      "lat": 24.3383833,
+      "lon": 92.7684667
+    },
+    "tags": [
+      "dam",
+      "reservoir",
+      "boating",
+      "fishing",
+      "nature",
+      "hydel"
+    ],
+    "facts": [
+      "12 MW hydroelectric project completed around 2009.",
+      "Tourist lodge inaugurated in June 2018 by Mizoram Tourism.",
+      "Located about 12-35 km from Bilkhawthlir/Kolasib.",
+      "Surrounded by dense forest; popular for picnics and water activities."
+    ]
+  },
+  {
+    "id": "vairengte-town",
+    "name": "Vairengte",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Northern gateway town on the Assam-Mizoram border, entry point by road into the state and home to the Indian Army's Counter Insurgency and Jungle Warfare School.",
+    "coordinates": {
+      "lat": 24.500073,
+      "lon": 92.763796
+    },
+    "tags": [
+      "gateway",
+      "border",
+      "town",
+      "military"
+    ],
+    "facts": [
+      "Main road entry point into Mizoram from Assam.",
+      "Location of Counter Insurgency and Jungle Warfare School (CIJWS).",
+      "Established around 1900; population over 10,000 as per 2011 census.",
+      "Scenic rolling hills and meadows."
+    ]
+  },
+  {
+    "id": "bairabi-town",
+    "name": "Bairabi",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Census town and long-standing railhead of Mizoram in Kolasib district, significant for connectivity via the Katakhal-Bairabi line and ongoing Bairabi-Sairang project.",
+    "coordinates": {
+      "lat": 24.2359,
+      "lon": 92.5213
+    },
+    "tags": [
+      "railhead",
+      "town",
+      "connectivity",
+      "railway"
+    ],
+    "facts": [
+      "Major railhead of Mizoram until recent extensions.",
+      "Katakhal-Bairabi broad-gauge line completed in 2016.",
+      "Railway station code BHRB; elevation about 48 m.",
+      "Gateway for rail travel into the state from Assam."
+    ]
+  },
+  {
+    "id": "tlawng-river-kolasib",
+    "name": "Tlawng River (Kolasib section)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Section of the longest river in Mizoram (also called Dhaleswari/Katakhal) flowing through the district, with scenic banks, forests, fishing and historical use for transport.",
+    "coordinates": {
+      "lat": 24.0731,
+      "lon": 92.5877
+    },
+    "tags": [
+      "river",
+      "nature",
+      "fishing",
+      "scenic"
+    ],
+    "facts": [
+      "Longest river in Mizoram at about 185 km.",
+      "Known locally as Katakha or Dhaleswari.",
+      "Flows through multiple districts including Kolasib near Hortoki/Bairabi.",
+      "Historically used for transportation from Silchar; navigable in parts."
+    ]
+  },
+  {
+    "id": "thangruma-falls",
+    "name": "Thangruma Falls",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Adventure waterfall near Khamrang village listed as a nature/adventure tourism spot in the district.",
+    "coordinates": {
+      "lat": 23.96,
+      "lon": 92.66
+    },
+    "tags": [
+      "waterfall",
+      "adventure",
+      "nature",
+      "khamrang"
+    ],
+    "facts": [
+      "Listed in official Mizoram Tourism places of interest for Kolasib.",
+      "Located near Khamrang village.",
+      "Suitable for adventure tourism and nature walks.",
+      "Part of the cluster of caves and falls around Khamrang."
+    ]
+  },
+  {
+    "id": "old-bungalow-zanlawn",
+    "name": "Old Bungalow Zanlawn",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Heritage bungalow in Zanlawn village, listed as a heritage tourism site reflecting colonial or missionary history in the area.",
+    "coordinates": {
+      "lat": 23.9929,
+      "lon": 92.7214
+    },
+    "tags": [
+      "heritage",
+      "bungalow",
+      "zanlawn",
+      "historical"
+    ],
+    "facts": [
+      "Officially listed under heritage tourism in Kolasib district.",
+      "Located in Zanlawn village.",
+      "Represents historical architecture of the region.",
+      "Accessible as part of rural tourism circuit."
+    ]
+  },
+  {
+    "id": "lung-nupa-bualpui",
+    "name": "Lung Nupa (Bualpui)",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Pair of large natural rock formations resembling a couple near Bualpui village, a cultural/megalithic site with local folklore.",
+    "coordinates": {
+      "lat": 24.05,
+      "lon": 92.65
+    },
+    "tags": [
+      "megalith",
+      "rocks",
+      "folklore",
+      "offbeat",
+      "bualpui"
+    ],
+    "facts": [
+      "Name means 'Couple's Stone of Bualpui'.",
+      "Natural rock formations associated with local legends.",
+      "Listed as adventure/heritage site in official tourism lists.",
+      "Offbeat cultural attraction in the district."
+    ]
+  },
+  {
+    "id": "runglei-kolasib",
+    "name": "Runglei",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Nature and adventure tourism spot near Kolasib town, suitable for outdoor activities and views.",
+    "coordinates": null,
+    "tags": [
+      "nature",
+      "adventure",
+      "viewpoint"
+    ],
+    "facts": [
+      "Listed under nature adventure tourism in Kolasib.",
+      "Near the district headquarters.",
+      "Offers opportunities for nature walks and exploration.",
+      "Part of local offbeat attractions."
+    ]
+  },
+  {
+    "id": "kham-ropui",
+    "name": "Kham Ropui",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Adventure tourism site near Kolasib, involving natural features suitable for exploration.",
+    "coordinates": null,
+    "tags": [
+      "adventure",
+      "offbeat",
+      "nature"
+    ],
+    "facts": [
+      "Officially listed as adventure tourism destination in the district.",
+      "Located in or near Kolasib area.",
+      "Suitable for local adventure activities.",
+      "Lesser-known natural spot."
+    ]
+  },
+  {
+    "id": "lunglei-town-mizoram",
+    "name": "Lunglei Town",
+    "state": "Mizoram",
+    "category": "hill-station",
+    "description": "Second-largest town in Mizoram and district headquarters, named after a natural rock bridge over Nghasih stream; scenic ridge town with cultural hubs and panoramic hill views.",
+    "coordinates": {
+      "lat": 22.8925,
+      "lon": 92.7422
+    },
+    "tags": [
+      "hill-station",
+      "town",
+      "cultural",
+      "viewpoint"
+    ],
+    "facts": [
+      "Elevation around 729\u20131222 m; second largest urban centre after Aizawl.",
+      "Name means 'bridge of rock' from natural stone formation over Nghasih stream.",
+      "Was capital of British South Lushai Hills 1889\u20131898.",
+      "HQ of Lunglei district; good base for southern Mizoram exploration.",
+      "Best visited October to March."
+    ]
+  },
+  {
+    "id": "lung-milem-mualcheng",
+    "name": "Lung Milem (Stone Figures)",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Mysterious three stone figurines in meditational Buddhist poses on rocky edge near Mualcheng village, ~65 km south of Lunglei; only known Buddhist relic in Mizoram, origin unknown.",
+    "coordinates": {
+      "lat": 23.2201,
+      "lon": 92.6304
+    },
+    "tags": [
+      "heritage",
+      "mystery",
+      "spiritual",
+      "offbeat"
+    ],
+    "facts": [
+      "Local name Lung Milem or Stone Figures; near Mualcheng South.",
+      "No other Buddhist relics found in the state; creator unknown.",
+      "About 65 km south of Lunglei town.",
+      "Protected as heritage/religious site by district.",
+      "Best approached with local guidance."
+    ]
+  },
+  {
+    "id": "serkawn-pioneer-missionary-bungalow",
+    "name": "Serkawn Pioneer Missionary Bungalow",
+    "state": "Mizoram",
+    "category": "heritage",
+    "description": "Historic bungalow of pioneer missionaries Rev F.W. Savidge and J.H. Lorrain in Serkawn village (Lemonvale), 1 km from Lunglei; birthplace of Christianity and formal education in southern Mizoram.",
+    "coordinates": {
+      "lat": 22.9078,
+      "lon": 92.76
+    },
+    "tags": [
+      "heritage",
+      "missionary",
+      "history",
+      "village"
+    ],
+    "facts": [
+      "Serkawn continuous with Lunglei; British called it Lemonvale for lemon trees.",
+      "Oldest schools and hospital in southern Mizoram established here.",
+      "Centre of Baptist Church of Mizoram administration.",
+      "About 1 km from Lunglei centre; elevation ~722 m.",
+      "Listed on official tourism places of interest."
+    ]
+  },
+  {
+    "id": "saikuti-hall-lunglei",
+    "name": "Saikuti Hall",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Major cultural complex in Lunglei named after renowned Mizo poetess; hosts concerts, exhibitions, fairs and traditional performances; cultural heart of the town.",
+    "coordinates": {
+      "lat": 22.89,
+      "lon": 92.74
+    },
+    "tags": [
+      "cultural",
+      "heritage",
+      "events",
+      "museum"
+    ],
+    "facts": [
+      "Named after Mizo poetess Saikuti.",
+      "Hosts most concerts and celebrations in Lunglei.",
+      "Includes space for local artists' exhibitions.",
+      "Central location in Lunglei town.",
+      "Key venue for experiencing Mizo culture."
+    ]
+  },
+  {
+    "id": "nghasih-stream-rock-bridge",
+    "name": "Nghasih Stream and Rock Bridge",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Natural rock bridge formation over Nghasih stream (tributary of Tlawng) that gave Lunglei its name ('bridge of rock'); scenic picnic and photography spot with town views.",
+    "coordinates": {
+      "lat": 22.89,
+      "lon": 92.75
+    },
+    "tags": [
+      "nature",
+      "landmark",
+      "geology",
+      "picnic"
+    ],
+    "facts": [
+      "Natural monolithic rock spanning the stream, ~60 ft long.",
+      "Origin of the town's name Lunglei.",
+      "Popular for picnics, photography and short walks.",
+      "Near Lunglei town centre.",
+      "Tied to local folklore and geography."
+    ]
+  },
+  {
+    "id": "darkhuang-tlang-pukpui",
+    "name": "Darkhuang Tlang (Gong Mountain)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Hill known as Gong Mountain near Pukpui village, about 7 km from Lunglei; scenic viewpoint and religious/cultural site.",
+    "coordinates": {
+      "lat": 22.88,
+      "lon": 92.78
+    },
+    "tags": [
+      "nature",
+      "viewpoint",
+      "hill",
+      "offbeat"
+    ],
+    "facts": [
+      "Literally 'Gong Mountain'; located in Pukpui village.",
+      "About 7 km from Lunglei town.",
+      "Listed on official district places of interest.",
+      "Offers local scenic and cultural value.",
+      "Part of Lunglei tourism circuit."
+    ]
+  },
+  {
+    "id": "theiriat-tlang-viewpoint",
+    "name": "Theiriat Tlang",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Popular hilltop viewpoint near Lunglei offering panoramic views of the town, valleys and surrounding hills; ideal for sunrise/sunset and short treks.",
+    "coordinates": {
+      "lat": 22.9,
+      "lon": 92.76
+    },
+    "tags": [
+      "viewpoint",
+      "nature",
+      "trekking",
+      "photography"
+    ],
+    "facts": [
+      "Hilltop destination for panoramic town and valley views.",
+      "Popular for sunrise, sunset and picnics.",
+      "Accessible for short treks from Lunglei.",
+      "Listed among top local attractions.",
+      "Best in clear weather October\u2013March."
+    ]
+  },
+  {
+    "id": "tuidam-falls-thenhlum",
+    "name": "Tuidam Falls",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Adventure waterfall near Thenhlum village in Lunglei district; part of the official tourism list for nature and trekking experiences.",
+    "coordinates": {
+      "lat": 23.2,
+      "lon": 92.55
+    },
+    "tags": [
+      "nature",
+      "waterfall",
+      "adventure",
+      "offbeat"
+    ],
+    "facts": [
+      "Listed on Mizoram Tourism places of interest for Lunglei.",
+      "Located near Thenhlum, associated with Thorang area.",
+      "Suitable for adventure tourism and nature walks.",
+      "Best visited in post-monsoon season.",
+      "Remote access; local guidance recommended."
+    ]
+  },
+  {
+    "id": "tam-dil-lake-saitual",
+    "name": "Tam Dil (Tamdil Lake)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Natural reservoir lake meaning 'Lake of Mustard' near Saitual, about 85-110 km from Aizawl, developed for pisciculture and tourism with boating, kayaking, cottages and surrounding forests rich in biodiversity including rare amphibians.",
+    "coordinates": {
+      "lat": 23.7389,
+      "lon": 92.9528
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "boating",
+      "pisciculture",
+      "tourism-resort"
+    ],
+    "facts": [
+      "Coordinates 23\u00b044'20\"N 92\u00b057'10\"E; ~6-7 km from Saitual.",
+      "Managed by Fisheries and Tourism Departments; holiday resort available.",
+      "Home to unique frog Leptobrachella tamdil and other rare species.",
+      "One of the most frequented lakes in Mizoram.",
+      "Sources: Wikipedia, official NIC sites, tourism guides."
+    ]
+  },
+  {
+    "id": "rung-dil-twin-lakes",
+    "name": "Rung Dil (Rungdil Twin Lakes)",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Picturesque twin lakes covering ~2.5 ha near Suangpuilawn village (~14 km), historically home to partridges (Rung), surrounded by evergreen forests ideal for birdwatching and nature walks.",
+    "coordinates": {
+      "lat": 23.95,
+      "lon": 93.04
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "twin-lakes",
+      "birdwatching",
+      "offbeat"
+    ],
+    "facts": [
+      "Two similar lakes separated by narrow strip; possible subterranean connection.",
+      "About 14 km from Suangpuilawn in Saitual district.",
+      "Popular for picnics and eco-tourism; surrounding forests host wildlife.",
+      "Sources: official district places-of-interest, tourism guides. Coordinates approximate near village."
+    ]
+  },
+  {
+    "id": "ngopa-town-saitual",
+    "name": "Ngopa Town",
+    "state": "Mizoram",
+    "category": "other",
+    "description": "Town and block headquarters in northeastern Saitual district at ~1127 m elevation, gateway to Lengteng Wildlife Sanctuary and remote villages near Myanmar border with traditional Mizo culture.",
+    "coordinates": {
+      "lat": 23.88611,
+      "lon": 93.21194
+    },
+    "tags": [
+      "town",
+      "hq",
+      "gateway",
+      "hill"
+    ],
+    "facts": [
+      "Population ~4155 (2011); elevation 1127 m.",
+      "About 49 km from Saitual, 182 km from Aizawl.",
+      "Base for Lengteng access; nearby villages Lamzawl, Kawlbem, Teikhang.",
+      "Sources: Wikipedia, GeoNames."
+    ]
+  },
+  {
+    "id": "teikhang-kurung",
+    "name": "Teikhang Kurung",
+    "state": "Mizoram",
+    "category": "nature",
+    "description": "Remarkable natural rock formation and cliff/cave area near Teikhang village in Saitual, featuring deep rocky walls and adventure potential, about 8 hours drive from Aizawl.",
+    "coordinates": {
+      "lat": 23.88,
+      "lon": 93.2
+    },
+    "tags": [
+      "nature",
+      "adventure",
+      "rocks",
+      "offbeat"
+    ],
+    "facts": [
+      "Near Teikhang Village in Ngopa block area.",
+      "Described as magnificent natural wonder with deep floors.",
+      "Part of official tourist places list for Saitual.",
+      "Sources: official district tourist-places. Coordinates approximate."
+    ]
+  },
+  {
+    "id": "suangpuilawn-village",
+    "name": "Suangpuilawn Village",
+    "state": "Mizoram",
+    "category": "offbeat",
+    "description": "Traditional village in Saitual district serving as base for Rung Dil twin lakes (~14 km), with scenic highland setting and Mizo rural life.",
+    "coordinates": {
+      "lat": 23.9493,
+      "lon": 93.04
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "base",
+      "rural"
+    ],
+    "facts": [
+      "About 14 km from Rung Dil; elevation ~1099 m.",
+      "Postal code 796261; in Phullen/Saitual area.",
+      "Gateway for nature exploration in northeastern district.",
+      "Sources: GeoNames, villageinfo. District confirmed Saitual."
+    ]
+  }
+]
