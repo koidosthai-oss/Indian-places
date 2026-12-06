@@ -5,8 +5,2484 @@
     "state": "Meghalaya",
     "category": "other",
     "description": "District headquarters of East Jaintia Hills, a commercial and administrative hub formed in 2012 after the split of Jaintia Hills. Gateway to caves, waterfalls and clean villages in the eastern hills.",
-    "coordinates": {"lat": 25.359, "lon": 92.367},
-    "tags": ["headquarters", "gateway", "jaintia"],
-    "facts": ["HQ of East Jaintia Hills since 2012", "Elevation around 1100-1160 m", "Serves as base for exploring Moopun, Krem Liat Prah and nearby villages"]
+    "coordinates": {
+      "lat": 25.359,
+      "lon": 92.367
+    },
+    "tags": [
+      "headquarters",
+      "gateway",
+      "jaintia",
+      "pnar"
+    ],
+    "facts": [
+      "HQ of East Jaintia Hills since 2012",
+      "Elevation around 1100-1160 m",
+      "Serves as base for exploring Moopun, Krem Liat Prah and nearby villages"
+    ]
+  },
+  {
+    "id": "moopun-waterfalls-east-jaintia-meghalaya",
+    "name": "Moopun Waterfalls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic 110-foot waterfall on the Umjhai River at Mutong village, featuring a natural stone bridge, swimming pool below, and rare pitcher plants growing on the rocks. Popular picnic and short-trek spot.",
+    "coordinates": {
+      "lat": 25.366908,
+      "lon": 92.243127
+    },
+    "tags": [
+      "waterfall",
+      "stone-bridge",
+      "pitcher-plant",
+      "picnic",
+      "mutong"
+    ],
+    "facts": [
+      "Height 110 ft, width 50 ft",
+      "Stone bridge (Moopun) 33 ft long above the falls",
+      "Natural pool 75x50 ft below the bridge",
+      "Rare pitcher plants on the rocks",
+      "5-minute walk from parking"
+    ]
+  },
+  {
+    "id": "umbyrlein-falls-east-jaintia-meghalaya",
+    "name": "Umbyrlein Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Majestic waterfall in Rangad Village with a large natural pool, accessible by a short half-kilometre trek through meadows and stone pathways. Relatively new and unspoiled tourist spot near Mutong.",
+    "coordinates": {
+      "lat": 25.335087,
+      "lon": 92.219638
+    },
+    "tags": [
+      "waterfall",
+      "rangad",
+      "natural-pool",
+      "trek",
+      "offbeat"
+    ],
+    "facts": [
+      "36 km from Jowai, 7 km from Kongong NH6 junction",
+      "Short 0.5 km trek",
+      "Huge meadow with park facilities nearby"
+    ]
+  },
+  {
+    "id": "rynji-falls-east-jaintia-meghalaya",
+    "name": "Rynji Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Roaring waterfall in Cham Cham village with stepping natural ponds above, rocky formations, and well-maintained forest footpaths. Ideal for eco-trekking, angling and nature lovers.",
+    "coordinates": {
+      "lat": 25.367129,
+      "lon": 92.204714
+    },
+    "tags": [
+      "waterfall",
+      "cham-cham",
+      "trek",
+      "angling",
+      "eco-trail"
+    ],
+    "facts": [
+      "About 3 km south of Mutong/Moopun",
+      "Stepping natural ponds above the falls",
+      "Connected by footpaths and pedestrian bridges"
+    ]
+  },
+  {
+    "id": "sahksaw-fish-sanctuary-east-jaintia-meghalaya",
+    "name": "Sahksaw Fish Sanctuary",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Tranquil fish sanctuary and wide meandering river stretch at Cham Cham village, excellent for boating, surrounded by lofty hills. Connects downstream to Rynji Falls and upstream to Myntdu River.",
+    "coordinates": {
+      "lat": 25.3698025,
+      "lon": 92.2151895
+    },
+    "tags": [
+      "fish-sanctuary",
+      "boating",
+      "cham-cham",
+      "river",
+      "nature"
+    ],
+    "facts": [
+      "700 m from PWD road",
+      "Abundant fish and calm waters ideal for boating",
+      "Part of the Cham Cham tourism circuit"
+    ]
+  },
+  {
+    "id": "moolamylliang-village-east-jaintia-meghalaya",
+    "name": "Moolamylliang Village",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Model clean and green village in Saipung block that transformed from a coal-mining area. Famous for its annual Christmas Lights Festival in December and community-driven cleanliness.",
+    "coordinates": {
+      "lat": 25.328606,
+      "lon": 92.48442
+    },
+    "tags": [
+      "clean-village",
+      "christmas-lights",
+      "community",
+      "offbeat",
+      "saipung"
+    ],
+    "facts": [
+      "10 km from Khliehriat",
+      "Annual Christmas Lights Festival (Dec-Jan)",
+      "Banned rat-hole mining and greened the area",
+      "Population ~700-900"
+    ]
+  },
+  {
+    "id": "umhang-lake-east-jaintia-meghalaya",
+    "name": "Umhang Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Largest natural lake in the Jaintia Hills at Bataw village, steeped in local legend of a spring that swelled after an old woman scratched the earth. Sacred to locals and surrounded by forests.",
+    "coordinates": {
+      "lat": 25.2325,
+      "lon": 92.2469
+    },
+    "tags": [
+      "lake",
+      "legend",
+      "bataw",
+      "natural",
+      "sacred"
+    ],
+    "facts": [
+      "29 km from Khliehriat",
+      "Legend of Suchiang clan woman and the spring",
+      "Largest natural lake in Jaintia Hills",
+      "Connected via Rymbai village"
+    ]
+  },
+  {
+    "id": "krem-liat-prah-east-jaintia-meghalaya",
+    "name": "Krem Liat Prah",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Longest natural cave in India and South Asia (over 30-34 km surveyed), part of the Liat Prah-Um Im system on Shnongrim Ridge. Features vast chambers and is a major destination for serious spelunkers.",
+    "coordinates": {
+      "lat": 25.374,
+      "lon": 92.5388
+    },
+    "tags": [
+      "cave",
+      "spelunking",
+      "longest-cave",
+      "shnongrim",
+      "adventure"
+    ],
+    "facts": [
+      "Surveyed length ~30-34 km, India's longest",
+      "Near Shnongrim/Lumthymmai on Shnongrim Ridge",
+      "Part of ongoing Meghalaya cave exploration",
+      "Best Sep-May; avoid monsoon floods"
+    ]
+  },
+  {
+    "id": "krem-chympe-east-jaintia-meghalaya",
+    "name": "Krem Chympe",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Live river cave (India's 5th longest, ~10.5+ km) near Khaddum/Bishnong where a river emerges as a waterfall into a turquoise pool. Popular guided adventure with natural dams and formations inside.",
+    "coordinates": null,
+    "tags": [
+      "cave",
+      "waterfall",
+      "river-cave",
+      "khaddum",
+      "adventure"
+    ],
+    "facts": [
+      "~10.5+ km long, 5th longest in India",
+      "River flows through cave and drops as waterfall",
+      "Near Bishnong/Khaddum village",
+      "Guided treks required; monsoon off-limits"
+    ]
+  },
+  {
+    "id": "lumchyrmit-village-east-jaintia-meghalaya",
+    "name": "Lumchyrmit Village and Latang Falls",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Emerging adventure village 10 km from Cham Cham with Latang Falls cascading through a gorge from the Myntdu River. Ideal for trekking and exploring rapids in a relatively unexplored setting.",
+    "coordinates": {
+      "lat": 25.299026,
+      "lon": 92.194465
+    },
+    "tags": [
+      "village",
+      "waterfall",
+      "trek",
+      "latang-falls",
+      "adventure"
+    ],
+    "facts": [
+      "10 km from Cham Cham",
+      "Latang Falls from Myntdu River through gorge",
+      "New tourism spot with rapids upstream"
+    ]
+  },
+  {
+    "id": "tisang-river-east-jaintia-meghalaya",
+    "name": "Tisang River",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic river near Borghat village surrounded by forests, popular for riverside camping and adventure among the less-visited eastern hills.",
+    "coordinates": null,
+    "tags": [
+      "river",
+      "camping",
+      "borghat",
+      "nature",
+      "adventure"
+    ],
+    "facts": [
+      "Approach from Borghat ~50 km from Khliehriat",
+      "Hotspot for riverside camping"
+    ]
+  },
+  {
+    "id": "lukha-river-bridge-east-jaintia-meghalaya",
+    "name": "Lukha River and Lukha Bridge",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Beautiful river flowing towards Bangladesh, crossed by the longest concrete arch bridge in the district at Sonapur. Scenic mountain landscapes on both sides.",
+    "coordinates": null,
+    "tags": [
+      "river",
+      "bridge",
+      "sonapur",
+      "scenic",
+      "border"
+    ],
+    "facts": [
+      "40 km from Khliehriat",
+      "Longest bridge in the district",
+      "Connects towards eastern Assam"
+    ]
+  },
+  {
+    "id": "borghat-temple-east-jaintia-meghalaya",
+    "name": "Borghat Temple",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Historic brick Shiva temple in Borghat (Shilliangpusi) village with unique carvings, linked to early Jaintia rulers who embraced Hinduism. Near the old Borkhat Palace site.",
+    "coordinates": null,
+    "tags": [
+      "temple",
+      "heritage",
+      "shiva",
+      "borghat",
+      "jaintia-kings"
+    ],
+    "facts": [
+      "~49 km from Khliehriat",
+      "Built by early Jaintia rulers under Hindu influence",
+      "Near Borkhat Palace ruins",
+      "Animal sacrifices performed historically"
+    ]
+  },
+  {
+    "id": "mairang-town-eastern-west-khasi-hills",
+    "name": "Mairang Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "District headquarters of Eastern West Khasi Hills (formed 2021 from West Khasi Hills), a hill town on the Shillong-Nongstoin highway at about 1564 m elevation, serving as gateway to Mawthadraishan Peak, Kyllang Rock and local heritage sites.",
+    "coordinates": {
+      "lat": 25.56186,
+      "lon": 91.63492
+    },
+    "tags": [
+      "headquarters",
+      "gateway",
+      "hill-town",
+      "khasi"
+    ],
+    "facts": [
+      "HQ since district creation on 10 November 2021",
+      "About 40 km from Shillong on NH-106",
+      "Elevation 1,564 m",
+      "Population around 11,500 (2001 census base)"
+    ]
+  },
+  {
+    "id": "mawthadraishan-peak-eastern-west-khasi-hills",
+    "name": "Mawthadraishan Peak",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Highest point in the district at 1,924.5 m, part of the Mawthadraishan Range running east-west. Offers panoramic views of Khasi and Garo Hills, Assam plains and distant Bangladesh on clear days; features natural fish ponds on the summit.",
+    "coordinates": {
+      "lat": 25.5402225,
+      "lon": 91.449449
+    },
+    "tags": [
+      "peak",
+      "viewpoint",
+      "trekking",
+      "nature",
+      "highest"
+    ],
+    "facts": [
+      "Elevation 1,924.5 m (6,314 ft)",
+      "Located midway between Mairang and Nongstoin",
+      "Official tourist place of the district",
+      "Short trek from road access"
+    ]
+  },
+  {
+    "id": "markham-remkhla-valley-eastern-west-khasi-hills",
+    "name": "Markham and Remkhla Valley",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Rolling hills and valleys locally known as Laitmurok viewpoint, situated in Markham and Mawkyllei villages. Known for misty mornings, green meadows, grazing lands and tranquil rural landscapes near the South West Khasi Hills border.",
+    "coordinates": {
+      "lat": 25.4628122,
+      "lon": 91.5454803
+    },
+    "tags": [
+      "valley",
+      "viewpoint",
+      "meadows",
+      "offbeat",
+      "scenic"
+    ],
+    "facts": [
+      "Official tourist place",
+      "Also called Laitmurok viewpoint",
+      "Rolling green hills ideal for photography and nature walks",
+      "Near Markham and Mawkyllei villages"
+    ]
+  },
+  {
+    "id": "tirot-sing-ecological-park-eastern-west-khasi-hills",
+    "name": "Tirot Sing Ecological Park",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Park at Mairangbah village featuring a colonial-era pine tree, statue of freedom fighter U Tirot Sing Syiem, children's play area and views of sunrise/sunset over Mairang Town. Commemorates local history of the Anglo-Khasi War.",
+    "coordinates": {
+      "lat": 25.5698338,
+      "lon": 91.6377431
+    },
+    "tags": [
+      "heritage",
+      "park",
+      "tirot-sing",
+      "freedom-fighter",
+      "ecological"
+    ],
+    "facts": [
+      "Named after Khasi chief U Tirot Sing who fought British (1829-1833)",
+      "Old pine tree dates to colonial period",
+      "Official tourist place",
+      "Offers views of Mairang Town"
+    ]
+  },
+  {
+    "id": "ka-phan-nonglait-falls-eastern-west-khasi-hills",
+    "name": "Ka Phan Nonglait Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Serene waterfall named after an unsung warrior who fought against the British, surrounded by lush green forests. A peaceful spot for nature lovers in the district.",
+    "coordinates": {
+      "lat": 25.6145664,
+      "lon": 91.6144092
+    },
+    "tags": [
+      "waterfall",
+      "nature",
+      "heritage",
+      "offbeat"
+    ],
+    "facts": [
+      "Named after historical warrior",
+      "Official tourist place",
+      "Surrounded by dense forest",
+      "Accessible via intermediate roads from NH-44E"
+    ]
+  },
+  {
+    "id": "kyllang-rock-eastern-west-khasi-hills",
+    "name": "Kyllang Rock",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Massive dome-shaped granite monolith (Lum Kyllang) rising prominently near Mairang, surrounded by pine forests and rare white rhododendrons. Popular for short climbs offering 360-degree views; steeped in Khasi folklore about a legendary battle with Symper Rock.",
+    "coordinates": {
+      "lat": 25.6034705,
+      "lon": 91.5582653
+    },
+    "tags": [
+      "rock",
+      "monolith",
+      "viewpoint",
+      "folklore",
+      "trekking"
+    ],
+    "facts": [
+      "About 10-11 km from Mairang",
+      "Elevation around 1,650 m",
+      "Giant grey granite dome",
+      "Featured on Meghalaya Tourism site",
+      "Rare white rhododendrons at base"
+    ]
+  },
+  {
+    "id": "kynshi-river-eastern-west-khasi-hills",
+    "name": "Kynshi River",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Major river coursing through the district with rapids, waterfalls and stunning riverine terrain. Silver reeds enhance its beauty in season; important for the region's hydrology and scenic tourism.",
+    "coordinates": {
+      "lat": 25.52,
+      "lon": 91.45
+    },
+    "tags": [
+      "river",
+      "rapids",
+      "nature",
+      "scenic"
+    ],
+    "facts": [
+      "Key river of the district with tributaries",
+      "Features mightiest rapids and waterfalls",
+      "Mentioned in official district tourism",
+      "Coordinates approximate for central section"
+    ]
+  },
+  {
+    "id": "sacred-groves-lawbyrtun-eastern-west-khasi-hills",
+    "name": "Sacred Groves of Lawbyrtun and Peinlang",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Traditional sacred forests (law kyntang) protected by Khasi communities, including the largest at Lawbyrtun-Mawkyllei (~42 ha) and others at Peinlang, Mawlong and Mawnai. Home to rare, threatened and endemic plant and animal species.",
+    "coordinates": {
+      "lat": 25.5,
+      "lon": 91.55
+    },
+    "tags": [
+      "sacred-grove",
+      "biodiversity",
+      "spiritual",
+      "conservation",
+      "khasi"
+    ],
+    "facts": [
+      "Lawbyrtun-Mawkyllei is the largest (~42 hectares)",
+      "Protected by traditional religious sanction",
+      "Official mention in district tourism",
+      "Coordinates approximate for Lawbyrtun area"
+    ]
+  },
+  {
+    "id": "shillong",
+    "name": "Shillong",
+    "state": "Meghalaya",
+    "category": "hill-station",
+    "description": "Capital city of Meghalaya and headquarters of East Khasi Hills, known as the Scotland of the East for its pine-covered hills, pleasant climate, and colonial charm.",
+    "coordinates": {
+      "lat": 25.5689,
+      "lon": 91.8831
+    },
+    "tags": [
+      "hill-station",
+      "capital",
+      "khasi",
+      "colonial"
+    ],
+    "facts": [
+      "Named after U Lei Shillong deity",
+      "Altitude about 1496 m",
+      "Educational hub with IIM Shillong",
+      "Nearest airport Guwahati"
+    ]
+  },
+  {
+    "id": "krang-suri-falls",
+    "name": "Krang Suri Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Stunning turquoise waterfall in Amlarem sub-division of West Jaintia Hills, cascading into a clear natural pool amid limestone cliffs and dense forest.",
+    "coordinates": {
+      "lat": 25.2873,
+      "lon": 92.1257
+    },
+    "tags": [
+      "waterfall",
+      "turquoise",
+      "swimming"
+    ],
+    "facts": [
+      "About 30 km from Jowai",
+      "Life jackets available",
+      "Popular photography spot"
+    ]
+  },
+  {
+    "id": "lumchyrmit-village",
+    "name": "Lumchyrmit Village",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Relatively new and unexplored tourist spot located 10 km from Cham Cham Village in East Jaintia Hills, suited for adventure and nature enthusiasts seeking quiet trails.",
+    "tags": [
+      "village",
+      "unexplored",
+      "adventure",
+      "offbeat"
+    ],
+    "facts": [
+      "10 km from Cham Cham Village",
+      "New tourist spot per official listing",
+      "Adventure and scenic category",
+      "Off the main circuit"
+    ]
+  },
+  {
+    "id": "khliehriat-town",
+    "name": "Khliehriat",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Headquarters and main town of East Jaintia Hills district, serving as the administrative and transport hub for exploring the region's caves, waterfalls, and villages. Base for taxis to remote sites.",
+    "coordinates": {
+      "lat": 25.359,
+      "lon": 92.367
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "gateway"
+    ],
+    "facts": [
+      "District HQ of East Jaintia Hills since 2012",
+      "About 55 km from Shillong",
+      "Gateway to Shnongrim Ridge caves",
+      "Government hospital and schools present"
+    ]
+  },
+  {
+    "id": "nartiang-monoliths",
+    "name": "Nartiang Monoliths",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Largest collection of megalithic stones in one area in Meghalaya, north of Nartiang market in West Jaintia Hills. Erected between 1500-1835 AD by Jaintia clans and kings as memorials.",
+    "coordinates": {
+      "lat": 25.5689,
+      "lon": 92.2088
+    },
+    "tags": [
+      "monoliths",
+      "megalithic",
+      "heritage",
+      "jaintia"
+    ],
+    "facts": [
+      "Biggest collection of monoliths in one area",
+      "Tallest menhir about 27 feet",
+      "Near summer palace ruins of Jaintia kings",
+      "About 25-30 km from Jowai"
+    ]
+  },
+  {
+    "id": "nartiang-durga-temple",
+    "name": "Nartiang Durga Temple",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "600-year-old Shakti Peeth temple dedicated to Durga in Nartiang village, West Jaintia Hills. Built by Jaintia kings adjacent to summer palace ruins; one of the 51 Shakti Peethas.",
+    "coordinates": {
+      "lat": 25.567,
+      "lon": 92.209
+    },
+    "tags": [
+      "temple",
+      "durga",
+      "shakti-peeth",
+      "spiritual",
+      "heritage"
+    ],
+    "facts": [
+      "One of 51 Shakti Peethas",
+      "About 600 years old",
+      "Adjacent to Jaintia summer palace ruins",
+      "Active pilgrimage site"
+    ]
+  },
+  {
+    "id": "thadlaskein-lake",
+    "name": "Thadlaskein Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Man-made historical lake near Mukhla village in West Jaintia Hills, also called Pung Sajar Nangli. Dug by followers of rebel general Sajar Nangli; ideal for boating and picnics.",
+    "coordinates": {
+      "lat": 25.497,
+      "lon": 92.173
+    },
+    "tags": [
+      "lake",
+      "historical",
+      "boating",
+      "nature"
+    ],
+    "facts": [
+      "On NH6 near Mukhla",
+      "About 58 km from Shillong",
+      "Legend of creation by 290 clans",
+      "Popular picnic and boating spot"
+    ]
+  },
+  {
+    "id": "dawki-umngot-river",
+    "name": "Dawki / Umngot River",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Border town and crystal-clear Umngot River in West Jaintia Hills near India-Bangladesh border. Famous for glass-like water where boats appear to float, and 1932 suspension bridge.",
+    "coordinates": {
+      "lat": 25.1833,
+      "lon": 92.0167
+    },
+    "tags": [
+      "river",
+      "crystal-clear",
+      "border",
+      "boating",
+      "nature"
+    ],
+    "facts": [
+      "Water clearest Nov-March",
+      "Dawki suspension bridge built 1932",
+      "India-Bangladesh border crossing",
+      "About 80-90 km from Shillong"
+    ]
+  },
+  {
+    "id": "shnongpdeng",
+    "name": "Shnongpdeng",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Riverside village upstream from Dawki on the Umngot River in West Jaintia Hills. Popular for camping, kayaking, cliff jumping, and quieter crystal-clear water experiences.",
+    "coordinates": {
+      "lat": 25.2076,
+      "lon": 92.0088
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "camping",
+      "adventure",
+      "river"
+    ],
+    "facts": [
+      "About 8 km upstream from Dawki",
+      "Camping and kayaking available",
+      "Less crowded than Dawki",
+      "Amlarem block"
+    ]
+  },
+  {
+    "id": "tyrshi-falls",
+    "name": "Tyrshi Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic multi-tiered waterfall about 5-8 km from Jowai in West Jaintia Hills, accessible via arch bridge over paddy fields with panoramic valley views.",
+    "coordinates": {
+      "lat": 25.4714,
+      "lon": 92.1914
+    },
+    "tags": [
+      "waterfall",
+      "nature",
+      "viewpoint"
+    ],
+    "facts": [
+      "About 5-8 km from Jowai",
+      "Short walk via arch bridge",
+      "Views of paddy valley",
+      "Three times taller than Elephant Falls"
+    ]
+  },
+  {
+    "id": "syntu-ksiar",
+    "name": "Syntu Ksiar",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Riverside meadow and historical site on Myntdu River near Jowai, meaning 'Golden Flower'. Site of U Kiang Nangbah freedom struggle monument and calm waters.",
+    "coordinates": {
+      "lat": 25.43,
+      "lon": 92.19
+    },
+    "tags": [
+      "river",
+      "historical",
+      "nature",
+      "picnic"
+    ],
+    "facts": [
+      "Meaning Golden Flower in Pnar",
+      "Monument to U Kiang Nangbah",
+      "About 2-4 km from Jowai center",
+      "Fish sanctuary nearby"
+    ]
+  },
+  {
+    "id": "ialong-park",
+    "name": "Ialong Park",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Ecological park about 8 km from Jowai offering views of Pynthor Wah valley and Myntdu River, with sacred grove elements.",
+    "tags": [
+      "park",
+      "viewpoint",
+      "nature"
+    ],
+    "facts": [
+      "About 8 km from Jowai",
+      "Views of Pynthor Wah valley",
+      "Ecological park development",
+      "Family outing spot"
+    ]
+  },
+  {
+    "id": "phe-phe-falls",
+    "name": "Phe Phe Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Two-tiered offbeat waterfall near Shkentalang/Jarain in West Jaintia Hills with turquoise plunge pool, reached by short trek through forest.",
+    "coordinates": {
+      "lat": 25.3504,
+      "lon": 92.1615
+    },
+    "tags": [
+      "waterfall",
+      "offbeat",
+      "swimming",
+      "nature"
+    ],
+    "facts": [
+      "About 20-22 km from Jowai",
+      "15-20 min trek from parking",
+      "Clear blue pool at base",
+      "Entry fee around \u20b950"
+    ]
+  },
+  {
+    "id": "jowai-town",
+    "name": "Jowai",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Headquarters of West Jaintia Hills district, cultural and commercial hub of the Pnar people on a plateau surrounded by Myntdu River.",
+    "coordinates": {
+      "lat": 25.4422,
+      "lon": 92.1947
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "gateway",
+      "pnar"
+    ],
+    "facts": [
+      "District HQ of West Jaintia Hills",
+      "Elevation about 1380 m",
+      "About 65 km from Shillong",
+      "Base for Jaintia Hills exploration"
+    ]
+  },
+  {
+    "id": "umiam-lake",
+    "name": "Umiam Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Large artificial reservoir also known as Barapani, created by damming the Umiam River in the 1960s. Offers water sports, boating, and scenic views of surrounding hills, located about 15 km north of Shillong in Ri-Bhoi.",
+    "coordinates": {
+      "lat": 25.6532,
+      "lon": 91.8843
+    },
+    "tags": [
+      "lake",
+      "water-sports",
+      "boating",
+      "reservoir"
+    ],
+    "facts": [
+      "Created in early 1960s for hydroelectric power",
+      "Popular for kayaking and speed boating",
+      "About 15 km from Shillong on Guwahati highway",
+      "Orchid Lake Resort and Lum Nehru Park nearby"
+    ]
+  },
+  {
+    "id": "lum-sohpetbneng",
+    "name": "Lum Sohpetbneng",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Sacred peak known as the Navel of Heaven in Khasi cosmology, believed to be the site of a golden vine bridge connecting heaven and earth. Site of annual pilgrimage by the Seng Khasi community, offering panoramic views of Umiam Lake and valleys.",
+    "coordinates": {
+      "lat": 25.7085,
+      "lon": 91.9228
+    },
+    "tags": [
+      "sacred",
+      "peak",
+      "khasi",
+      "pilgrimage",
+      "spiritual"
+    ],
+    "facts": [
+      "Altitude about 1343-1352 m",
+      "Annual pilgrimage on second Sunday of February",
+      "Meaning Navel of Heaven",
+      "About 25-26 km from Shillong near Umiam"
+    ]
+  },
+  {
+    "id": "nongkhyllem-wildlife-sanctuary",
+    "name": "Nongkhyllem Wildlife Sanctuary",
+    "state": "Meghalaya",
+    "category": "wildlife",
+    "description": "Protected area of 29 sq km in Ri-Bhoi established in 1981, featuring tropical forests, elephants, hoolock gibbons, and rich birdlife. Part of the Indo-Burma biodiversity hotspot with elevation from 200-950 m.",
+    "coordinates": {
+      "lat": 25.9379,
+      "lon": 91.7875
+    },
+    "tags": [
+      "wildlife",
+      "sanctuary",
+      "biodiversity",
+      "forest"
+    ],
+    "facts": [
+      "Established 1981 covering 29 km2",
+      "Home to Asian elephant and western hoolock gibbon",
+      "Nearest town Nongpoh",
+      "Requires forest department permission for entry"
+    ]
+  },
+  {
+    "id": "dwar-ksuid",
+    "name": "Dwar Ksuid",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Natural rock formation known as Devil's Doorway, featuring a pierced boulder near a river, popular for picnics and short treks in the forested area of Ri-Bhoi.",
+    "coordinates": {
+      "lat": 25.7117,
+      "lon": 91.9953
+    },
+    "tags": [
+      "rock-formation",
+      "nature",
+      "offbeat",
+      "trek"
+    ],
+    "facts": [
+      "Means Devil's Doorway in Khasi",
+      "Located near Bhoilymbong/Umroi area",
+      "Daylight-lit small cave-like passage",
+      "Popular for photography and picnics"
+    ]
+  },
+  {
+    "id": "umden-diwon-eri-silk-village",
+    "name": "Umden-Diwon Eri Silk Village",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Village cluster in Ri-Bhoi famous as the source of Ryndia (Eri silk) weaving, a GI-tagged traditional craft. Offers cultural immersion, silk production demonstrations, and rural experiences amid hills.",
+    "coordinates": {
+      "lat": 25.9667,
+      "lon": 92.0167
+    },
+    "tags": [
+      "village",
+      "silk",
+      "craft",
+      "offbeat",
+      "cultural"
+    ],
+    "facts": [
+      "Source of Ryndia Eri silk (GI-tagged)",
+      "About 70 km from Shillong via Nongpoh",
+      "Traditional Khasi weaving community",
+      "Best visited September-May"
+    ]
+  },
+  {
+    "id": "nongpoh-town",
+    "name": "Nongpoh",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Headquarters and main town of Ri-Bhoi district, serving as the gateway between Guwahati and Shillong on NH6. Base for exploring nearby lakes, sanctuaries, and villages.",
+    "coordinates": {
+      "lat": 25.9023,
+      "lon": 91.8769
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "gateway"
+    ],
+    "facts": [
+      "District HQ of Ri-Bhoi since 1992",
+      "About 50 km from Guwahati and 53 km from Shillong",
+      "Elevation around 485-554 m",
+      "Fruit cultivation hub (pineapple, banana)"
+    ]
+  },
+  {
+    "id": "lum-nehru-park",
+    "name": "Lum Nehru Park",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic park adjacent to Umiam Lake and Orchid Lake Resort, featuring gardens, a small waterfall, and walking trails ideal for picnics and family outings.",
+    "tags": [
+      "park",
+      "nature",
+      "picnic",
+      "waterfall"
+    ],
+    "facts": [
+      "Adjacent to Umiam Lake",
+      "Quiet holiday resort atmosphere",
+      "Small waterfall within the park",
+      "About 17 km from Shillong"
+    ]
+  },
+  {
+    "id": "marngar-lake",
+    "name": "Marngar Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Tranquil lake near Nongpoh and Hatumling in Ri-Bhoi, offering a peaceful retreat with surrounding greenery, ideal for picnics away from busier spots.",
+    "coordinates": {
+      "lat": 25.8898,
+      "lon": 91.9221
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "offbeat",
+      "picnic"
+    ],
+    "facts": [
+      "Near Nongpoh town",
+      "Less crowded alternative to Umiam",
+      "Surrounded by hills and forests",
+      "Popular for local picnics"
+    ]
+  },
+  {
+    "id": "jakrem-hot-spring-south-west-khasi-hills",
+    "name": "Jakrem Hot Spring",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Natural sulphur hot spring near Jakrem village on the Shillong-Mawkyrwat road, popular for picnic and bathing due to believed medicinal properties of the water.",
+    "coordinates": {
+      "lat": 25.4077,
+      "lon": 91.5407
+    },
+    "tags": [
+      "hot-spring",
+      "sulphur",
+      "picnic",
+      "wellness",
+      "offbeat"
+    ],
+    "facts": [
+      "About 15 km from Mawkyrwat and 60 km from Shillong",
+      "Favourite winter picnic spot with throngs of visitors",
+      "Water believed to have healing properties",
+      "Located in Lawblei/Jakrem area of South West Khasi Hills"
+    ]
+  },
+  {
+    "id": "mawkyrwat-south-west-khasi-hills",
+    "name": "Mawkyrwat Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Headquarters of South West Khasi Hills district, a rural market town serving as gateway to local viewpoints, hot springs, caves and border areas near Bangladesh.",
+    "coordinates": {
+      "lat": 25.3623,
+      "lon": 91.4584
+    },
+    "tags": [
+      "district-headquarters",
+      "market",
+      "gateway",
+      "rural"
+    ],
+    "facts": [
+      "Formed as district HQ in 2012 split from West Khasi Hills",
+      "Elevation around 1,524 m",
+      "On Shillong-Nongstoin road corridor",
+      "Base for exploring Rilang viewpoint and nearby attractions"
+    ]
+  },
+  {
+    "id": "ranikor-south-west-khasi-hills",
+    "name": "Ranikor",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Border village and former winter resort of Maharam royalty on the bank of the river near Bangladesh, renowned for angling golden mahseer, boat rowing and annual tourism festival.",
+    "coordinates": {
+      "lat": 25.2238,
+      "lon": 91.2398
+    },
+    "tags": [
+      "angling",
+      "border",
+      "mahsheer",
+      "camping",
+      "festival",
+      "river"
+    ],
+    "facts": [
+      "Name means Queen\u2019s House; winter resort of Mahadei of Maharam",
+      "Borba Singh Bridge over the river is among longest suspension bridges",
+      "Best for golden mahseer fishing and riverside camping",
+      "About 45 km from Mawkyrwat; annual tourism festival in February"
+    ]
+  },
+  {
+    "id": "nongnah-plateau-photsumshrieh-south-west-khasi-hills",
+    "name": "Nongnah Plateau and Photsumshrieh",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Tableland plateau village with panoramic views of Bangladesh plains and hills, home to the longest cave in Khasi Hills and the dangerous natural pool Photsumshrieh in a gorge.",
+    "coordinates": {
+      "lat": 25.2712,
+      "lon": 91.3346
+    },
+    "tags": [
+      "plateau",
+      "viewpoint",
+      "cave",
+      "natural-pool",
+      "offbeat",
+      "trek"
+    ],
+    "facts": [
+      "About 30 km southwest of Mawkyrwat; looks like a bed from distance",
+      "Photsumshrieh is a natural swimming pool in the middle of a cliff/gorge once used by monkeys",
+      "Contains one of the longest caves in the Khasi Hills",
+      "Offers bird\u2019s-eye views of surrounding hills, valleys, Bangladesh plains and Himalayas on clear days"
+    ]
+  },
+  {
+    "id": "mawranglang-rilang-viewpoint-south-west-khasi-hills",
+    "name": "Mawranglang / Rilang Viewpoint",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic valley viewpoint about 5 km from Mawkyrwat on the Nongstoin-Mawkyrwat road, a convenient picnic and angling spot overlooking the river meander.",
+    "coordinates": {
+      "lat": 25.376,
+      "lon": 91.45
+    },
+    "tags": [
+      "viewpoint",
+      "picnic",
+      "angling",
+      "valley"
+    ],
+    "facts": [
+      "5 km from Mawkyrwat at Mawranglang",
+      "Beautiful valley on Nongstoin-Mawkyrwat road",
+      "Popular local picnic and angling spot",
+      "Village also known for traditional rice cakes (Pusaw) and adventure centre"
+    ]
+  },
+  {
+    "id": "phlangjaud-cave-south-west-khasi-hills",
+    "name": "Phlangja Ud Cave (Krem Phlangjaud)",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Cave system near Phlangja Ud / Rangmaw village with stalactites, about 600 m long, offering views of Bangladesh plains from the grassland above.",
+    "coordinates": {
+      "lat": 25.3243,
+      "lon": 91.5206
+    },
+    "tags": [
+      "cave",
+      "stalactites",
+      "offbeat",
+      "viewpoint"
+    ],
+    "facts": [
+      "16 km from Mawkyrwat south of Rangmaw village",
+      "Stalactites hang from the ceiling",
+      "Vast grassland above gives views of Bangladesh plains",
+      "Surveyed length around 176\u2013250 m by caving groups; formed in calcareous sandstone"
+    ]
+  },
+  {
+    "id": "umngi-river-south-west-khasi-hills",
+    "name": "Umngi River",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Longest river in the Mawkyrwat subdivision, popular picnic spot with a small river island used for beach volleyball, flowing past scenic rocks and stones.",
+    "coordinates": {
+      "lat": 25.35,
+      "lon": 91.45
+    },
+    "tags": [
+      "river",
+      "picnic",
+      "angling",
+      "island"
+    ],
+    "facts": [
+      "18 km from Mawkyrwat",
+      "Source starts from Sohiong area",
+      "Small river island in the middle for beach volleyball",
+      "Stretches to Umpung lake area with varied rocks"
+    ]
+  },
+  {
+    "id": "gomaghat-south-west-khasi-hills",
+    "name": "Gomaghat",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Historic trade centre near the Bangladesh border, site of annual Muslim pilgrimage and three-day market (Iew Banit) selling traditional and modern goods.",
+    "coordinates": {
+      "lat": 25.2,
+      "lon": 91.22
+    },
+    "tags": [
+      "border",
+      "pilgrimage",
+      "market",
+      "heritage",
+      "trade"
+    ],
+    "facts": [
+      "5 km from Ranikor",
+      "Former centre of trade and commerce with Bangladesh",
+      "Annual Muslim pilgrimage from Bangladesh for rituals",
+      "Three-day annual market locally called Iew Banit"
+    ]
+  },
+  {
+    "id": "ampati-south-west-garo-hills",
+    "name": "Ampati Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Headquarters of South West Garo Hills district, a small administrative and market town serving as the gateway to border areas, historical sites and local Garo, Koch and Hajong communities near the Bangladesh border.",
+    "coordinates": {
+      "lat": 25.470728,
+      "lon": 89.934529
+    },
+    "tags": [
+      "district-headquarters",
+      "gateway",
+      "market",
+      "border",
+      "rural"
+    ],
+    "facts": [
+      "Formed as district HQ in 2012 split from West Garo Hills",
+      "Smallest district in Meghalaya by area (822 sq km)",
+      "About 52 km from Tura",
+      "Base for exploring Katta Beel and Mir Jumla tomb"
+    ]
+  },
+  {
+    "id": "katta-beel-chimite-lake-south-west-garo-hills",
+    "name": "Katta Beel / Chimite Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Rectangular placid lake in Nogorpara village southwest of Ampati, known locally as Chimite (water God). Features concrete steps on all sides, rich local legends involving water serpents (Sangkni), supernatural events, and association with a Garo king; recently developed with tourist facilitation centre under Swadesh Darshan.",
+    "coordinates": {
+      "lat": 25.3508,
+      "lon": 89.8308
+    },
+    "tags": [
+      "lake",
+      "legend",
+      "picnic",
+      "heritage",
+      "offbeat"
+    ],
+    "facts": [
+      "About 80 bighas area; rectangular shape with steps",
+      "Legend of Rengtha/Lengthia Raja and water serpents",
+      "Tourist facilitation centre inaugurated 2024",
+      "Popular for local picnics and fishing"
+    ]
+  },
+  {
+    "id": "tomb-of-mir-jumla-ii-south-west-garo-hills",
+    "name": "Tomb of Mir Jumla II",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Historic tomb of the Mughal general Mir Jumla II, who died of malaria in 1663 during the Assam campaign under Aurangzeb, located on a hillock at Thakuranbari village on the Assam-Meghalaya border about 8 km from Ampati. Maintained by local Mazar Sharif Committee.",
+    "coordinates": {
+      "lat": 25.5135,
+      "lon": 89.942
+    },
+    "tags": [
+      "heritage",
+      "mughal",
+      "tomb",
+      "history",
+      "border"
+    ],
+    "facts": [
+      "Mir Jumla died 30 March 1663 during Assam expedition",
+      "Located at Thakuranbari near Assam border",
+      "Reflects Mughal-era history of Northeast India",
+      "About 8 km from Ampati"
+    ]
+  },
+  {
+    "id": "snake-stone-mahendraganj-south-west-garo-hills",
+    "name": "Snake Stone",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Remarkable natural or ancient stone structure in the form of a long snake, about 20 feet in length, discovered in Kawegre village near Mahendraganj along the international border. Listed as a historic tourist place by the district.",
+    "coordinates": {
+      "lat": 25.3008,
+      "lon": 89.8494
+    },
+    "tags": [
+      "heritage",
+      "stone",
+      "snake",
+      "border",
+      "offbeat"
+    ],
+    "facts": [
+      "Located in Kawegre at Mahendraganj on international border",
+      "Approximately 20 ft long snake-shaped stone",
+      "Official district tourist place",
+      "Accessible via Ampati-Mahendraganj road"
+    ]
+  },
+  {
+    "id": "chenga-benga-temple-south-west-garo-hills",
+    "name": "Chenga Benga Temple",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Temple associated with Koch community traditions at Gandhipara, hosting festivals such as Ashoka Ashtami that draw devotees from the region. Reflects the cultural and religious practices of Koch and Hajong communities in the district.",
+    "tags": [
+      "temple",
+      "spiritual",
+      "koch",
+      "festival",
+      "heritage"
+    ],
+    "facts": [
+      "Located at Gandhipara",
+      "Associated with Koch King Narayana contributions to temples",
+      "Hosts Ashoka Ashtami celebrations",
+      "Part of local Hindu traditions in the foothills"
+    ]
+  },
+  {
+    "id": "kodaldhowa-lake-south-west-garo-hills",
+    "name": "Kodaldhowa Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Legendary lake near Zikzak, about 8 km away, said to have been excavated for washing spades during the digging of Katta Beel. Name from Hajong language meaning 'spade wash'; spreads over about 14 bighas and holds local folklore significance.",
+    "tags": [
+      "lake",
+      "legend",
+      "hajong",
+      "offbeat",
+      "nature"
+    ],
+    "facts": [
+      "About 8 km from Zikzak",
+      "Linked by legend to Katta Beel excavation",
+      "Name means 'spade wash' in Hajong",
+      "Area approximately 14 bighas"
+    ]
+  },
+  {
+    "id": "mahendraganj-south-west-garo-hills",
+    "name": "Mahendraganj",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Border area and market near the India-Bangladesh international boundary in South West Garo Hills, gateway to the Snake Stone and remote foothill villages, offering glimpses of multi-ethnic border life and agricultural landscapes.",
+    "coordinates": {
+      "lat": 25.3008,
+      "lon": 89.8494
+    },
+    "tags": [
+      "border",
+      "market",
+      "offbeat",
+      "gateway"
+    ],
+    "facts": [
+      "Near international border",
+      "Access point for Snake Stone at Kawegre",
+      "Part of Zikzak area",
+      "Rural border trade and community hub"
+    ]
+  },
+  {
+    "id": "jowai-town",
+    "name": "Jowai Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Administrative headquarters of West Jaintia Hills district, a commercial and cultural hub for the Pnar community on a high plateau surrounded by the Myntdu River.",
+    "coordinates": {
+      "lat": 25.4412,
+      "lon": 92.193
+    },
+    "tags": [
+      "West Jaintia Hills",
+      "Jowai",
+      "Pnar culture",
+      "gateway"
+    ],
+    "facts": [
+      "Elevation around 1365-1380 m",
+      "Headquarters since district creation in 2012",
+      "Important market and education centre"
+    ]
+  },
+  {
+    "id": "thlu-muwi",
+    "name": "Thlu Muwi Stone Bridge",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Historic megalithic stone bridge built of large granite slabs over the Muwi stream, constructed for the Jaintia kings' travel between Jaintiapur and Nartiang; adjacent waterfall.",
+    "tags": [
+      "West Jaintia Hills",
+      "stone bridge",
+      "megalithic",
+      "Amlarem"
+    ],
+    "facts": [
+      "About 15-16 km from Jowai on Dawki road",
+      "Built by Mar Phalyngki and others",
+      "Beside Muwi Waterfalls"
+    ]
+  },
+  {
+    "id": "umngot-river-dawki",
+    "name": "Umngot River at Dawki and Shnongpdeng",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Crystal-clear Umngot River at the India-Bangladesh border town of Dawki, famous for transparent waters where boats appear to float, with boating, suspension bridge and camping at Shnongpdeng.",
+    "coordinates": {
+      "lat": 25.1833,
+      "lon": 92.0167
+    },
+    "tags": [
+      "West Jaintia Hills",
+      "Dawki",
+      "Umngot River",
+      "border",
+      "boating",
+      "clear water"
+    ],
+    "facts": [
+      "One of India's cleanest rivers",
+      "Dawki Bridge built 1932",
+      "Popular for transparent water photography"
+    ]
+  },
+  {
+    "id": "shangpung-fish-reservoir",
+    "name": "Shangpung Fish Reservoir",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic fish reservoir near Shangpung offering peaceful waterside views and local recreation in the hills.",
+    "tags": [
+      "West Jaintia Hills",
+      "reservoir",
+      "Shangpung",
+      "nature"
+    ]
+  },
+  {
+    "id": "williamnagar-town",
+    "name": "Williamnagar Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Administrative headquarters of East Garo Hills district, a planned riverine town on the Simsang River named after Captain Williamson A. Sangma; gateway to Garo culture and nearby nature spots.",
+    "coordinates": {
+      "lat": 25.49546,
+      "lon": 90.61682
+    },
+    "tags": [
+      "East Garo Hills",
+      "HQ",
+      "Simsang River",
+      "Garo culture",
+      "Wangala"
+    ],
+    "facts": [
+      "Formerly Simsanggre",
+      "District HQ since 1976",
+      "Only planned town in Meghalaya",
+      "Elevation around 280 m"
+    ]
+  },
+  {
+    "id": "chisobibra-memorial",
+    "name": "Chisobibra Pa Togan Nengminja Memorial",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Memorial and park at the site where Garo warrior Pa Togan Nengminja Sangma fell in 1837 during the last major resistance against British annexation of Garo Hills.",
+    "coordinates": {
+      "lat": 25.55,
+      "lon": 90.55
+    },
+    "tags": [
+      "East Garo Hills",
+      "Chisobibra",
+      "freedom fighter",
+      "memorial",
+      "Garo history"
+    ],
+    "facts": [
+      "Site of 12 December 1837 battle",
+      "Near Rongrenggre",
+      "Annual commemorative function",
+      "About 8-12 km from Williamnagar"
+    ]
+  },
+  {
+    "id": "tasek-lake",
+    "name": "Tasek Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Natural tectonic lake formed by the 1897 earthquake near Songsak/Napak, with visible Sal trees in the water, popular for picnics, boating, birdwatching and local folklore about a water serpent.",
+    "coordinates": {
+      "lat": 25.5667,
+      "lon": 90.1833
+    },
+    "tags": [
+      "East Garo Hills",
+      "lake",
+      "tectonic",
+      "Songsak",
+      "picnic",
+      "migratory birds"
+    ],
+    "facts": [
+      "Formed during 1897 earthquake",
+      "About 11.66 ha area",
+      "Around 30-35 km from Williamnagar",
+      "Managed by local youth forum"
+    ]
+  },
+  {
+    "id": "rongrenggre-battlefield",
+    "name": "Rongrenggre Battlefield and Reserve Forest",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Historic site of the final Garo resistance against British forces in 1837, now a reserve forest along the Simsang River with memorials and natural surroundings.",
+    "coordinates": {
+      "lat": 25.557,
+      "lon": 90.567
+    },
+    "tags": [
+      "East Garo Hills",
+      "Rongrenggre",
+      "battlefield",
+      "reserve forest",
+      "history"
+    ],
+    "facts": [
+      "Last major Garo-British battle site",
+      "About 5 km from Williamnagar",
+      "Linked to Pa Togan Nengminja",
+      "Reserve forest status"
+    ]
+  },
+  {
+    "id": "simsang-river-williamnagar",
+    "name": "Simsang River at Williamnagar",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Longest river in Garo Hills flowing through Williamnagar, offering scenic riverbanks, picnic spots, angling and cultural significance as the former name of the town.",
+    "coordinates": {
+      "lat": 25.495,
+      "lon": 90.617
+    },
+    "tags": [
+      "East Garo Hills",
+      "river",
+      "Simsang",
+      "Someshwari",
+      "picnic"
+    ],
+    "facts": [
+      "Also known as Someshwari in Bangladesh",
+      "Lifeline of the district",
+      "Town originally called Simsanggre"
+    ]
+  },
+  {
+    "id": "rongbang-falls",
+    "name": "Rongbang Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Scenic waterfall on a tributary of the Simsang River, surrounded by evergreen hills and bamboo, popular for nature walks and photography.",
+    "coordinates": {
+      "lat": 25.69,
+      "lon": 90.78
+    },
+    "tags": [
+      "East Garo Hills",
+      "waterfall",
+      "Rongbang",
+      "nature"
+    ],
+    "facts": [
+      "Also called Rongbang Dare",
+      "About 25 miles from Tura",
+      "Best in monsoon",
+      "Near Rongbang village"
+    ]
+  },
+  {
+    "id": "bansamgre-fish-sanctuary",
+    "name": "Bansamgre Fish Sanctuary",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Community fish sanctuary near Williamnagar where visitors can observe protected fish in clear waters, promoting conservation and local eco-tourism.",
+    "tags": [
+      "East Garo Hills",
+      "fish sanctuary",
+      "Bansamgre",
+      "conservation"
+    ],
+    "facts": [
+      "One of several local fish sanctuaries",
+      "Supports community livelihood",
+      "Popular for observation and picnics"
+    ]
+  },
+  {
+    "id": "megong-festival-site",
+    "name": "Me'Gong Festival Grounds Rongalgre",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Emerging cultural festival venue with heritage village of traditional Garo houses, hosting the annual Me'Gong Festival showcasing Garo culture, food, and North East crafts.",
+    "tags": [
+      "East Garo Hills",
+      "Me'Gong",
+      "festival",
+      "heritage village",
+      "Rongalgre"
+    ],
+    "facts": [
+      "Annual December festival",
+      "Permanent site on 96 acres",
+      "Traditional architecture displays"
+    ]
+  },
+  {
+    "id": "nongstoin-west-khasi-hills",
+    "name": "Nongstoin Town",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Headquarters of West Khasi Hills district, a hill town at about 1409 m elevation serving as the main gateway to Nongkhnum River Island, Langshiang Falls and surrounding nature spots.",
+    "coordinates": {
+      "lat": 25.52,
+      "lon": 91.27
+    },
+    "tags": [
+      "district-headquarters",
+      "gateway",
+      "hill-town",
+      "market"
+    ],
+    "facts": [
+      "Elevation around 1,409 m",
+      "Formed as district HQ; previously part of larger Khasi Hills",
+      "Base for exploring the largest river island in the state",
+      "On the Shillong-Nongstoin corridor"
+    ]
+  },
+  {
+    "id": "nongkhnum-river-island-west-khasi-hills",
+    "name": "Nongkhnum River Island",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Biggest river island in Meghalaya, formed by the Wah Kynshi river on the west and south and the Namiliang river on the north and east, featuring a sandy beach and waterfalls; often promoted as a major offbeat destination.",
+    "coordinates": {
+      "lat": 25.444,
+      "lon": 91.253
+    },
+    "tags": [
+      "river-island",
+      "beach",
+      "waterfalls",
+      "offbeat",
+      "largest"
+    ],
+    "facts": [
+      "Largest river island in Meghalaya",
+      "About 14 km from Nongstoin",
+      "Contains sandy beach and Weina and Langshiang Falls",
+      "Hosts annual Nongkhnum Festival since 2015",
+      "Tourist footfall limited by infrastructure"
+    ]
+  },
+  {
+    "id": "langshiang-falls-west-khasi-hills",
+    "name": "Langshiang Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Significant waterfall near Nongkhnum River Island and Sangriang area close to Nongstoin, one of the notable falls in the district often listed among higher waterfalls in the region.",
+    "coordinates": {
+      "lat": 25.44521,
+      "lon": 91.22866
+    },
+    "tags": [
+      "waterfall",
+      "nature",
+      "scenic"
+    ],
+    "facts": [
+      "Located near Nongkhnum Island",
+      "Mentioned in district tourism lists alongside other falls",
+      "Coordinates from Wikipedia",
+      "Part of the Nongstoin nature circuit"
+    ]
+  },
+  {
+    "id": "weina-falls-west-khasi-hills",
+    "name": "Weina Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Waterfall located on Nongkhnum River Island, one of the two main falls on the island along with Langshiang Falls, contributing to the island's scenic and picnic appeal.",
+    "coordinates": {
+      "lat": 25.444,
+      "lon": 91.253
+    },
+    "tags": [
+      "waterfall",
+      "island",
+      "nature"
+    ],
+    "facts": [
+      "Situated on Nongkhnum River Island",
+      "Paired with Langshiang Falls in tourism descriptions",
+      "Accessible as part of island exploration from Nongstoin"
+    ]
+  },
+  {
+    "id": "pamphyrnai-lake-west-khasi-hills",
+    "name": "Pamphyrnai Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Lake listed among the places of interest near Nongstoin in West Khasi Hills, popular locally for scenic views and as a picnic or nature spot.",
+    "coordinates": null,
+    "tags": [
+      "lake",
+      "nature",
+      "picnic",
+      "scenic"
+    ],
+    "facts": [
+      "Mentioned in Nongstoin Wikipedia places of interest",
+      "Listed on tourism platforms for the Nongstoin area",
+      "Part of the local nature attractions around the district HQ"
+    ]
+  },
+  {
+    "id": "umyiap-paddy-fields-west-khasi-hills",
+    "name": "Umyiap Paddy Fields",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Scenic paddy field area near Nongstoin known for traditional agriculture landscapes and listed as a place of interest offering rural and offbeat views of Khasi farming practices.",
+    "coordinates": {
+      "lat": 25.5099,
+      "lon": 91.3303
+    },
+    "tags": [
+      "paddy-fields",
+      "rural",
+      "offbeat",
+      "agriculture",
+      "scenic"
+    ],
+    "facts": [
+      "Listed in Nongstoin places of interest",
+      "Near Nongstoin on NH corridor",
+      "Showcases traditional Khasi paddy cultivation",
+      "Offbeat rural landscape experience"
+    ]
+  },
+  {
+    "id": "wahriat-falls-west-khasi-hills",
+    "name": "Wahriat Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Waterfall in the Nongstoin area listed among the district's places of interest, part of the cluster of falls around the river island and surrounding hills.",
+    "coordinates": null,
+    "tags": [
+      "waterfall",
+      "nature"
+    ],
+    "facts": [
+      "Mentioned in Nongstoin Wikipedia tourism list",
+      "One of several falls in the West Khasi Hills circuit",
+      "Complements the larger Nongkhnum and Langshiang attractions"
+    ]
+  },
+  {
+    "id": "rwiang-wahblei-rivers-west-khasi-hills",
+    "name": "Rwiang and Wahblei Rivers",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "River stretches near Nongstoin noted in places of interest for scenic views, angling or picnic potential along the flowing waters in the West Khasi Hills landscape.",
+    "coordinates": null,
+    "tags": [
+      "river",
+      "nature",
+      "angling",
+      "scenic"
+    ],
+    "facts": [
+      "Listed in Nongstoin places of interest alongside falls and lakes",
+      "Part of the local river systems feeding into larger ones like Kynshi",
+      "Offer quiet nature experiences away from main circuits"
+    ]
+  },
+  {
+    "id": "shillong-peak",
+    "name": "Shillong Peak",
+    "state": "Meghalaya",
+    "category": "hill-station",
+    "description": "Highest peak in Meghalaya at about 1,965 m, located 10 km from Shillong city. Offers panoramic views of the city, surrounding hills, and countryside; sacred site for local Khasi traditions with a shrine to U Lei Shyllong.",
+    "coordinates": {
+      "lat": 25.5475,
+      "lon": 91.875
+    },
+    "tags": [
+      "peak",
+      "viewpoint",
+      "sacred",
+      "photography"
+    ],
+    "facts": [
+      "Highest point in the state.",
+      "About 10 km from Shillong.",
+      "Popular for sunrise and sunset views.",
+      "Accessible by road with short walk."
+    ]
+  },
+  {
+    "id": "elephant-falls",
+    "name": "Elephant Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Three-tiered waterfall on the outskirts of Shillong, about 12 km from the city center. The mountain stream cascades through fern-covered rocks in successive drops, easily accessible and popular for short nature visits.",
+    "coordinates": {
+      "lat": 25.53786,
+      "lon": 91.82205
+    },
+    "tags": [
+      "waterfall",
+      "nature",
+      "photography",
+      "accessible"
+    ],
+    "facts": [
+      "Original Khasi name Ka Kshaid Lai Pateng Khohsiew.",
+      "About 12 km from Shillong on Cherrapunji road.",
+      "Three successive falls.",
+      "Surrounded by lush greenery."
+    ]
+  },
+  {
+    "id": "wards-lake",
+    "name": "Ward's Lake",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Historic man-made lake in central Shillong, also known as Nan Polok, named after Sir William Ward. Features gardens, a footbridge, boating, and a peaceful setting near the Raj Bhavan.",
+    "coordinates": {
+      "lat": 25.575,
+      "lon": 91.887
+    },
+    "tags": [
+      "lake",
+      "park",
+      "boating",
+      "colonial"
+    ],
+    "facts": [
+      "Located in the heart of Shillong.",
+      "Man-made in the late 19th century.",
+      "Popular for boating and walks.",
+      "Surrounded by gardens and pathways."
+    ]
+  },
+  {
+    "id": "sohra-cherrapunji",
+    "name": "Sohra (Cherrapunji)",
+    "state": "Meghalaya",
+    "category": "hill-station",
+    "description": "Historic town and plateau in East Khasi Hills, once considered the wettest place on Earth. Gateway to major waterfalls, caves, living root bridges, and viewpoints overlooking the Bangladesh plains.",
+    "coordinates": {
+      "lat": 25.284,
+      "lon": 91.721
+    },
+    "tags": [
+      "hill-station",
+      "rainfall",
+      "gateway",
+      "plateau"
+    ],
+    "facts": [
+      "Elevation about 1,430 m.",
+      "Traditional name Sohra.",
+      "Base for Nohkalikai and other attractions.",
+      "Holds records for extreme rainfall."
+    ]
+  },
+  {
+    "id": "nohkalikai-falls",
+    "name": "Nohkalikai Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Tallest plunge waterfall in India at about 340 m (1,115 ft), near Sohra. Fed by plateau rainfall, it plunges into a green pool with a tragic local legend associated with the name.",
+    "coordinates": {
+      "lat": 25.27556,
+      "lon": 91.68667
+    },
+    "tags": [
+      "waterfall",
+      "plunge",
+      "tallest",
+      "photography"
+    ],
+    "facts": [
+      "Height approximately 340 metres.",
+      "About 5 km from Sohra.",
+      "Best viewed in monsoon for full flow.",
+      "Named after legend of Ka Likai."
+    ]
+  },
+  {
+    "id": "nohsngithiang-falls",
+    "name": "Nohsngithiang Falls (Seven Sisters)",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Seven-segmented waterfall near Mawsmai, dropping about 315 m over limestone cliffs. Spectacular during monsoon when segments merge; offers views toward the plains.",
+    "coordinates": {
+      "lat": 25.243,
+      "lon": 91.743
+    },
+    "tags": [
+      "waterfall",
+      "segmented",
+      "scenic",
+      "viewpoint"
+    ],
+    "facts": [
+      "Also known as Seven Sisters Falls.",
+      "Height around 315 metres.",
+      "Near Mawsmai Cave.",
+      "Best in rainy season."
+    ]
+  },
+  {
+    "id": "mawsmai-cave",
+    "name": "Mawsmai Cave",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Accessible limestone show cave near Sohra with lit passages, stalactites, and stalagmites. One of the first tourist caves in the region, about 150 m long and suitable for general visitors.",
+    "coordinates": {
+      "lat": 25.29583,
+      "lon": 91.69056
+    },
+    "tags": [
+      "cave",
+      "limestone",
+      "karst",
+      "accessible"
+    ],
+    "facts": [
+      "About 6 km from Sohra.",
+      "Lit show cave approximately 150 m.",
+      "Rich in calcite formations.",
+      "Near Nohsngithiang Falls."
+    ]
+  },
+  {
+    "id": "double-decker-living-root-bridge-nongriat",
+    "name": "Double Decker Living Root Bridge (Nongriat)",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Iconic two-tiered living root bridge in Nongriat village, grown from rubber tree roots by Khasi communities over generations. Requires a challenging trek of about 3,500 steps from Tyrna; UNESCO tentative list related.",
+    "coordinates": {
+      "lat": 25.2781,
+      "lon": 91.6862
+    },
+    "tags": [
+      "living-root-bridge",
+      "trek",
+      "bioengineering",
+      "hidden-gem"
+    ],
+    "facts": [
+      "Located in Nongriat village near Sohra.",
+      "Approximately 180-200 years old.",
+      "Trek from Tyrna involves ~3500 steps.",
+      "Unique stacked double-decker structure."
+    ]
+  },
+  {
+    "id": "mawlynnong-village",
+    "name": "Mawlynnong Village",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Widely known as Asia's cleanest village, near the India-Bangladesh border. Features living root bridges, bamboo skywalk, meticulously maintained lanes, and community-led conservation in a matrilineal Khasi setting.",
+    "coordinates": {
+      "lat": 25.2018,
+      "lon": 91.916
+    },
+    "tags": [
+      "cleanest-village",
+      "offbeat",
+      "living-root-bridge",
+      "community"
+    ],
+    "facts": [
+      "About 90 km from Shillong.",
+      "Declared cleanest village in Asia in 2003.",
+      "Home to single living root bridge at Riwai.",
+      "Near Bangladesh border."
+    ]
+  },
+  {
+    "id": "laitlum-canyon",
+    "name": "Laitlum Canyon",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Dramatic canyon viewpoint about 25 km from Shillong, offering sweeping views of deep valleys, cliffs, and rolling hills. Features a steep descent of stone steps to remote villages below.",
+    "coordinates": {
+      "lat": 25.4488,
+      "lon": 91.9114
+    },
+    "tags": [
+      "canyon",
+      "viewpoint",
+      "trek",
+      "photography"
+    ],
+    "facts": [
+      "About 25 km from Shillong near Smit.",
+      "Meaning 'end of the hills' in Khasi.",
+      "Popular for panoramic valley views.",
+      "Steep trail of thousands of steps."
+    ]
+  },
+  {
+    "id": "mawphlang-sacred-forest",
+    "name": "Mawphlang Sacred Forest",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Ancient sacred grove protected by Khasi traditions for centuries, about 25 km from Shillong. Home to rare plants, old-growth trees, orchids, and biodiversity; entry requires a local guide with strict no-removal rules.",
+    "coordinates": {
+      "lat": 25.4458,
+      "lon": 91.7496
+    },
+    "tags": [
+      "sacred-grove",
+      "forest",
+      "biodiversity",
+      "cultural"
+    ],
+    "facts": [
+      "About 25 km from Shillong.",
+      "Protected by local deity beliefs.",
+      "Guided treks only; nothing to be removed.",
+      "Rich in epiphytes and endemic flora."
+    ]
+  },
+  {
+    "id": "don-bosco-museum",
+    "name": "Don Bosco Centre for Indigenous Cultures (Museum)",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Premier museum in Mawlai, Shillong, showcasing the cultures, artifacts, textiles, and traditions of Northeast India's indigenous communities across seven floors and multiple galleries.",
+    "coordinates": {
+      "lat": 25.5931,
+      "lon": 91.8824
+    },
+    "tags": [
+      "museum",
+      "culture",
+      "heritage",
+      "indigenous"
+    ],
+    "facts": [
+      "Located in Mawlai, about 4 km from central Shillong.",
+      "Inaugurated around 2010.",
+      "Focus on Northeast indigenous cultures.",
+      "Unique hexagonal multi-storey building."
+    ]
+  },
+  {
+    "id": "arwah-cave",
+    "name": "Arwah Cave",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Limestone cave near Sohra known for fossilized marine remains, spacious chambers, and relatively fewer crowds than Mawsmai. Short forest walk from the entrance.",
+    "coordinates": {
+      "lat": 25.3018,
+      "lon": 91.7269
+    },
+    "tags": [
+      "cave",
+      "fossils",
+      "limestone",
+      "offbeat"
+    ],
+    "facts": [
+      "Near Sohra/Cherrapunji.",
+      "Features visible fossils in walls.",
+      "Less crowded alternative to Mawsmai.",
+      "Part of Meghalayan Age Caves tentative sites."
+    ]
+  },
+  {
+    "id": "kongthong-village",
+    "name": "Kongthong Village",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Known as the Whistling or Singing Village in East Khasi Hills, where residents communicate using unique melodies composed by mothers at birth under the Jingrwai Iawbei tradition. Remote hill village offering cultural immersion amid scenic ridges.",
+    "coordinates": {
+      "lat": 25.18,
+      "lon": 91.48
+    },
+    "tags": [
+      "whistling-village",
+      "culture",
+      "offbeat",
+      "khasi"
+    ],
+    "facts": [
+      "Unique oral tradition of personal whistled tunes.",
+      "Located about 55-60 km from Shillong.",
+      "Nominated for UNWTO Best Tourism Village.",
+      "Elevation around 1,530 m."
+    ]
+  },
+  {
+    "id": "nongjrong-village",
+    "name": "Nongjrong Village",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Ridge-top village in Mawkynrew block of East Khasi Hills famous for panoramic views of cloud seas filling the valleys below at sunrise. Offbeat viewpoint destination for photography and serene landscapes.",
+    "coordinates": {
+      "lat": 25.488,
+      "lon": 92.084
+    },
+    "tags": [
+      "viewpoint",
+      "clouds",
+      "offbeat",
+      "ridge"
+    ],
+    "facts": [
+      "Popular for sea of clouds views.",
+      "About 60 km from Shillong.",
+      "In Mawkynrew subdivision.",
+      "Ideal for pre-dawn visits."
+    ]
+  },
+  {
+    "id": "dainthlen-falls",
+    "name": "Dainthlen Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Powerful waterfall near Sohra (Cherrapunji) in East Khasi Hills that cuts through rocky plateau before cascading. Culturally significant with Khasi folklore linked to the defeat of the serpent Thlen.",
+    "coordinates": {
+      "lat": 25.29333,
+      "lon": 91.68367
+    },
+    "tags": [
+      "waterfall",
+      "folklore",
+      "sohra",
+      "nature"
+    ],
+    "facts": [
+      "Associated with Khasi legend of Thlen.",
+      "Located near Sohra on the way from Shillong.",
+      "Approximately 80 m drop in some accounts.",
+      "Accessible as part of Cherrapunji circuit."
+    ]
+  },
+  {
+    "id": "mawsynram",
+    "name": "Mawsynram",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Town in East Khasi Hills known as one of the wettest places on Earth, receiving extremely high annual rainfall. Quieter alternative to nearby Cherrapunji with misty hills and local culture.",
+    "coordinates": {
+      "lat": 25.2989,
+      "lon": 91.5814
+    },
+    "tags": [
+      "wettest-place",
+      "rainfall",
+      "nature",
+      "hill"
+    ],
+    "facts": [
+      "Average annual rainfall over 11,000 mm.",
+      "About 69 km from Shillong.",
+      "Guinness record for extreme rainfall in 1985.",
+      "Less crowded than Sohra."
+    ]
+  },
+  {
+    "id": "riwai-living-root-bridge",
+    "name": "Riwai Living Root Bridge",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Easily accessible single-span living root bridge near Mawlynnong in East Khasi Hills, formed from rubber fig tree roots. Short walk from the road makes it ideal for families and quick visits.",
+    "coordinates": {
+      "lat": 25.2065,
+      "lon": 91.8976
+    },
+    "tags": [
+      "living-root-bridge",
+      "nature",
+      "easy-access",
+      "mawlynnong"
+    ],
+    "facts": [
+      "About 10-15 minute walk from parking.",
+      "Near Mawlynnong village.",
+      "Spans Wah Thyllong stream.",
+      "Most accessible of the living root bridges."
+    ]
+  },
+  {
+    "id": "kynrem-falls",
+    "name": "Kynrem Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Three-tiered waterfall inside Thangkharang Park near Sohra in East Khasi Hills, ranking among India's highest. Cascades over cliffs offering dramatic views from the Sohra-Shella road.",
+    "coordinates": {
+      "lat": 25.227,
+      "lon": 91.716
+    },
+    "tags": [
+      "waterfall",
+      "three-tiered",
+      "thangkharang",
+      "nature"
+    ],
+    "facts": [
+      "Height about 305 m (three tiers).",
+      "7th highest waterfall in India.",
+      "Located 12 km from Cherrapunji.",
+      "Visible from the highway viewpoint."
+    ]
+  },
+  {
+    "id": "cathedral-mary-help-of-christians",
+    "name": "Cathedral of Mary Help of Christians",
+    "state": "Meghalaya",
+    "category": "spiritual",
+    "description": "Prominent Catholic cathedral in Laitumkhrah, Shillong (East Khasi Hills), seat of the Archdiocese of Shillong. Features distinctive architecture with arches and stained glass.",
+    "coordinates": {
+      "lat": 25.5684,
+      "lon": 91.8913
+    },
+    "tags": [
+      "cathedral",
+      "spiritual",
+      "shillong",
+      "architecture"
+    ],
+    "facts": [
+      "Built in 1936 after earlier structure.",
+      "Seat of Metropolitan Archbishop of Shillong.",
+      "Located in Laitumkhrah locality.",
+      "Major Christian landmark in the region."
+    ]
+  },
+  {
+    "id": "shillong-golf-course",
+    "name": "Shillong Golf Course",
+    "state": "Meghalaya",
+    "category": "other",
+    "description": "Historic 18-hole golf course in Shillong, East Khasi Hills, known as the 'Gleneagles of the East'. One of the oldest and highest courses in Asia, set amid pine forests.",
+    "coordinates": {
+      "lat": 25.5801,
+      "lon": 91.8941
+    },
+    "tags": [
+      "golf",
+      "historic",
+      "shillong",
+      "recreation"
+    ],
+    "facts": [
+      "Established as 9-hole in late 19th century, expanded 1924.",
+      "Highest golf course in Asia in some accounts.",
+      "Located at Polo Grounds.",
+      "Open to visitors with arrangements."
+    ]
+  },
+  {
+    "id": "symper-rock-south-west-khasi-hills",
+    "name": "Symper Rock (Lum Symper)",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Unique dome-shaped geological rock formation on the Shillong-Mawkyrwat road, offering panoramic views of Mawkyrwat and surroundings; part of local Khasi folklore with Kyllang Rock.",
+    "coordinates": {
+      "lat": 25.3714,
+      "lon": 91.5875
+    },
+    "tags": [
+      "rock-formation",
+      "viewpoint",
+      "folklore",
+      "offbeat",
+      "geology"
+    ],
+    "facts": [
+      "Listed on official South West Khasi Hills places of interest",
+      "About 50 km from Shillong on western side of Shillong-Mawkyrwat road",
+      "Views of Mawkyrwat area from the top",
+      "Khasi legend of battle with Kyllang Rock; some sources place near Weiloi/East Khasi \u2013 flag potential district border"
+    ]
+  },
+  {
+    "id": "dongnob-falls-south-west-khasi-hills",
+    "name": "Dongnob Falls",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Beautiful waterfall near Photjaud village with a cave in the middle that becomes scenic in winter with sun reflections.",
+    "coordinates": {
+      "lat": 25.38,
+      "lon": 91.47
+    },
+    "tags": [
+      "waterfall",
+      "cave",
+      "nature",
+      "offbeat"
+    ],
+    "facts": [
+      "8 km from Mawkyrwat at Photjaud",
+      "Cave in the middle of the falls",
+      "Winter sun rays create splendid natural beauty",
+      "Official district places of interest"
+    ]
+  },
+  {
+    "id": "synrangbah-cave-south-west-khasi-hills",
+    "name": "Synrangbah Cave",
+    "state": "Meghalaya",
+    "category": "offbeat",
+    "description": "Yawning open cave at Nonglang near Mawkyrwat; the road passes through it, used as shelter by people and cattle during rain, home to bats.",
+    "coordinates": {
+      "lat": 25.37,
+      "lon": 91.46
+    },
+    "tags": [
+      "cave",
+      "open-cave",
+      "bats",
+      "offbeat"
+    ],
+    "facts": [
+      "About 3 km from Mawkyrwat at Nonglang",
+      "Mawkyrwat-Photjaud road passes through the leveled cave",
+      "Open cave for shelter during storms",
+      "Bats of all sizes reside here"
+    ]
+  },
+  {
+    "id": "tynnai-viewpoint-south-west-khasi-hills",
+    "name": "Tynnai View Point",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Elevated table land viewpoint offering panoramic views of rivers, plains of Bangladesh, and the Riwar area.",
+    "coordinates": {
+      "lat": 25.35,
+      "lon": 91.45
+    },
+    "tags": [
+      "viewpoint",
+      "tableland",
+      "panorama",
+      "offbeat"
+    ],
+    "facts": [
+      "12 km from Mawkyrwat",
+      "Views of Bangladesh plains and Riwar",
+      "Official tourist place",
+      "Popular for scenery"
+    ]
+  },
+  {
+    "id": "kyllai-lyngsngun-peak-south-west-khasi-hills",
+    "name": "Kyllai Lyngsngun Peak",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Palm-covered peak on the Mawkyrwat-Phlangdilong road presenting spectacular views of green mountainous hills.",
+    "coordinates": {
+      "lat": 25.4,
+      "lon": 91.4
+    },
+    "tags": [
+      "peak",
+      "viewpoint",
+      "palm",
+      "nature"
+    ],
+    "facts": [
+      "35 km from Mawkyrwat on Mawkyrwat-Phlangdilong road",
+      "Covered with palm trees and leaves",
+      "Looks like a forest with spectacular hill views",
+      "Official places of interest"
+    ]
+  },
+  {
+    "id": "bombell-rock-south-west-khasi-hills",
+    "name": "Bombell Rock",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Table land or high land near Mawten with mesmerizing beauty and views of surrounding small hills and plains.",
+    "coordinates": {
+      "lat": 25.365,
+      "lon": 91.455
+    },
+    "tags": [
+      "tableland",
+      "viewpoint",
+      "rock",
+      "nature"
+    ],
+    "facts": [
+      "3 km from Mawkyrwat at Mawten",
+      "High land with views of small hills and plains",
+      "Official district tourist spot"
+    ]
+  },
+  {
+    "id": "tynrong-synrang-murin-south-west-khasi-hills",
+    "name": "Tynrong Synrang Murin",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Barren grassland near Mawten surrounded by unique panorama, with an open cave on its west side.",
+    "coordinates": {
+      "lat": 25.36,
+      "lon": 91.46
+    },
+    "tags": [
+      "grassland",
+      "cave",
+      "viewpoint",
+      "offbeat"
+    ],
+    "facts": [
+      "About 2 km from Mawkyrwat at Mawten",
+      "Barren grassland with expansive views",
+      "Open cave on the west",
+      "Official places of interest"
+    ]
+  },
+  {
+    "id": "synrang-sngi-rock-south-west-khasi-hills",
+    "name": "Synrang Sngi Rock",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Time-keeper rock east of Mawten; local farmers use the evening sun rays on its face as a signal to return home.",
+    "coordinates": {
+      "lat": 25.37,
+      "lon": 91.47
+    },
+    "tags": [
+      "rock",
+      "cultural",
+      "timekeeper",
+      "heritage"
+    ],
+    "facts": [
+      "8 km from Mawkyrwat, east of Mawten",
+      "Sun rays in evening signal sunset for farmers",
+      "Local cultural significance",
+      "Official tourist place"
+    ]
+  },
+  {
+    "id": "iawpaw-plateau-south-west-khasi-hills",
+    "name": "Iawpaw Plateau",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Beautiful plateau southwest of Nongnah offering bird\u2019s-eye views of hills, valleys, Bangladesh plains, rivers, and Himalayas; site of one of the longest caves in Khasi Hills.",
+    "coordinates": {
+      "lat": 25.27,
+      "lon": 91.33
+    },
+    "tags": [
+      "plateau",
+      "viewpoint",
+      "cave",
+      "offbeat"
+    ],
+    "facts": [
+      "30 km from Mawkyrwat, southwest of Nongnah",
+      "Looks like a bed from distance (legendary)",
+      "Longest caves in Khasi Hills on the plateau",
+      "Views of Bangladesh and Himalayas on clear days"
+    ]
+  },
+  {
+    "id": "dawki-umngot-river-meghalaya",
+    "name": "Dawki and Umngot River",
+    "state": "Meghalaya",
+    "category": "nature",
+    "description": "Border town on India-Bangladesh frontier famous for the crystal-clear Umngot River, suspension bridge, and boating with views of the riverbed.",
+    "coordinates": {
+      "lat": 25.183,
+      "lon": 92.017
+    },
+    "tags": [
+      "river",
+      "crystal-clear",
+      "border",
+      "boating"
+    ],
+    "facts": [
+      "India-Bangladesh border crossing at Dawki ICP",
+      "Umngot River transparency peaks in dry season",
+      "About 50-60 km from Jowai",
+      "Popular photography destination"
+    ]
+  },
+  {
+    "id": "thlu-muwi-meghalaya",
+    "name": "Thlu Muwi",
+    "state": "Meghalaya",
+    "category": "heritage",
+    "description": "Historic stone bridge built with large granite slabs about 16 km from Jowai on the road to Dawki, adjacent to Muwi Waterfalls.",
+    "coordinates": {
+      "lat": 25.4,
+      "lon": 92.15
+    },
+    "tags": [
+      "stone-bridge",
+      "heritage",
+      "waterfall-nearby"
+    ],
+    "facts": [
+      "16 km from Jowai",
+      "Traditional granite slab construction",
+      "Adjacent to Muwi Falls",
+      "Cultural landmark"
+    ]
   }
 ]
