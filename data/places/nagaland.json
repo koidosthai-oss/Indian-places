@@ -1,1 +1,2584 @@
-PLACEHOLDER_TO_BE_REPLACED_WITH_FULL_JSON_FROM_LOCAL_nagaland_for_github.json
+[
+  {
+    "id": "kachari-ruins-dimapur",
+    "name": "Kachari Ruins (Ruins of Kachari Rajbari)",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Medieval ruins of the ancient Dimasa Kachari kingdom capital in Dimapur, featuring distinctive mushroom-domed sandstone pillars and carved monoliths dating to the 10th-13th centuries.",
+    "coordinates": {
+      "lat": 25.90361,
+      "lon": 93.74028
+    },
+    "tags": [
+      "heritage",
+      "archaeology",
+      "ruins",
+      "kachari",
+      "dimapur"
+    ],
+    "facts": [
+      "Ancient capital of the Dimasa Kachari kingdom before Ahom invasion.",
+      "Features mushroom-shaped pillars carved with birds, animals and motifs.",
+      "Maintained by Archaeological Survey of India.",
+      "Located behind Naga Shopping Arcade in Dimapur town.",
+      "Best visited October to March."
+    ]
+  },
+  {
+    "id": "diezephe-craft-village",
+    "name": "Diezephe Craft Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Handicraft village renowned for traditional Naga woodcarving, bamboo and cane work, and loinloom weaving, with artisan workshops, museum and Weaver\u2019s Place homestay.",
+    "coordinates": {
+      "lat": 25.8211,
+      "lon": 93.7037
+    },
+    "tags": [
+      "offbeat",
+      "crafts",
+      "heritage",
+      "weaving",
+      "village"
+    ],
+    "facts": [
+      "Home to skilled weavers and craftsmen of Tenyimei/Chakhesang communities.",
+      "Promoted by Nagaland Handloom and Handicrafts Development Corporation.",
+      "Hosts annual International Loinloom Festival in early December.",
+      "About 13 km from Dimapur; now primarily in Ch\u00fcmoukedima district.",
+      "Recognized as Best Tourism Village 2023."
+    ]
+  },
+  {
+    "id": "nezcc-stone-garden-dimapur",
+    "name": "NEZCC Stone Garden and Museum",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "North East Zone Cultural Centre complex featuring a stone sculpture garden with works by Indian artists, traditional morungs, amphitheatre and Northeast Heritage Museum.",
+    "coordinates": {
+      "lat": 25.87694,
+      "lon": 93.77306
+    },
+    "tags": [
+      "heritage",
+      "museum",
+      "culture",
+      "sculpture",
+      "nezcc"
+    ],
+    "facts": [
+      "Showcases 31 stone sculptures by artists from across India.",
+      "Houses North East Heritage Museum with crafts from eight NE states.",
+      "Located near Dimapur Airport, about 3 km from railway station.",
+      "Includes children\u2019s park and hanging bridge.",
+      "Open for cultural programmes and public visits."
+    ]
+  },
+  {
+    "id": "green-park-dimapur",
+    "name": "Green Park",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Landscaped family park within the State Horticulture Nursery at 4th Mile, Dimapur, offering boating, ziplining, water zorbing, kids train and picnic spots amid greenery.",
+    "coordinates": {
+      "lat": 25.860614,
+      "lon": 93.76207
+    },
+    "tags": [
+      "nature",
+      "park",
+      "family",
+      "recreation",
+      "boating"
+    ],
+    "facts": [
+      "Located inside State Horticulture Nursery grounds.",
+      "Features adventure activities and restaurant.",
+      "Nominal entry fee; popular for picnics.",
+      "Best time October to March.",
+      "Easily accessible from Dimapur city centre."
+    ]
+  },
+  {
+    "id": "nagaland-zoological-park",
+    "name": "Nagaland Zoological Park",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "State\u2019s main zoo at Rangapahar spanning 176 hectares, housing native Northeast Indian fauna including hornbills, hoolock gibbon, tigers and other species; part of Rangapahar Wildlife Sanctuary.",
+    "coordinates": {
+      "lat": 25.853371,
+      "lon": 93.724281
+    },
+    "tags": [
+      "wildlife",
+      "zoo",
+      "conservation",
+      "rangapahar"
+    ],
+    "facts": [
+      "Opened in 2008; closed on Mondays.",
+      "Focuses on Northeast Indian biodiversity with ~40 species.",
+      "Located about 6-8 km from Dimapur; now in Ch\u00fcmoukedima district.",
+      "Entry fee applies; ideal for families.",
+      "Adjacent to Rangapahar Reserve Forest for birdwatching."
+    ]
+  },
+  {
+    "id": "triple-falls-seithekima",
+    "name": "Triple Falls (Seithekima)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Scenic three-tier waterfall near Seithekima village cascading about 280 feet into natural pools, surrounded by lush forest; popular for picnics, photography and light trekking.",
+    "coordinates": {
+      "lat": 25.8063,
+      "lon": 93.8145
+    },
+    "tags": [
+      "nature",
+      "waterfall",
+      "trekking",
+      "picnic",
+      "offbeat"
+    ],
+    "facts": [
+      "Three distinct streams forming a natural spectacle.",
+      "About 18-26 km from central Dimapur.",
+      "Managed with tourism support; best post-monsoon.",
+      "Approach involves short trek through greenery.",
+      "Note: area associated with Ch\u00fcmoukedima district."
+    ]
+  },
+  {
+    "id": "dimapur-town",
+    "name": "Dimapur Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Largest city and commercial gateway of Nagaland on the Dhansiri River plains, serving as the primary entry point with airport, railway station and bustling markets reflecting Naga and multi-ethnic culture.",
+    "coordinates": {
+      "lat": 25.909174,
+      "lon": 93.726602
+    },
+    "tags": [
+      "gateway",
+      "city",
+      "markets",
+      "transport",
+      "other"
+    ],
+    "facts": [
+      "Only major plains city in hilly Nagaland.",
+      "Key rail and air hub for the state.",
+      "Historic Kachari capital area.",
+      "Vibrant markets including Hong Kong Market for handicrafts and goods.",
+      "Requires Inner Line Permit for visitors from outside Nagaland."
+    ]
+  },
+  {
+    "id": "hong-kong-market-dimapur",
+    "name": "Hong Kong Market",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Bustling flea market in central Dimapur known for imported and local goods, clothing, electronics, and Naga handicrafts; a lively commercial hub popular with locals and tourists.",
+    "coordinates": {
+      "lat": 25.91,
+      "lon": 93.73
+    },
+    "tags": [
+      "market",
+      "shopping",
+      "handicrafts",
+      "other"
+    ],
+    "facts": [
+      "One of Dimapur\u2019s most famous markets.",
+      "Sells traditional Naga garments, bamboo crafts and everyday items.",
+      "Central location near major transport points.",
+      "Best explored during daytime."
+    ]
+  },
+  {
+    "id": "zunheboto-town",
+    "name": "Zunheboto Town",
+    "state": "Nagaland",
+    "category": "hill-station",
+    "description": "District headquarters of Z\u00fcnheboto, known as the Land of Warriors, a high-altitude Sumi Naga town at about 1,852 m offering panoramic views, traditional culture and access to nearby nature sites.",
+    "coordinates": {
+      "lat": 26.0146,
+      "lon": 94.5264
+    },
+    "tags": [
+      "hill-station",
+      "town",
+      "sumi",
+      "headquarters",
+      "other"
+    ],
+    "facts": [
+      "Inhabited primarily by Sumi Nagas; named after a flowering shrub on the hilltop.",
+      "Elevation around 1,850 m with cool climate.",
+      "Gateway to Satoi Range and Ghosu Bird Sanctuary.",
+      "Hosts Tuluni and Ahuna festivals.",
+      "Requires Inner Line Permit for non-residents."
+    ]
+  },
+  {
+    "id": "sumi-baptist-church-zunheboto",
+    "name": "S\u00fcmi Baptist Church, Z\u00fcnheboto",
+    "state": "Nagaland",
+    "category": "spiritual",
+    "description": "One of the largest church buildings in Asia, a monumental Baptist church dominating Zunheboto skyline with capacity for 8,500 worshippers, blue dome and white turrets, completed in 2017.",
+    "coordinates": {
+      "lat": 26.017889,
+      "lon": 94.529222
+    },
+    "tags": [
+      "spiritual",
+      "church",
+      "baptist",
+      "landmark",
+      "architecture"
+    ],
+    "facts": [
+      "Founded 1942; new building dedicated 22 April 2017 after 10 years of construction.",
+      "Seating capacity over 8,500; height 166 feet.",
+      "Bell imported from Poland; cost about \u20b936 crore.",
+      "Affiliated with Nagaland Baptist Church Council.",
+      "Iconic viewpoint for the town."
+    ]
+  },
+  {
+    "id": "ghosu-bird-sanctuary",
+    "name": "Ghosu Bird Sanctuary",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Community-conserved bird sanctuary about 8-12 km from Zunheboto near Ghukiye, protecting over 20 endangered bird species and hosting migratory birds June-September; maintained by local villages.",
+    "coordinates": {
+      "lat": 25.99734,
+      "lon": 94.45196
+    },
+    "tags": [
+      "wildlife",
+      "bird-sanctuary",
+      "community",
+      "conservation",
+      "offbeat"
+    ],
+    "facts": [
+      "Home to Spot-breasted Laughingthrush, hornbills and migratory pigeons/doves.",
+      "Features a natural salt lick important for wildlife.",
+      "Established as community conservation area around 2014 by Ghukiye and Nikuto villages.",
+      "Best for birdwatching May-September.",
+      "Tourist lodge available nearby; about 8 km from town."
+    ]
+  },
+  {
+    "id": "satoi-range",
+    "name": "Satoi Range",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Pristine virgin cloud forest ridge in southern Zunheboto rising over 2,200 m, one of the last habitats for Blyth\u2019s Tragopan, endemic rhododendrons and rock caves used as ancestral shelters.",
+    "coordinates": {
+      "lat": 25.8308,
+      "lon": 94.572
+    },
+    "tags": [
+      "nature",
+      "forest",
+      "wildlife",
+      "trekking",
+      "biodiversity"
+    ],
+    "facts": [
+      "Important Bird Area and Endemic Bird Area of India.",
+      "Habitat of Blyth\u2019s Tragopan (state bird), kalij pheasant and others.",
+      "Rhododendrons bloom April-May; ideal for camping and trekking.",
+      "Surrounded by about 10 villages of Satakha sub-division.",
+      "Access limited; best with local guides."
+    ]
+  },
+  {
+    "id": "pughoboto-town",
+    "name": "Pughoboto Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Historic town and oldest sub-division in Zunheboto district, ancestral home of the Sumi Nagas on the foothills of Mt. Puhukito amid oak forests; gateway linking Kohima and Zunheboto.",
+    "coordinates": {
+      "lat": 25.91,
+      "lon": 94.28
+    },
+    "tags": [
+      "town",
+      "heritage",
+      "sumi",
+      "gateway",
+      "offbeat"
+    ],
+    "facts": [
+      "Sumi Nagas originated here; Christianity first entered nearby Ighanumi village.",
+      "Elevation about 1,350 m; known for Green Pughoboto initiatives.",
+      "About 60-85 km from Zunheboto and Kohima.",
+      "Offers views of Doyang river valley and access to nearby villages.",
+      "Administrative and cultural hub for western Zunheboto."
+    ]
+  },
+  {
+    "id": "aizuto-forest-area",
+    "name": "Aizuto Forest and Area",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Scenic forested area near Aizuto village in Zunheboto district with dense vegetation, picnic potential and proximity to mission centres; part of the district\u2019s wildlife and nature attractions.",
+    "coordinates": {
+      "lat": 26.1516,
+      "lon": 94.5173
+    },
+    "tags": [
+      "nature",
+      "forest",
+      "picnic",
+      "offbeat"
+    ],
+    "facts": [
+      "Mentioned among wildlife reserves and picnic spots in tourism guides.",
+      "Near Aizuto Mission Centre.",
+      "Elevated location with cool climate.",
+      "Suitable for nature walks and birdwatching.",
+      "About 20-25 km from Zunheboto town."
+    ]
+  },
+  {
+    "id": "sukhai-kivikhu-eco-circuit",
+    "name": "Sukhai-Kivikhu-Sheshemi Eco-Circuit",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Pioneering community-based tourism circuit of neighbouring Sumi villages that have banned hunting and tree-cutting, offering traditional morung replicas, guided forest trails and authentic homestays.",
+    "coordinates": {
+      "lat": 25.85,
+      "lon": 94.5
+    },
+    "tags": [
+      "offbeat",
+      "eco-tourism",
+      "community",
+      "village",
+      "conservation"
+    ],
+    "facts": [
+      "Part of Tizu Valley Biodiversity Conservation and Livelihood Network.",
+      "Villages include Sukhai, Kivikhu and others practising sustainable practices.",
+      "Opportunities for forest trails, cultural immersion and birdwatching.",
+      "Supports local youth volunteers and homestays.",
+      "Located south of Zunheboto near Satakha area."
+    ]
+  },
+  {
+    "id": "tizu-river-zunheboto",
+    "name": "Tizu River (Zunheboto Section)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Major river flowing through Zunheboto district, one of the three main rivers (with Doyang and Tsutha) adding scenic charm to the valleys and supporting community conservation efforts.",
+    "coordinates": {
+      "lat": 26.0,
+      "lon": 94.52
+    },
+    "tags": [
+      "nature",
+      "river",
+      "scenic",
+      "conservation"
+    ],
+    "facts": [
+      "One of the principal rivers of the district.",
+      "Associated with Tizu Valley community conservation sites.",
+      "Offers scenic views and potential for nature activities.",
+      "Flows through multiple villages and forested areas.",
+      "Best experienced with local guidance."
+    ]
+  },
+  {
+    "id": "pfutsero-town",
+    "name": "Pfutsero Town",
+    "state": "Nagaland",
+    "category": "hill-station",
+    "description": "Highest inhabited town in Nagaland at about 2,133 m in Phek district, known for cool climate, Chakhesang Naga culture, cherry blossoms in autumn, and panoramic highland views.",
+    "coordinates": {
+      "lat": 25.571,
+      "lon": 94.301
+    },
+    "tags": [
+      "hill-station",
+      "town",
+      "chakhesang",
+      "highest-town",
+      "cherry-blossom"
+    ],
+    "facts": [
+      "Elevation around 2,133 m; coldest inhabited place in Nagaland.",
+      "Inhabited mainly by Khezha and Chokri-speaking Chakhesang Nagas.",
+      "Famous for kiwi, avocado, persimmon and cherry blossom season (Nov-Dec).",
+      "Gateway to Glory Peak and Kapamodz\u00fc Peak.",
+      "About 70 km from Kohima; requires Inner Line Permit."
+    ]
+  },
+  {
+    "id": "glory-peak-pfutsero",
+    "name": "Glory Peak (Zhuketsu Peak)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Scenic peak near Pfutsero at approximately 2,600 m offering 360-degree views of valleys, floating clouds, and distant ranges including Mount Saramati; popular for sunrise and camping.",
+    "coordinates": {
+      "lat": 25.58,
+      "lon": 94.3
+    },
+    "tags": [
+      "nature",
+      "peak",
+      "viewpoint",
+      "sunrise",
+      "offbeat"
+    ],
+    "facts": [
+      "About 3-4 km from Pfutsero town centre.",
+      "Watchtower and eco-lodge facilities available.",
+      "Claims of views toward Mount Everest and Saramati on clear days.",
+      "Ideal for short hike or drive-up; camping possible.",
+      "Best October to March."
+    ]
+  },
+  {
+    "id": "kapamudzu-peak",
+    "name": "Kapam\u00fcdz\u00fc Peak (Kapamodzu)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Highest table mountain in Nagaland at 2,620 m near Zhavame village in Phek district, featuring flat summit, wildflower meadows (especially cosmos in October), and expansive views of Saramati range and surrounding hills.",
+    "coordinates": {
+      "lat": 25.31,
+      "lon": 94.17
+    },
+    "tags": [
+      "nature",
+      "peak",
+      "table-mountain",
+      "trekking",
+      "wildflowers"
+    ],
+    "facts": [
+      "Fourth-highest peak in Nagaland; highest tabletop.",
+      "Located above Zhavame Village, about 15-16 km from Pfutsero.",
+      "Vehicle-accessible with short walk to summit; entry fee applies.",
+      "Famous for seasonal wildflowers and rhododendrons.",
+      "Views of Saramati, Japf\u00fc and villages in Nagaland and Manipur."
+    ]
+  },
+  {
+    "id": "khezhakeno-village",
+    "name": "Khezhakeno Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Historic village in Phek district regarded as an ancestral origin point for several Naga groups, featuring traditional culture, Tso Tawo stone, and proximity to Chida/Loho Lake near the Manipur border.",
+    "coordinates": {
+      "lat": 25.51417,
+      "lon": 94.20833
+    },
+    "tags": [
+      "offbeat",
+      "heritage",
+      "village",
+      "chakhesang",
+      "history"
+    ],
+    "facts": [
+      "Elevation about 1,660 m; known locally as Kozabomi.",
+      "According to migration legends, many Naga tribes dispersed from here.",
+      "Home to Tso Tawo flat stone with associated folklore.",
+      "About 23 km from Pfutsero and 48 km from Kohima.",
+      "Chida/Loho Lake nearby on the Nagaland-Manipur border."
+    ]
+  },
+  {
+    "id": "tso-tawo-khezhakeno",
+    "name": "Tso Tawo",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Legendary flat stone at Khezhakeno village believed by ancestors to double the yield of paddy when a basket is sun-dried upon it; a cultural and mythological landmark.",
+    "coordinates": {
+      "lat": 25.514,
+      "lon": 94.208
+    },
+    "tags": [
+      "heritage",
+      "folklore",
+      "stone",
+      "spiritual",
+      "village"
+    ],
+    "facts": [
+      "Located in Khezhakeno village, Phek district.",
+      "Associated with ancestral beliefs about agricultural prosperity.",
+      "Part of official tourist places listed by Phek district administration.",
+      "Accessible by road from Pfutsero or Kohima.",
+      "Best visited with local guidance for cultural context."
+    ]
+  },
+  {
+    "id": "phek-town",
+    "name": "Phek Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "District headquarters of Phek in south-eastern Nagaland at about 1,524 m elevation, serving as an administrative and cultural centre for Chakhesang Naga communities amid hilly terrain.",
+    "coordinates": {
+      "lat": 25.7096,
+      "lon": 94.4644
+    },
+    "tags": [
+      "other",
+      "town",
+      "headquarters",
+      "chakhesang"
+    ],
+    "facts": [
+      "Elevation around 1,524 m.",
+      "Administrative seat of Phek district.",
+      "Gateway to eastern and southern areas of the district.",
+      "Predominantly Christian population with strong tribal traditions.",
+      "About 120 km from Kohima."
+    ]
+  },
+  {
+    "id": "zhavame-village",
+    "name": "Zhavame Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Organic vegetable village near Kapam\u00fcdz\u00fc Peak in Phek district, known for cabbage, potato cultivation and as a base for peak visits with traditional Chakhesang hospitality and terraced fields.",
+    "coordinates": {
+      "lat": 25.32,
+      "lon": 94.18
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "agriculture",
+      "organic",
+      "nature"
+    ],
+    "facts": [
+      "Declared a Vegetable Village by the Department of Horticulture.",
+      "Located at the base of Kapam\u00fcdz\u00fc Peak.",
+      "Offers homestays and cultural immersion.",
+      "Terraced fields and scenic agricultural landscapes.",
+      "About 15 km from Pfutsero."
+    ]
+  },
+  {
+    "id": "peren-town",
+    "name": "Peren Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "District headquarters of Peren at about 1,445 m elevation in the Barail range foothills, known as the Green District for its virgin forests and Zeliang-Kuki culture; gateway to Ntangki National Park and mountain peaks.",
+    "coordinates": {
+      "lat": 25.554,
+      "lon": 93.7406
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "gateway",
+      "hill",
+      "other"
+    ],
+    "facts": [
+      "Formed as 11th district of Nagaland in 2004 from Kohima.",
+      "Elevation approximately 1,445 m with cool climate.",
+      "Primary inhabitants are Zeliangrong (Zeme, Liangmai) and Kuki tribes.",
+      "About 95-100 km from Kohima and Dimapur.",
+      "Requires Inner Line Permit for non-residents."
+    ]
+  },
+  {
+    "id": "ntangki-national-park",
+    "name": "Ntangki National Park (Intanki)",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Nagaland\u2019s only national park spanning about 200-202 sq km of subtropical forest in Peren district, habitat for hoolock gibbon, mithun, tiger, sloth bear, hornbills and other Northeast fauna; established from 1923 reserve forest.",
+    "coordinates": {
+      "lat": 25.56,
+      "lon": 93.45
+    },
+    "tags": [
+      "wildlife",
+      "national-park",
+      "biodiversity",
+      "forest",
+      "conservation"
+    ],
+    "facts": [
+      "Declared reserved forest in 1923, wildlife sanctuary in 1975, national park in 1993.",
+      "Only national park in Nagaland; Important Bird Area.",
+      "Home to rare hoolock gibbon (found only in Nagaland among states) and wild buffalo (mithun).",
+      "About 37-40 km from Dimapur and Peren town.",
+      "Best visited October to March; entry permits may apply."
+    ]
+  },
+  {
+    "id": "mount-paona",
+    "name": "Mount Paona (Mt. Pauna)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Third-highest peak in Nagaland at around 2,062-2,486 m along the Benreu range in Peren district, offering panoramic valley views, rhododendrons, orchids, stone monoliths and trekking routes from Benreu village.",
+    "coordinates": {
+      "lat": 25.5,
+      "lon": 93.65
+    },
+    "tags": [
+      "nature",
+      "peak",
+      "trekking",
+      "viewpoint",
+      "biodiversity"
+    ],
+    "facts": [
+      "Part of Barail Range; Important Bird Area for Blyth\u2019s Tragopan.",
+      "About 35 km from Peren town and 6 km from Benreu village.",
+      "Features natural springs, man-made stone monoliths and dense forests.",
+      "Popular for day treks and camping; rhododendron blooms in season.",
+      "Elevation sources vary between ~2,062 m and 2,486 m."
+    ]
+  },
+  {
+    "id": "mount-kisa",
+    "name": "Mount Kisa (Mt. Kisha)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Southern peak near Nzauna village in Peren district close to the Manipur border, known for its wild, densely forested character, historical tribal frontier significance and expansive valley views.",
+    "coordinates": {
+      "lat": 25.234,
+      "lon": 93.569
+    },
+    "tags": [
+      "nature",
+      "peak",
+      "offbeat",
+      "trekking",
+      "border"
+    ],
+    "facts": [
+      "Located about 28 km from Peren town in Nzauna village.",
+      "Preserves a wild feel with rich flora and fauna.",
+      "Historically a point of contact between Naga tribes.",
+      "Offers breathtaking views of surrounding valleys and peaks.",
+      "Ideal for adventurous offbeat trips."
+    ]
+  },
+  {
+    "id": "puilwa-caves",
+    "name": "Puilwa Caves (Poilwa Caves)",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Series of natural caves at Puilwa (Poilwa) village in Peren district, historically significant as hideouts for Rani Gaidinliu in 1932 and later A.Z. Phizo during the Naga movement; cultural landmark for Zeliangrong people.",
+    "coordinates": {
+      "lat": 25.5637,
+      "lon": 93.8794
+    },
+    "tags": [
+      "heritage",
+      "caves",
+      "history",
+      "freedom-struggle",
+      "offbeat"
+    ],
+    "facts": [
+      "Rani Gaidinliu hid here for three days in 1932 before her arrest.",
+      "A.Z. Phizo used the caves in 1956 during the NNC movement.",
+      "About 30 km from Peren town; village offers cultural immersion.",
+      "Series of caves suitable for exploration with local guidance.",
+      "Important site for Naga history and folklore."
+    ]
+  },
+  {
+    "id": "benreu-village",
+    "name": "Benreu Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Tourist village at about 1,950 m in Peren district overlooking dense forests, known for Zeliang culture, traditional food like Kennie Nku, proximity to Mount Paona and community eco-tourism.",
+    "coordinates": {
+      "lat": 25.5723,
+      "lon": 93.8578
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "eco-tourism",
+      "culture",
+      "trekking-base"
+    ],
+    "facts": [
+      "Elevation around 1,950 m; popular for homestays and cultural stays.",
+      "Base for treks to Mount Paona, about 6 km away.",
+      "Known for traditional sticky rice bread Kennie Nku baked in stone kilns.",
+      "Rich local flora, fauna and views of virgin forests.",
+      "Supports community-based tourism initiatives."
+    ]
+  },
+  {
+    "id": "jalukie-town",
+    "name": "Jalukie Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Major town in Peren district\u2019s Jalukie Valley, known as the Rice Bowl of Nagaland for its fertile plains, midnight market for agricultural produce, and community conservation efforts protecting local forests.",
+    "coordinates": {
+      "lat": 25.6475,
+      "lon": 93.6693
+    },
+    "tags": [
+      "town",
+      "agriculture",
+      "market",
+      "valley",
+      "other"
+    ],
+    "facts": [
+      "Population about 8,700 (2011); planned urban area.",
+      "Famous Mid-Night Market for farm produce starting at midnight.",
+      "Villages recognized for biodiversity conservation awards.",
+      "Surrounded by hills; rivers feed into Dhansiri system.",
+      "About 40 km from Peren HQ."
+    ]
+  },
+  {
+    "id": "nzauna-village",
+    "name": "Nzauna Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Southern village in Nsong circle of Peren district near Mount Kisa and the Manipur border, offering access to wild peaks, traditional Zeliang life and offbeat exploration of remote forested areas.",
+    "coordinates": {
+      "lat": 25.234,
+      "lon": 93.569
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "border",
+      "nature",
+      "remote"
+    ],
+    "facts": [
+      "Population about 989 (2011); in Nsong administrative circle.",
+      "Gateway to Mount Kisa / Kisha.",
+      "Close to state border with Manipur.",
+      "Part of the district\u2019s virgin forest landscape.",
+      "Best visited with local guidance for remote access."
+    ]
+  },
+  {
+    "id": "tuensang-town",
+    "name": "Tuensang Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "District headquarters of Tuensang, the easternmost and historically largest district of Nagaland, situated at about 1371 m elevation. Serves as a cultural and administrative hub for Chang, Sangtam, Yimkhiung and Khiamniungan communities, with views of surrounding hills and proximity to the Indo-Myanmar border.",
+    "coordinates": {
+      "lat": 26.271559,
+      "lon": 94.831384
+    },
+    "tags": [
+      "town",
+      "hq",
+      "hill",
+      "gateway",
+      "culture"
+    ],
+    "facts": [
+      "Founded in 1947 as administrative center for former NEFA Tuensang Frontier Division",
+      "Elevation approximately 1371 metres (4498 feet)",
+      "Connected by NH-202; about 269 km from Kohima via Mokokchung",
+      "Population around 36,774 as per 2011 census"
+    ]
+  },
+  {
+    "id": "longtrok-village-living-stones",
+    "name": "Longtrok Village (Living Stones)",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Legendary village in Tuensang district featuring the six ancient megaliths known as Longtrok or Living Stones (Sangtams), associated with Chang and Ao Naga origin myths, Tsongliyangti and Chungliyangti civilizations. The stones are revered as personifications of ancestral deities.",
+    "coordinates": {
+      "lat": 26.26,
+      "lon": 94.61
+    },
+    "tags": [
+      "heritage",
+      "megaliths",
+      "offbeat",
+      "naga-origin",
+      "culture"
+    ],
+    "facts": [
+      "Name means 'Six Stones' in local dialect",
+      "Linked to ancestral origins of several Naga communities including Chang and Ao",
+      "Approximately 20-57 km from Tuensang town depending on route",
+      "Site of community archaeology and oral history preservation"
+    ]
+  },
+  {
+    "id": "chungliyimti-village",
+    "name": "Chungliyimti Village",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Ancestral village in Chare circle of Tuensang district, considered a dispersal point and origin site in Ao, Chang, Phom and Sangtam oral traditions. Features archaeological remains, pottery evidence and sites associated with Longtrok monoliths and early habitation.",
+    "coordinates": {
+      "lat": 26.2716,
+      "lon": 94.613
+    },
+    "tags": [
+      "heritage",
+      "archaeology",
+      "naga-origin",
+      "offbeat",
+      "village"
+    ],
+    "facts": [
+      "Oral traditions link it to emergence of Ao and related Naga progenitors from Longtrok stones",
+      "Site of archaeological excavations by Nagaland University researchers",
+      "Located in Chare circle, about 50 km from Tuensang town",
+      "Preserves community-based heritage and origin narratives"
+    ]
+  },
+  {
+    "id": "changsangmongko-village",
+    "name": "Changsangmongko Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Historic Chang Naga ancestral village between Tuensang and Hakchung, featuring the sacred Mullang raised platform symbolizing prosperity and community courts. Associated with Chang origin legends of emergence from a hole in the earth and early settlements.",
+    "tags": [
+      "offbeat",
+      "heritage",
+      "chang-naga",
+      "village",
+      "culture"
+    ],
+    "facts": [
+      "Ancestral place of origin for Chang Nagas; also called Changsang Mongku",
+      "About 24-25 km from Tuensang town near Hakchang",
+      "Site of community archaeology excavations",
+      "Known for traditional top-making, basket weaving and Chang cultural practices"
+    ]
+  },
+  {
+    "id": "chingmei-village",
+    "name": "Chingmei Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Traditional Chang Naga village in Chingmei circle of Tuensang district, known for scenic natural surroundings, preserved tribal lifestyle and cultural heritage amid hilly terrain. Serves as a circle headquarters with community forests and rural charm.",
+    "coordinates": {
+      "lat": 26.2421,
+      "lon": 94.9348
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "chang-naga",
+      "nature",
+      "culture"
+    ],
+    "facts": [
+      "Circle headquarters in Tuensang district",
+      "About 36 km from Tuensang town",
+      "Elevation around 1800 m with temperate climate",
+      "Population approximately 1,685 as per 2011 census"
+    ]
+  },
+  {
+    "id": "tsadang-village",
+    "name": "Tsadang Village",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Village in Chare area of Tuensang district famous for two ancient companion stone monoliths (Long Akang Threla) linked to legends of visiting friends and spiritual power. Complements the Longtrok six stones in local Naga mythological geography.",
+    "coordinates": {
+      "lat": 26.2615,
+      "lon": 94.615
+    },
+    "tags": [
+      "heritage",
+      "megaliths",
+      "offbeat",
+      "village",
+      "naga-folklore"
+    ],
+    "facts": [
+      "Located about 4 km from Tsongliyangti/Chungliyimti area",
+      "Stones associated with legends of friends who visited Longtrok",
+      "In Chare circle, roughly 50 km from Tuensang town",
+      "Part of the broader Longtrok cultural landscape"
+    ]
+  },
+  {
+    "id": "shilloi-lake-meluri",
+    "name": "Shilloi Lake (Lake Shilloi / L\u00fctsam)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Largest natural lake in Nagaland, foot- or heart-shaped, nestled in a pine-forested valley near L\u00fctsam in the Phokhungri area of Meluri district. Sacred to locals with legends of protective spirits; ideal for birdwatching, photography and peaceful retreats.",
+    "coordinates": {
+      "lat": 25.595379,
+      "lon": 94.793029
+    },
+    "tags": [
+      "nature",
+      "lake",
+      "birdwatching",
+      "meluri",
+      "pochury",
+      "offbeat"
+    ],
+    "facts": [
+      "Originally called L\u00fctsam meaning place where water is collected.",
+      "Elevation around 962 m; surface area about 8.2 hectares.",
+      "Known for migratory birds and fishing spots June-September.",
+      "Formerly listed under Phek; now in Meluri district (created 2024).",
+      "Accessible by road from Meluri or Phek towns."
+    ]
+  },
+  {
+    "id": "meluri-town",
+    "name": "Meluri Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Headquarters of Meluri district, heartland of the Pochury Naga tribe, known as the Land of Fortune for its minerals, biodiversity and tourism potential including nearby Shilloi Lake and Tizu River.",
+    "coordinates": {
+      "lat": 25.683665,
+      "lon": 94.626038
+    },
+    "tags": [
+      "town",
+      "hq",
+      "pochury",
+      "meluri",
+      "cultural"
+    ],
+    "facts": [
+      "Notified as Nagaland\u2019s 17th district on 2 November 2024.",
+      "Population of Meluri sub-division ~22,558 in 2011 Census.",
+      "Covers about 1,011 sq km with ~31 recognized villages.",
+      "Hosts local markets with Pochury crafts, brine salt and produce.",
+      "Best visited during festivals like Chaga Ngu."
+    ]
+  },
+  {
+    "id": "avakhung-border-village",
+    "name": "Avakhung (Avangkhu) Border Village and Trade Centre",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Remote border village and International Trade Centre on the India-Myanmar frontier in Meluri district, serving as a gateway for cross-border trade and cultural exchange with traditional Pochury architecture and views into Myanmar.",
+    "coordinates": {
+      "lat": 25.587033,
+      "lon": 94.865473
+    },
+    "tags": [
+      "offbeat",
+      "border",
+      "trade",
+      "village",
+      "meluri",
+      "pochury"
+    ],
+    "facts": [
+      "India\u2019s first village on the Indo-Myanmar border in this sector.",
+      "Features International Trade Centre for local crafts and produce.",
+      "Connected by NH 202K; road improvements ongoing.",
+      "Visited by Union ministers as part of Act East Policy focus.",
+      "Coordinates approximate from post office data."
+    ]
+  },
+  {
+    "id": "wazeho-salt-town",
+    "name": "Wazeho (Wazhiho) Salt / Brine Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Industrial and agricultural hub in Meluri known for traditional brine salt production, local markets and as an economic centre for the surrounding Pochury villages.",
+    "coordinates": {
+      "lat": 25.6129,
+      "lon": 94.70889
+    },
+    "tags": [
+      "other",
+      "salt",
+      "market",
+      "meluri",
+      "offbeat"
+    ],
+    "facts": [
+      "Famous for locally manufactured brine salt.",
+      "Serves as gateway to nearby natural attractions.",
+      "Part of Meluri district\u2019s mineral and agro potential.",
+      "Coordinates from mapping sources for Wazhiho."
+    ]
+  },
+  {
+    "id": "phokhungri-village",
+    "name": "Phokhungri Village and Area",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Traditional Pochury village and administrative circle near Shilloi Lake, offering authentic tribal culture, weaving, and access to border trails and natural landscapes in eastern Meluri.",
+    "coordinates": {
+      "lat": 25.609355,
+      "lon": 94.825344
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "pochury",
+      "meluri",
+      "cultural"
+    ],
+    "facts": [
+      "Near L\u00fctsam and Shilloi Lake.",
+      "Part of Phokhungri tehsil in Meluri district.",
+      "Known for community initiatives and cultural festivals.",
+      "Coordinates from village mapping sources."
+    ]
+  },
+  {
+    "id": "tizu-river-meluri",
+    "name": "Tizu River Meluri Section",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Scenic stretch of the Tizu River flowing eastward through Meluri district towards the Myanmar border and Chindwin River, popular for angling (Golden Mahseer), picnics, and proposed waterway projects.",
+    "coordinates": {
+      "lat": 25.65,
+      "lon": 94.7
+    },
+    "tags": [
+      "nature",
+      "river",
+      "angling",
+      "meluri",
+      "offbeat"
+    ],
+    "facts": [
+      "Flows east to join Chindwin in Myanmar.",
+      "Hosts angling competitions and eco-tourism potential.",
+      "Lifeline for Pochury communities.",
+      "Coordinates approximate for the Meluri section.",
+      "Best accessed from Meluri town with local guides."
+    ]
+  },
+  {
+    "id": "zanibu-peak",
+    "name": "Zanibu Peak (Mount Zanibu)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Prominent peak around 2,426 m in the Zanibu range near Meluri/Phek border, offering panoramic views, trekking trails through subtropical forests, and important bird area with species like Blyth\u2019s Tragopan and hornbills; nearby Dzudu Lake.",
+    "coordinates": {
+      "lat": 25.6833,
+      "lon": 94.35
+    },
+    "tags": [
+      "nature",
+      "peak",
+      "trekking",
+      "wildlife",
+      "meluri",
+      "phek-border"
+    ],
+    "facts": [
+      "Highest point in the local range at ~2426 m.",
+      "Key Biodiversity Area / Important Bird Area.",
+      "Trek from villages like Thuvopisumi or Dzulake.",
+      "Some sources associate with Meluri; historically Phek \u2014 border note.",
+      "Coordinates from KBA central point; verify locally."
+    ]
+  },
+  {
+    "id": "dzudu-lake",
+    "name": "Dzudu Lake",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Sacred crystal-clear lake near Zanibu Peak in the upper hills of Meluri/Phek area, believed protected by spirits, surrounded by dense forest and popular for short hikes and meditation.",
+    "coordinates": {
+      "lat": 25.68,
+      "lon": 94.35
+    },
+    "tags": [
+      "nature",
+      "lake",
+      "sacred",
+      "offbeat",
+      "meluri"
+    ],
+    "facts": [
+      "Associated with Chakhesang/Pochury folklore.",
+      "Accessible via short hike from base villages.",
+      "Part of the Zanibu trekking circuit.",
+      "Coordinates approximate near Zanibu Peak.",
+      "Best October to May."
+    ]
+  },
+  {
+    "id": "wokha-town",
+    "name": "Wokha Town",
+    "state": "Nagaland",
+    "category": "hill-station",
+    "description": "District headquarters of Wokha, a scenic hill town of the Lotha Naga tribe known as the Land of Plenty, with panoramic views, traditional culture and proximity to key attractions.",
+    "coordinates": {
+      "lat": 26.0963,
+      "lon": 94.2544
+    },
+    "tags": [
+      "hill-station",
+      "town",
+      "lotha",
+      "culture",
+      "wokha"
+    ],
+    "facts": [
+      "HQ of Wokha district; elevation around 1,313 m.",
+      "Inhabited mainly by Lotha Nagas; hosts Tokhu Emong festival in November.",
+      "About 75-80 km north of Kohima.",
+      "Gateway to Mount Tiyi, Doyang and Amur Falcon sites.",
+      "Best visited October to March."
+    ]
+  },
+  {
+    "id": "mount-tiyi-wokha",
+    "name": "Mount Tiyi",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Highest peak in Wokha district (approx. 1,969 m), sacred to the Lotha Nagas as the abode of departed souls or Mountain of Life, with nature trails, rhododendrons and panoramic views.",
+    "coordinates": {
+      "lat": 26.12,
+      "lon": 94.3
+    },
+    "tags": [
+      "nature",
+      "peak",
+      "trekking",
+      "spiritual",
+      "lotha",
+      "sacred"
+    ],
+    "facts": [
+      "Also called Tiyi Enung; highest in district.",
+      "Lotha folklore: abode of departed souls and site of a mythical orchard.",
+      "Rhododendrons and wildflowers bloom in season.",
+      "Short day trek from Wokha town with viewpoints.",
+      "Popular for rock climbing in dry months."
+    ]
+  },
+  {
+    "id": "doyang-hydro-project",
+    "name": "Doyang Hydro Project and Reservoir",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "75 MW rockfill dam and large reservoir on the Doyang River, scenic watersports zone and primary habitat for the seasonal Amur Falcon congregation, surrounded by hills.",
+    "coordinates": {
+      "lat": 26.229,
+      "lon": 94.297
+    },
+    "tags": [
+      "nature",
+      "reservoir",
+      "dam",
+      "wildlife",
+      "birdwatching",
+      "watersports"
+    ],
+    "facts": [
+      "Commissioned 2000 by NEEPCO; 75 MW capacity.",
+      "World\u2019s largest known Amur Falcon roosting site in Oct-Nov.",
+      "About 18-26 km from Wokha town.",
+      "Tourist amenities including reception centre and log huts under development.",
+      "Ideal for picnics, boating and photography."
+    ]
+  },
+  {
+    "id": "pangti-village",
+    "name": "Pangti Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Large traditional Lotha Naga village near Doyang, famous as the Falcon Capital of the World for community-led conservation of the migratory Amur Falcon.",
+    "coordinates": {
+      "lat": 26.2595,
+      "lon": 94.321
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "wildlife",
+      "amur-falcon",
+      "conservation",
+      "lotha"
+    ],
+    "facts": [
+      "Population over 7,800 (2011); Sungro Circle.",
+      "Model for Amur Falcon protection after past hunting issues.",
+      "Camping sites provided by villagers during falcon season (mid-Oct to early Nov).",
+      "About 20 km from Wokha; authentic traditional houses and culture.",
+      "Best for birdwatching October-November."
+    ]
+  },
+  {
+    "id": "totsu-cliff",
+    "name": "Totsu Cliff (Mount Totsu)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Dramatic cliff and peak at about 1,250 m offering panoramic valley views, rock climbing opportunities and nearby lakes steeped in Lotha folklore of guardian spirits.",
+    "coordinates": {
+      "lat": 26.15,
+      "lon": 94.22
+    },
+    "tags": [
+      "nature",
+      "cliff",
+      "viewpoint",
+      "rock-climbing",
+      "folklore"
+    ],
+    "facts": [
+      "Approximately 25 km from Wokha town.",
+      "Folklore: guarded by a giant snake and crab; linked to lakes and Nsantbung legend.",
+      "Base camp facilities by Tourism Department.",
+      "Ideal for adventure, photography and picnics.",
+      "Best October to February."
+    ]
+  },
+  {
+    "id": "liphanyan-governors-camp",
+    "name": "Liphanyan Governor\u2019s Camp",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Scenic riverside camp and picnic site on the Doyang River in the foothills, historically a retreat for governors, ideal for angling, rafting, camping and nature walks.",
+    "coordinates": {
+      "lat": 26.1,
+      "lon": 94.2
+    },
+    "tags": [
+      "offbeat",
+      "nature",
+      "picnic",
+      "angling",
+      "rafting",
+      "camp"
+    ],
+    "facts": [
+      "About 43-50 km from Dimapur; accessible from Wokha.",
+      "Overlooks meandering Doyang River amid forests.",
+      "Popular for picnics, fishing and light adventure.",
+      "Former preferred retreat for state governors.",
+      "Best visited October to February."
+    ]
+  },
+  {
+    "id": "vankhosung-village",
+    "name": "Vankhosung Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Traditional Lotha Naga village near Wokha town with wooden houses, warm hospitality, views of surrounding hills and proximity to cultural sites.",
+    "coordinates": {
+      "lat": 26.1118,
+      "lon": 94.2428
+    },
+    "tags": [
+      "offbeat",
+      "village",
+      "lotha",
+      "culture",
+      "heritage"
+    ],
+    "facts": [
+      "Part of Wokha agglomeration; about 2 km from town centre.",
+      "Traditional architecture and local crafts.",
+      "Site of historical Baptist church significance for Lotha community.",
+      "Homestays and resorts nearby for immersive stays.",
+      "Ideal for cultural interaction year-round."
+    ]
+  },
+  {
+    "id": "amur-falcon-roosting-site",
+    "name": "Amur Falcon Roosting Site (Doyang Valley)",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Globally significant bottleneck site near Pangti and Doyang Reservoir where hundreds of thousands to over a million Amur Falcons roost during autumn migration from Siberia to Africa.",
+    "coordinates": {
+      "lat": 26.23,
+      "lon": 94.3
+    },
+    "tags": [
+      "wildlife",
+      "birdwatching",
+      "amur-falcon",
+      "migration",
+      "conservation"
+    ],
+    "facts": [
+      "Known as Amur Falcon capital of the world.",
+      "Peak viewing second week of October to first week of November.",
+      "Community conservation success story after earlier threats.",
+      "Villagers provide camping; respect silence and local rules.",
+      "Part of Doyang Reservoir ecosystem."
+    ]
+  },
+  {
+    "id": "mount-saramati-kiphire",
+    "name": "Mount Saramati",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Highest peak in Nagaland at approximately 3,826\u20133,841 m on the India-Myanmar border near Thanamir village in Kiphire district. Popular for trekking with panoramic views; base at Thanamir known for apple orchards and annual festival.",
+    "coordinates": {
+      "lat": 25.74,
+      "lon": 95.0375
+    },
+    "tags": [
+      "peak",
+      "trekking",
+      "border",
+      "highest",
+      "kiphire",
+      "saramati"
+    ],
+    "facts": [
+      "Highest peak in Nagaland and an ultra-prominent peak of Southeast Asia.",
+      "Located near Thanamir village; best trekking season October-November, possible snowfall in winter.",
+      "Forms natural boundary with Myanmar's Sagaing Region.",
+      "Surrounded by rich biodiversity including orchids and rhododendrons."
+    ]
+  },
+  {
+    "id": "fakim-wildlife-sanctuary-kiphire",
+    "name": "Fakim Wildlife Sanctuary",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Small remote wildlife sanctuary (642 ha) at the foothills of Mount Saramati near the India-Myanmar border in Pungro circle, Kiphire. Home to Blyth\u2019s Tragopan (state bird), hoolock gibbons, and diverse highland fauna.",
+    "coordinates": {
+      "lat": 25.8255,
+      "lon": 94.9544
+    },
+    "tags": [
+      "wildlife",
+      "sanctuary",
+      "border",
+      "tragopan",
+      "kiphire",
+      "fakim"
+    ],
+    "facts": [
+      "Established in 1983; altitude ranges 1,700\u20133,000 m.",
+      "Gateway via Fakim and Vongtsuwong villages; requires local guides.",
+      "Part of Indo-Burma biodiversity hotspot; important wildlife corridor.",
+      "Nearest major access from Pungro town or Kiphire HQ."
+    ]
+  },
+  {
+    "id": "mimi-cave-kiphire",
+    "name": "Mimi Cave (Renyak Khen)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Limestone cave complex near Mimi village in Pungro subdivision of Kiphire district. Features multiple caves with bats and local cultural significance; accessible by short walk from the village.",
+    "coordinates": {
+      "lat": 25.715,
+      "lon": 94.91
+    },
+    "tags": [
+      "cave",
+      "limestone",
+      "offbeat",
+      "kiphire",
+      "mimi"
+    ],
+    "facts": [
+      "Official tourist place listed by Kiphire district administration.",
+      "Series of caves at 300\u2013400 feet elevation near Mimi village.",
+      "Shelters wildlife including bats; archaeological interest noted in some reports.",
+      "Near Sukhayap cliff (Lover\u2019s Paradise) folklore site."
+    ]
+  },
+  {
+    "id": "thanamir-village-kiphire",
+    "name": "Thanamir Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Frontier Naga village at the foot of Mount Saramati in Khongsa circle, Kiphire. Known for apple orchards, annual Apple Festival, and as the primary base for treks to the peak near the Myanmar border.",
+    "coordinates": {
+      "lat": 25.777,
+      "lon": 94.954
+    },
+    "tags": [
+      "village",
+      "apple",
+      "trek-base",
+      "border",
+      "kiphire",
+      "thanamir"
+    ],
+    "facts": [
+      "Last inhabited village before Saramati peak; hosts annual Apple Festival.",
+      "Population around 746 (Census 2011); Sangtam and other tribes.",
+      "Approx 83 km from Kiphire town; local guides available for treks.",
+      "Surrounded by temperate forest and horticultural plots."
+    ]
+  },
+  {
+    "id": "kiphire-town",
+    "name": "Kiphire Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "District headquarters of Kiphire at about 896 m elevation, serving as gateway to Mount Saramati and eastern Nagaland. Meeting point of Sangtam, Yimkhiung and Sumi tribes; base for exploring caves, sanctuary and border areas.",
+    "coordinates": {
+      "lat": 25.888,
+      "lon": 94.785
+    },
+    "tags": [
+      "town",
+      "hq",
+      "gateway",
+      "kiphire",
+      "market"
+    ],
+    "facts": [
+      "HQ of Kiphire district (created 2003 from Tuensang); ~254 km from Kohima.",
+      "Elevation approx. 896 m; connected by NH-155 to other districts.",
+      "Local markets offer traditional Naga textiles and produce.",
+      "Nearest urban center for Saramati treks and Fakim Sanctuary."
+    ]
+  },
+  {
+    "id": "pungro-town-kiphire",
+    "name": "Pungro Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Major town and circle headquarters in Kiphire district, serving as key access point to Fakim Wildlife Sanctuary, Mimi area and Saramati approaches near the Myanmar border.",
+    "coordinates": {
+      "lat": 25.812,
+      "lon": 94.842
+    },
+    "tags": [
+      "town",
+      "gateway",
+      "pungro",
+      "kiphire"
+    ],
+    "facts": [
+      "Circle HQ under Kiphire; important for sanctuary and cave visits.",
+      "Population includes Pungro HQ and village settlements.",
+      "Road connectivity from Kiphire town; local transport available.",
+      "Base for eastern border tourism circuits."
+    ]
+  },
+  {
+    "id": "zungki-river-kiphire",
+    "name": "Zungki River",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Major river flowing through Kiphire district with potential for nature walks, birdwatching and future water-based activities. Part of the district\u2019s rich aquatic and forest ecosystem near Saramati range.",
+    "coordinates": {
+      "lat": 25.85,
+      "lon": 94.8
+    },
+    "tags": [
+      "river",
+      "nature",
+      "kiphire",
+      "zungki"
+    ],
+    "facts": [
+      "Mentioned in official district tourism and adventure resources.",
+      "Supports local biodiversity and potential rafting/canoeing.",
+      "Flows near district HQ and rural settlements.",
+      "Coordinates approximate for main section; verify locally."
+    ]
+  },
+  {
+    "id": "noklak-town-nagaland",
+    "name": "Noklak Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "District headquarters of Noklak, the easternmost district of Nagaland and Khiamniungan Naga heartland, nestled at about 1524 m elevation near the India-Myanmar border. Gateway for exploring frontier villages, crafts and remote peaks.",
+    "coordinates": {
+      "lat": 26.2055,
+      "lon": 95.0151
+    },
+    "tags": [
+      "hill-town",
+      "district-hq",
+      "khiamniungan",
+      "border"
+    ],
+    "facts": [
+      "Created as district in 2017 from Tuensang; HQ of Khiamniungan tribe",
+      "Elevation around 1524 m; population about 7674 (2011)",
+      "Base for visiting Chipur caves, Wui blacksmithing and Mount Khelia",
+      "Sources: Wikipedia, noklak.nic.in"
+    ]
+  },
+  {
+    "id": "chipur-village-caves-noklak",
+    "name": "Chipur Village and Limestone Caves",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Remote village in Thonoknyu circle famous for complex limestone cave system including Piolingka Cave (about 300 ft deep), ideal for spelunking, rock-climbing and trekking. Recent archaeological excavations revealed prehistoric habitation dating to around 1900 BC with millet farming evidence.",
+    "coordinates": {
+      "lat": 25.9815,
+      "lon": 95.0045
+    },
+    "tags": [
+      "caves",
+      "spelunking",
+      "archaeology",
+      "adventure",
+      "offbeat"
+    ],
+    "facts": [
+      "Official tourist place 62 km from Noklak HQ; known for karst features",
+      "Geo-tourism potential assessed by DGM Nagaland; Piolingka Cave highlighted",
+      "2026 excavations by Nagaland University found 3500+ year old settlement",
+      "Sources: noklak.nic.in, Morung Express, Nagaland University reports"
+    ]
+  },
+  {
+    "id": "wui-village-noklak",
+    "name": "Wui Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Unique Khiamniungan village known for traditional pottery, blacksmithy and primitive iron ore extraction and metallurgy. Offers trekking to Mount Khulia and scenic geological terrain; dialect and crafts make it a cultural hidden gem.",
+    "coordinates": {
+      "lat": 26.053,
+      "lon": 95.015
+    },
+    "tags": [
+      "crafts",
+      "blacksmithing",
+      "pottery",
+      "trekking",
+      "khiamniungan"
+    ],
+    "facts": [
+      "Official tourist place; specialty in potteries and blacksmithy",
+      "Age-old iron metallurgy using primitive tools still practiced",
+      "Trekking base to picturesque Mt. Khulia / Khelia",
+      "Sources: noklak.nic.in, Wikipedia"
+    ]
+  },
+  {
+    "id": "choklangan-village-noklak",
+    "name": "Choklangan Village",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Small scenic village between lofty mountains including Khulia King, known for rich biodiversity, fine craftsmanship, handlooms and indigenous nettle fibre (Ehlon-Niu) work. Adventure spots include King Shey, Putsa Shing and Tsonniu Shing; base for Mount Khelia approaches.",
+    "coordinates": {
+      "lat": 26.1038,
+      "lon": 95.0837
+    },
+    "tags": [
+      "nature",
+      "crafts",
+      "handloom",
+      "adventure",
+      "offbeat"
+    ],
+    "facts": [
+      "57 km from Noklak HQ; serene landscape with biodiversity",
+      "Artisans expert in Ehlon-Niu indigenous nettle fibre",
+      "Near Mount Kh\u00fclio-King (Khelia), second highest peak in Nagaland",
+      "Sources: noklak.nic.in, Wikipedia"
+    ]
+  },
+  {
+    "id": "mount-khulio-king-khelia-noklak",
+    "name": "Mount Kh\u00fclio-King (Khelia King)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Second highest peak in Nagaland at 3462 m in the Patkai Range along the India-Myanmar border. Sacred to Khiamniungan people, habitat for Blyth's Tragopan; accessible via Choklangan or Wui with challenging treks and mountaineering potential.",
+    "coordinates": {
+      "lat": 26.0733,
+      "lon": 95.185
+    },
+    "tags": [
+      "peak",
+      "trekking",
+      "border",
+      "mountaineering",
+      "wildlife"
+    ],
+    "facts": [
+      "Elevation 3462 m; second highest after Mount Saramati",
+      "Lies in Noklak district on Indo-Myanmar border",
+      "Accessible from Choklangan/Wui villages; expeditions conducted",
+      "Sources: Wikipedia, official district records"
+    ]
+  },
+  {
+    "id": "pangsha-village-noklak",
+    "name": "Pangsha Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Border village near the India-Myanmar frontier in Noklak district, offering views of the international boundary and shared Khiamniungan heritage. Known for scenic mountain ridges and as a gateway point for frontier exploration.",
+    "coordinates": {
+      "lat": 26.2604,
+      "lon": 95.0984
+    },
+    "tags": [
+      "border",
+      "village",
+      "offbeat",
+      "viewpoint"
+    ],
+    "facts": [
+      "Located near Indo-Myanmar border; approx 26.26 N, 95.10 E",
+      "Part of Noklak tehsil; gateway for border viewpoints",
+      "Khiamniungan cultural area with traditional practices",
+      "Sources: villageinfo, tourism guides"
+    ]
+  },
+  {
+    "id": "nokyan-village-noklak",
+    "name": "Nokyan Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Traditional Khiamniungan hamlet near Noklak showcasing ancestral thatched structures, backstrap looms and living cultural practices amid verdant landscapes. Offbeat spot for experiencing frontier Naga life.",
+    "coordinates": {
+      "lat": 26.2,
+      "lon": 95.02
+    },
+    "tags": [
+      "village",
+      "heritage",
+      "crafts",
+      "offbeat"
+    ],
+    "facts": [
+      "Near Noklak Town; known for traditional living history",
+      "Features ancestral dormitories and textile looms",
+      "Approximate coordinates near district HQ",
+      "Sources: tourism guides, Hidden Routes"
+    ]
+  },
+  {
+    "id": "langnyu-river-noklak",
+    "name": "Langnyu River Picnic Spot",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Tranquil riverside area along the Langnyu River near Noklak, popular local picnic and recreation spot with clean waters and scenic backdrop of border hills.",
+    "coordinates": {
+      "lat": 26.21,
+      "lon": 95.02
+    },
+    "tags": [
+      "river",
+      "picnic",
+      "nature"
+    ],
+    "facts": [
+      "Riverside picnic spot near Noklak Town",
+      "Scenic views of Indo-Myanmar border hills",
+      "Local recreation area for Khiamniungan community",
+      "Sources: local tourism listings"
+    ]
+  },
+  {
+    "id": "longleng-town",
+    "name": "Longleng Town",
+    "state": "Nagaland",
+    "category": "hill-station",
+    "description": "District headquarters of Longleng at about 1,066 m elevation, inhabited by Phom Nagas. Known for scenic hill views, traditional handicrafts (pottery, bamboo, shawls), and as gateway to Phom villages and nature spots along Dikhu and Yongam rivers.",
+    "coordinates": {
+      "lat": 26.4685,
+      "lon": 94.8092
+    },
+    "tags": [
+      "hill-station",
+      "phom-naga",
+      "handicrafts",
+      "hq",
+      "scenic"
+    ],
+    "facts": [
+      "HQ of Longleng district formed 2004 from Tuensang",
+      "Elevation approximately 1,066 m",
+      "Phom Naga heartland; Monyu festival nearby",
+      "Known as District of Handicrafts"
+    ]
+  },
+  {
+    "id": "bhumnyu-village",
+    "name": "Bhumnyu Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Traditional Phom Naga village near Longleng town, featuring typical settlement patterns, morungs, and access to historical Ahom Raja caves. Offers authentic insight into hill community life and Phom culture.",
+    "coordinates": {
+      "lat": 26.54,
+      "lon": 94.853
+    },
+    "tags": [
+      "village",
+      "phom",
+      "offbeat",
+      "traditional",
+      "morung"
+    ],
+    "facts": [
+      "About 5-6 km from Longleng town",
+      "Home to Ahom Raja / Yongshem Cave",
+      "Traditional Phom architecture and lifestyle",
+      "Popular for cultural visits"
+    ]
+  },
+  {
+    "id": "ahom-raja-cave-bhumnyu",
+    "name": "Ahom Raja Cave (Yongshem Cave)",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Historic cave at Bhumnyu associated with Ahom King Gadapani (Godadhar Singha) who took refuge here in the 17th century while fleeing political rivals. Features intriguing rock structures; listed as tourist attraction by district authorities.",
+    "coordinates": {
+      "lat": 26.54,
+      "lon": 94.85
+    },
+    "tags": [
+      "cave",
+      "heritage",
+      "ahom",
+      "history",
+      "offbeat"
+    ],
+    "facts": [
+      "Approximately 3-15 min drive from Longleng",
+      "Linked to Ahom-Naga historical ties",
+      "Also known as Yongshem or Ahom Stone Cave",
+      "Mentioned on longleng.nic.in and DIPR lists"
+    ]
+  },
+  {
+    "id": "pongo-village",
+    "name": "Pongo Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Phom Naga village about 8-10 km from Longleng, traditional site for Monyu festival celebrations. Known for pottery traditions, scenic setting near Shamnyu Lake, and authentic tribal life on the Longleng-Mon border area.",
+    "coordinates": {
+      "lat": 26.4847,
+      "lon": 94.8681
+    },
+    "tags": [
+      "village",
+      "phom",
+      "festival",
+      "pottery",
+      "offbeat"
+    ],
+    "facts": [
+      "Traditional venue for Monyu festival",
+      "Coordinates 26.4847 N, 94.8681 E",
+      "About 8 km west of Longleng",
+      "One of last potter villages in region"
+    ]
+  },
+  {
+    "id": "shamnyu-lake-pongo",
+    "name": "Shamnyu Lake",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Lake at Pongo village, listed among tourist attractions in Longleng district. Provides scenic natural beauty amid Phom hills, suitable for quiet visits and photography.",
+    "coordinates": {
+      "lat": 26.485,
+      "lon": 94.868
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "scenic",
+      "pongo"
+    ],
+    "facts": [
+      "Located at Pongo village",
+      "Listed on DIPR Nagaland tourist attractions",
+      "Part of official district tourism spots",
+      "Surrounded by Phom Naga landscape"
+    ]
+  },
+  {
+    "id": "yachem-village",
+    "name": "Yachem Village",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Phom village featuring preserved Yakang Morung and stone pillars, reflecting traditional Naga village organization and youth education systems. Offers cultural heritage experience with scenic aerial views of surrounding hills.",
+    "coordinates": {
+      "lat": 26.52,
+      "lon": 94.72
+    },
+    "tags": [
+      "village",
+      "morung",
+      "heritage",
+      "stone-pillars",
+      "phom"
+    ],
+    "facts": [
+      "Yakang Morung traditional structure",
+      "Stone pillars noted on DIPR list",
+      "Approx coordinates from map sources",
+      "Cultural and scenic destination"
+    ]
+  },
+  {
+    "id": "dikhu-river-longleng",
+    "name": "Dikhu River (Longleng section)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Prominent river flowing through Longleng and Mokokchung districts, with picnic spots, sandy banks, fishing, and scenic views. Official tourist attraction offering serene outdoor recreation and birdwatching opportunities.",
+    "coordinates": {
+      "lat": 26.5,
+      "lon": 94.8
+    },
+    "tags": [
+      "river",
+      "nature",
+      "picnic",
+      "fishing",
+      "scenic"
+    ],
+    "facts": [
+      "Listed on longleng.nic.in as tourist place",
+      "Flows across Longleng and Mokokchung",
+      "Popular for picnics and angling",
+      "Tributary of Brahmaputra system"
+    ]
+  },
+  {
+    "id": "tamlu-town",
+    "name": "Tamlu Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Sub-divisional headquarters in Longleng district, serving as a gateway to northern villages and river areas. Features local Phom culture and access to nearby nature and heritage spots.",
+    "coordinates": {
+      "lat": 26.6815,
+      "lon": 94.7493
+    },
+    "tags": [
+      "town",
+      "sub-division",
+      "gateway",
+      "phom"
+    ],
+    "facts": [
+      "ADC office located here",
+      "Coordinates approx 26.6815 N, 94.7493 E",
+      "Pin code 798618",
+      "Northern administrative center"
+    ]
+  },
+  {
+    "id": "yingnyu-peak",
+    "name": "Yingnyu Peak (Yingnyi\u00fcshang)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Highest peak in Longleng district at approximately 2,500 m in the south-eastern part bordering Tuensang. Biodiversity hotspot with tropical rainforest, suitable for trekking and views of the Patkai range.",
+    "coordinates": {
+      "lat": 26.35,
+      "lon": 94.9
+    },
+    "tags": [
+      "peak",
+      "nature",
+      "trek",
+      "biodiversity",
+      "highest"
+    ],
+    "facts": [
+      "Approx 2500 m elevation",
+      "Highest in Longleng district",
+      "Biodiversity hotspot",
+      "SE part near Tuensang border"
+    ]
+  },
+  {
+    "id": "tangha-village-lake",
+    "name": "Tangha Village and Lake",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Village with Tangha Lake and traditional Jechong Morung, offering offbeat cultural and natural experiences in Phom territory. Listed among district attractions for lake and architecture.",
+    "coordinates": {
+      "lat": 26.6,
+      "lon": 94.75
+    },
+    "tags": [
+      "village",
+      "lake",
+      "morung",
+      "offbeat",
+      "phom"
+    ],
+    "facts": [
+      "Tangha Lake listed by DIPR",
+      "Jechong Morung traditional structure",
+      "Near Tamlu area",
+      "Cultural and scenic stop"
+    ]
+  },
+  {
+    "id": "shamator-town-nagaland",
+    "name": "Shamator Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Headquarters of Shamator district, the 16th and one of the newest districts of Nagaland formed in 2022 from parts of Tuensang and Kiphire, known as the Brotherhood District and home to Yimkhiung and Tikhir Naga tribes.",
+    "coordinates": {
+      "lat": 26.0745,
+      "lon": 94.8554
+    },
+    "tags": [
+      "headquarters",
+      "gateway",
+      "hill-town"
+    ],
+    "facts": [
+      "Lies in Shamator district, Nagaland at about 1800 m elevation",
+      "Created as district HQ on 4 March 2022",
+      "Base for exploring Zungki River and surrounding Yimkhiung villages",
+      "Sources: Wikipedia, shamator.nic.in"
+    ]
+  },
+  {
+    "id": "yakor-village-nagaland",
+    "name": "Yakor Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Yimkhiung Naga village about 12 km from Shamator town, offering authentic tribal culture, traditional houses, agricultural fields and scenic ridge views in the eastern hills.",
+    "coordinates": {
+      "lat": 26.1542,
+      "lon": 94.8395
+    },
+    "tags": [
+      "village",
+      "tribal-culture",
+      "offbeat",
+      "yimkhiung"
+    ],
+    "facts": [
+      "Lies in Shamator district, Nagaland; population about 1078 (2011)",
+      "Known for traditional Yimkhiung lifestyle and crafts",
+      "Accessible as a cultural day visit from Shamator HQ",
+      "Sources: Wikipedia, Census 2011, OSM"
+    ]
+  },
+  {
+    "id": "sangphur-village-nagaland",
+    "name": "Sangphur Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "One of the larger villages in Shamator circle with a population over 2300, featuring traditional Naga settlement patterns, community life and proximity to the district headquarters for cultural immersion.",
+    "coordinates": {
+      "lat": 26.1453,
+      "lon": 94.8543
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "community"
+    ],
+    "facts": [
+      "Lies in Shamator district, Nagaland; population 2314 (2011)",
+      "About 10 km from Shamator HQ",
+      "Part of the official recognized villages list",
+      "Sources: Census, shamator.nic.in, postal data"
+    ]
+  },
+  {
+    "id": "chessore-nagaland",
+    "name": "Chessore",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Sub-divisional headquarters and village cluster in Shamator district, serving as an administrative and cultural center for the Chessore area with surrounding villages and local festivals.",
+    "coordinates": {
+      "lat": 26.0918,
+      "lon": 94.749
+    },
+    "tags": [
+      "sub-division",
+      "gateway",
+      "rural"
+    ],
+    "facts": [
+      "Lies in Shamator district, Nagaland; Chessore Sub-Division",
+      "Host to local sports meets and community events",
+      "Part of Shamator-Chessore assembly constituency",
+      "Sources: official NIC village lists, OSM, local reports"
+    ]
+  },
+  {
+    "id": "shamator-village-nagaland",
+    "name": "Shamator Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Historic village adjacent to the district headquarters, inhabited primarily by Yimkhiung Nagas, offering insights into traditional architecture, community life and the area's tribal heritage.",
+    "coordinates": {
+      "lat": 26.07,
+      "lon": 94.85
+    },
+    "tags": [
+      "village",
+      "heritage",
+      "offbeat",
+      "yimkhiung"
+    ],
+    "facts": [
+      "Lies in Shamator district, Nagaland; population about 1159 (2011)",
+      "Recognized village listed on official district site",
+      "Close to HQ for easy cultural visits",
+      "Coordinates approximate; Sources: Census, shamator.nic.in"
+    ]
+  },
+  {
+    "id": "metumnyo-festival-grounds-nagaland",
+    "name": "Met\u00fcmnyo Festival Grounds",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Venue for the traditional five-day harvest festival of the Yimkhiung tribe held in August after millet harvest, featuring communal rituals, dances, youth engagements and prayers for the departed.",
+    "coordinates": {
+      "lat": 26.0745,
+      "lon": 94.8554
+    },
+    "tags": [
+      "festival",
+      "cultural",
+      "yimkhiung",
+      "harvest"
+    ],
+    "facts": [
+      "Celebrated in the second week of August in Shamator district",
+      "Includes cleaning rituals, path repairs and soul prayers",
+      "Official festival listed on shamator.nic.in",
+      "Best experienced during festival period; Sources: official NIC"
+    ]
+  },
+  {
+    "id": "zungki-river-valley-picnic-nagaland",
+    "name": "Zungki River Valley Picnic Spot",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Wide valley basin along the Zungki River near Shamator offering flat sandy areas for family picnics, shallow pools and views of surrounding forested hills in a peaceful remote setting.",
+    "coordinates": {
+      "lat": 26.03,
+      "lon": 94.83
+    },
+    "tags": [
+      "picnic",
+      "river",
+      "nature",
+      "family"
+    ],
+    "facts": [
+      "Popular local day-trip destination in Shamator district",
+      "Features sandy banks and forest surroundings",
+      "Accessible from Shamator town via river crossings",
+      "Coordinates approximate; Sources: local tourism descriptions, official river page"
+    ]
+  },
+  {
+    "id": "tseminyu-town",
+    "name": "Tseminyu Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "District headquarters of Tseminyu (created 2021), home of the Rengma Naga tribe. Historic administrative centre on NH-2 about 50-55 km from Kohima, serving as base for Rengma culture, Ngada festival and eco-tourism circuits including Sendenyu and Nsonji Lake.",
+    "coordinates": {
+      "lat": 25.9247,
+      "lon": 94.2149
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "rengma",
+      "gateway",
+      "hill"
+    ],
+    "facts": [
+      "HQ of Tseminyu district (13th of Nagaland, formed Dec 2021)",
+      "Elevation around 1260 m",
+      "About 50-55 km from Kohima on NH-2",
+      "Rengma Naga heartland; Ngada festival in late November",
+      "Base for community conservation and rural tourism"
+    ]
+  },
+  {
+    "id": "sendenyu-community-biodiversity-reserve",
+    "name": "Sendenyu Community Biodiversity & Wildlife Reserve",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Community-managed biodiversity and wildlife reserve covering about 18-22 sq km at Sendenyu village, established in 2001 by local Rengma community law banning hunting and extraction. Recognized for successful conservation, hiking, nature viewing and eco-tourism; includes Biodiversity Education Experience Center.",
+    "coordinates": {
+      "lat": 25.9314,
+      "lon": 94.1501
+    },
+    "tags": [
+      "wildlife",
+      "community-conservation",
+      "nature",
+      "eco-tourism",
+      "offbeat"
+    ],
+    "facts": [
+      "Community initiative since 1 Jan 2001",
+      "Area ~18-22 sq km of community-donated land",
+      "Official tourist place of Tseminyu district",
+      "Multiple awards for conservation excellence",
+      "Base for hiking and responsible tourism"
+    ]
+  },
+  {
+    "id": "nsonji-lake",
+    "name": "Nsonji Lake",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Scenic lake at New Sendenyu village in Tseminyu district, popular for camping, picnics, birdwatching and nature immersion amid the community biodiversity area. Rejuvenated under MGNREGS; maximum depth around 7.6 m; ideal offbeat nature stop.",
+    "coordinates": {
+      "lat": 25.9245,
+      "lon": 94.1061
+    },
+    "tags": [
+      "lake",
+      "nature",
+      "camping",
+      "birdwatching",
+      "offbeat"
+    ],
+    "facts": [
+      "Located at Sendenyu / New Sendenyu",
+      "Coords approx 25\u00b055'28\"N 94\u00b006'22\"E",
+      "Altitude ~810 m",
+      "Part of Sendenyu eco-tourism destination",
+      "Rejuvenation project completed; popular camping site"
+    ]
+  },
+  {
+    "id": "mount-terogvu",
+    "name": "Mount Terogvu (Terogvuthun Peak)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Highest point in Tseminyu district at approximately 1723-1735 m, accessible by short hike from Terogvunyu village. Features a prayer tower; offers panoramic views of surrounding districts and hills. Emerging green tourism and spiritual viewpoint.",
+    "coordinates": {
+      "lat": 25.91,
+      "lon": 94.22
+    },
+    "tags": [
+      "peak",
+      "nature",
+      "viewpoint",
+      "prayer-tower",
+      "offbeat"
+    ],
+    "facts": [
+      "Highest point in Tseminyu district (~1723-1735 m)",
+      "Short hike from Terogvunyu Village",
+      "Prayer tower inaugurated 2023",
+      "Panoramic views of neighbouring areas",
+      "Promoted for green tourism"
+    ]
+  },
+  {
+    "id": "chunlikha-village",
+    "name": "Chunlikha Village",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Clean and culturally rich Rengma village in Tseminyu district, noted as one of the cleanest in the area. Offers rural tourism with traditional customs, trekking, birdwatching and mountain views; about 15-20 minutes from Tseminyu town.",
+    "coordinates": {
+      "lat": 25.9947,
+      "lon": 94.2265
+    },
+    "tags": [
+      "village",
+      "offbeat",
+      "clean-village",
+      "rengma",
+      "rural-tourism"
+    ],
+    "facts": [
+      "Considered cleanest village in Tseminyu area",
+      "Population ~1600 (2011)",
+      "About 15 km from Tseminyu HQ",
+      "Rural tourism and cultural immersion",
+      "On NH-2 corridor"
+    ]
+  },
+  {
+    "id": "parashen-historical-site",
+    "name": "Parashen (Perashen) Historical Site",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Historic site in the Sendenyu-Phenshunyu area of Tseminyu district where the first Naga national flag was hoisted on 22 March 1956 by leaders including General Thungdi Chang. Symbol of Naga political history; now features a prayer house dedicated to peace and reconciliation between neighbouring villages.",
+    "coordinates": {
+      "lat": 25.93,
+      "lon": 94.16
+    },
+    "tags": [
+      "heritage",
+      "historical",
+      "naga-flag",
+      "offbeat",
+      "spiritual"
+    ],
+    "facts": [
+      "Site of first Naga flag hoisting on 22 March 1956",
+      "Key location in Naga political history",
+      "Prayer House dedicated in 2024 as peace symbol",
+      "Near Sendenyu villages, ~55 km from Kohima",
+      "Visited for commemorations and heritage tourism"
+    ]
+  },
+  {
+    "id": "tesophenyu-area",
+    "name": "Tesophenyu Range and Khuv\u00fc Rock",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Culturally rich Tesophenyu range in Tseminyu district, proposed for folk arts and traditional performances. Includes Khuv\u00fc Rock cliff and Pons\u00fckha hill suitable for hiking, rock climbing and nature views; part of Rengma rural tourism potential.",
+    "coordinates": {
+      "lat": 25.95,
+      "lon": 94.18
+    },
+    "tags": [
+      "offbeat",
+      "hiking",
+      "rock-climbing",
+      "rengma",
+      "nature"
+    ],
+    "facts": [
+      "Largest village area by population in district",
+      "Proposed traditional folk arts hub",
+      "Khuv\u00fc Rock cliff and Pons\u00fckha hill for adventure",
+      "Rich Rengma customs and history",
+      "Rural tourism development potential"
+    ]
+  },
+  {
+    "id": "sendenyu-biodiversity-education-center",
+    "name": "Sendenyu Biodiversity Education Experience Center",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "First Biodiversity Education Experience Center in Nagaland, inaugurated in 2024 at New Sendenyu / Sendenyu Ecotourism Destination Centre. Promotes intergenerational learning on local biodiversity conservation linked to the community reserve.",
+    "coordinates": {
+      "lat": 25.931,
+      "lon": 94.151
+    },
+    "tags": [
+      "education",
+      "biodiversity",
+      "eco-tourism",
+      "community",
+      "offbeat"
+    ],
+    "facts": [
+      "Inaugurated May 2024 during Youth Biodiversity Fest",
+      "First of its kind in Nagaland",
+      "At Sendenyu Ecotourism Destination Centre",
+      "Supports conservation awareness",
+      "Part of Sendenyu community initiatives"
+    ]
+  },
+  {
+    "id": "niuland-town-nagaland",
+    "name": "Niuland Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Headquarters of Niuland district, a relatively new administrative centre (created 2021 from Dimapur) serving as the gateway to rural eco-tourism, lakes, and Amur Falcon sites in the hills-plains transition zone.",
+    "coordinates": {
+      "lat": 25.9089,
+      "lon": 93.9899
+    },
+    "tags": [
+      "headquarters",
+      "gateway",
+      "sumi-naga"
+    ],
+    "facts": [
+      "Lies in Niuland district, Nagaland; district formed 18 December 2021",
+      "Population about 1158 (2011 census); primarily S\u00fcmi Naga area",
+      "About 28 km from Dimapur and 68 km from Kohima",
+      "Sources: Wikipedia, niuland.nic.in official history"
+    ]
+  },
+  {
+    "id": "akito-wellness-centre-nagaland",
+    "name": "Akito Wellness Centre",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Eco-adventure and cultural hub in an idyllic village setting, offering serene surroundings for retreats, communal bonding, and rural Nagaland experiences, attracting visitors from nearby districts and Assam.",
+    "coordinates": {
+      "lat": 25.9399,
+      "lon": 93.9972
+    },
+    "tags": [
+      "wellness",
+      "eco-tourism",
+      "homestay",
+      "cultural"
+    ],
+    "facts": [
+      "Located in Akito village, Niuland district",
+      "Promoted as integrated tourist destination for eco-adventure and culture",
+      "Hosts retreat camps for neighbouring villages",
+      "Sources: niuland.nic.in places of interest, village records"
+    ]
+  },
+  {
+    "id": "lavi-lake-nagaland",
+    "name": "Lavi Lake",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "20-acre scenic lake popular with anglers and nature enthusiasts for its beauty, abundant fish, and tranquil setting in the Niuland landscape.",
+    "tags": [
+      "lake",
+      "angling",
+      "picnic",
+      "nature"
+    ],
+    "facts": [
+      "20-acre water body in Niuland district",
+      "Favourite spot for daily angling and serene nature visits",
+      "Part of the district's emerging tourism circuit",
+      "Sources: niuland.nic.in official places of interest"
+    ]
+  },
+  {
+    "id": "zuheshe-lake-nagaland",
+    "name": "Zuheshe Lake",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Beautiful lake in Zuheshe village ideal for picnics, angling, and peaceful outdoor recreation amid rural surroundings.",
+    "tags": [
+      "lake",
+      "picnic",
+      "angling",
+      "village"
+    ],
+    "facts": [
+      "Located in Zuheshe village, Niuland Sadar",
+      "Suitable for picnics and recreational angling",
+      "Offers serene environment for outdoor activities",
+      "Sources: niuland.nic.in places of interest"
+    ]
+  },
+  {
+    "id": "hakhezhe-amur-falcon-site-nagaland",
+    "name": "Hakhezhe Amur Falcon Roosting Site",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Important community-protected roosting site for migratory Amur Falcons (October-December), where thousands gather in teak and rubber plantations, turning the village into a birdwatcher's destination.",
+    "tags": [
+      "amur-falcon",
+      "birdwatching",
+      "migration",
+      "conservation"
+    ],
+    "facts": [
+      "Hakhezhe (Hakhizhe) village, Niuland district",
+      "Annual roosting Oct-Dec; community protection team active",
+      "Recognised by UNEP for conservation efforts; satellite tagging history",
+      "Sources: niuland.nic.in, Morung Express, Nagaland Post reports"
+    ]
+  },
+  {
+    "id": "atoqa-tea-factory-nagaland",
+    "name": "Atoqa Tea Factory and Estate",
+    "state": "Nagaland",
+    "category": "offbeat",
+    "description": "Tea producer company site with 'Nagaland Premium Gold Tea' brand, offering tea tourism experiences amid plantations, and adjacent Amur Falcon roosting areas.",
+    "tags": [
+      "tea",
+      "plantation",
+      "rural-tourism",
+      "fpo"
+    ],
+    "facts": [
+      "Atoqa Tea Producer Company Ltd in Niuland district",
+      "Brand 'Northeast Brews' / Nagaland Premium Gold Tea",
+      "Near Nikhekhu roosting site for Amur Falcons",
+      "Sources: niuland.nic.in, local tourism notes"
+    ]
+  },
+  {
+    "id": "zubza-river-atu-ghoki-nagaland",
+    "name": "Zubza River and Atu Ghoki Bridge",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Scenic river stretch with the iconic Atu Ghoki Bridge, ideal for nature picnics, riverside outings, and experiencing the hills-plains transition landscape.",
+    "tags": [
+      "river",
+      "bridge",
+      "picnic",
+      "scenic"
+    ],
+    "facts": [
+      "Zubza River section in Niuland district",
+      "Atu Ghoki Bridge highlighted in district tourism promotions",
+      "Popular for serene nature outings and photography",
+      "Sources: Niuland district newsletters, tourism notes"
+    ]
+  },
+  {
+    "id": "hozukhe-waterfront-nagaland",
+    "name": "Hozukhe Waterfront Area",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Site of an upcoming water park and waterfront adventure area on the river, positioned as a future tourism draw for recreational activities in natural surroundings.",
+    "tags": [
+      "waterfront",
+      "upcoming",
+      "adventure",
+      "river"
+    ],
+    "facts": [
+      "Located at Hozukhe village, Niuland district",
+      "20-acre water park project under development",
+      "Part of eco-adventure tourism plans",
+      "Sources: niuland.nic.in places of interest, district reports"
+    ]
+  },
+  {
+    "id": "ntangki-national-park-nagaland",
+    "name": "Ntangki National Park",
+    "state": "Nagaland",
+    "category": "wildlife",
+    "description": "Nagaland\u2019s only national park, covering about 202 sq km of dense subtropical forests, home to hoolock gibbons, tigers, hornbills and other wildlife. Established as reserved forest in 1923 and upgraded to national park in 1993.",
+    "coordinates": {
+      "lat": 25.56,
+      "lon": 93.45
+    },
+    "tags": [
+      "national-park",
+      "wildlife",
+      "hoolock-gibbon",
+      "protected-area"
+    ],
+    "facts": [
+      "Area approximately 202 sq km in Peren district",
+      "Originally Ntangki Reserved Forest (1923)",
+      "Declared National Park in 1993",
+      "About 40 km from Peren Town and 37 km from Dimapur",
+      "Key species include hoolock gibbon, mithun, tiger, sloth bear"
+    ]
+  },
+  {
+    "id": "mount-paona-nagaland",
+    "name": "Mount Paona",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Third-highest peak in Nagaland, rising along the Benreu range. Popular for trekking, panoramic valley views, rhododendrons, orchids and birdlife including Blyth\u2019s Tragopan.",
+    "coordinates": {
+      "lat": 25.59,
+      "lon": 93.87
+    },
+    "tags": [
+      "peak",
+      "trekking",
+      "nature",
+      "benreu-range"
+    ],
+    "facts": [
+      "Located about 35 km from Peren Town",
+      "Near Benreu village (about 6 km)",
+      "Elevation reported around 2,000\u20132,500 m",
+      "Official tourist place listed by Peren district administration",
+      "Features natural springs and stone monoliths"
+    ]
+  },
+  {
+    "id": "puilwa-caves-nagaland",
+    "name": "Puilwa Caves",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Series of caves near Puilwa village historically significant as a hideout for Rani Gaidinliu during the freedom struggle and later used by A.Z. Phizo. Offers adventure caving amid natural rock formations.",
+    "coordinates": {
+      "lat": 25.4374,
+      "lon": 93.747
+    },
+    "tags": [
+      "caves",
+      "heritage",
+      "rani-gaidinliu",
+      "offbeat"
+    ],
+    "facts": [
+      "About 30 km from Peren Town",
+      "Linked to Rani Gaidinliu\u2019s resistance against British rule",
+      "Also associated with A.Z. Phizo\u2019s activities",
+      "Official tourist place listed by Peren district",
+      "Village of Puilwa (Old Puilwa) has warm community tourism"
+    ]
+  },
+  {
+    "id": "mount-kisa-nagaland",
+    "name": "Mount Kisa",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Peak in the southernmost part of Peren district near Nzauna village, close to the state border. Offers views of valleys and is noted for dense vegetation and historical frontier significance.",
+    "tags": [
+      "peak",
+      "nature",
+      "viewpoint",
+      "southern-peren"
+    ],
+    "facts": [
+      "Located near Nzauna village, about 28 km from Peren Town",
+      "Also spelled Mt. Kisha",
+      "Official tourist place listed by Peren district administration",
+      "Historical point of tribal contact and frontier",
+      "Coordinates approximate; exact summit TBD"
+    ]
+  },
+  {
+    "id": "shamator-town",
+    "name": "Shamator Town",
+    "state": "Nagaland",
+    "category": "other",
+    "description": "Headquarters of Shamator district (created 2022), known as the Brotherhood District, serving as gateway to Yimkhiung and Tikhir Naga culture and eastern Nagaland landscapes.",
+    "coordinates": {
+      "lat": 26.1,
+      "lon": 94.9
+    },
+    "tags": [
+      "other",
+      "hq",
+      "yimkhiung",
+      "tikhir",
+      "brotherhood"
+    ],
+    "facts": [
+      "District inaugurated 4 March 2022 by CM Neiphiu Rio.",
+      "Population ~34,000 as per 2011 census data for the area.",
+      "Borders Tuensang, Noklak, Kiphire and Zunheboto.",
+      "Metiimnyo festival is a major cultural event.",
+      "Offers views toward Mount Saramati on clear days."
+    ]
+  },
+  {
+    "id": "zungki-river-shamator",
+    "name": "Zungki River (Shamator section)",
+    "state": "Nagaland",
+    "category": "nature",
+    "description": "Major river flowing through Shamator district, scenic for picnics, angling and photography, eventually joining the Tizu and flowing toward Myanmar.",
+    "tags": [
+      "nature",
+      "river",
+      "angling",
+      "picnic"
+    ],
+    "facts": [
+      "Largest tributary of the Tizu River.",
+      "Popular for local angling and riverside recreation.",
+      "Flows through forested valleys with suspension bridges.",
+      "Part of the eastern Nagaland river system.",
+      "Best visited post-monsoon for clearer waters."
+    ]
+  },
+  {
+    "id": "chessore-village",
+    "name": "Chessore Village",
+    "state": "Nagaland",
+    "category": "heritage",
+    "description": "Ancient Yimkhiung settlement preserving traditional morungs, log drums and ancestral megaliths, about 24 km from Shamator town.",
+    "tags": [
+      "heritage",
+      "village",
+      "megaliths",
+      "offbeat"
+    ],
+    "facts": [
+      "Features traditional thatched morungs and monumental log drums.",
+      "Ancestral stone megaliths erected for feasts of merit.",
+      "Part of former Chessore sub-division.",
+      "Cultural heart for Yimkhiung Naga traditions.",
+      "Accessible by road from Shamator."
+    ]
+  }
+]
