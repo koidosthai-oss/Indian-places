@@ -1,1 +1,32 @@
-PLACEHOLDER_TO_REPLACE
+[
+  {
+    "id": "unakoti-heritage-site",
+    "name": "Unakoti Heritage Site (Rock Carvings)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ancient open-air gallery of colossal rock-cut sculptures and bas-reliefs of Hindu deities, primarily Shaivite, carved into the hillsides near Kailashahar. Centerpiece is the ~30-foot Unakotiswara Kal Bhairava (Shiva head). Dates to 7th-9th century CE; UNESCO Tentative World Heritage Site since 2022.",
+    "coordinates": {"lat": 24.317, "lon": 92.067},
+    "tags": ["UNESCO tentative", "rock carvings", "Shaivite", "Kailashahar"],
+    "facts": ["Central Shiva head is approximately 30 feet high", "UNESCO Tentative List 2022", "Also known as Subrai Khung", "Located about 8 km from Kailashahar"]
+  },
+  {
+    "id": "jampui-hills",
+    "name": "Jampui Hills",
+    "state": "Tripura",
+    "category": "hill-station",
+    "description": "Highest hill range in Tripura (~1000 m), known as Orchid Paradise of India. Scenic views, dense greenery, seasonal mists, and villages like Vanghmun. Popular for panoramic vistas including glimpses of Mizoram and Bangladesh.",
+    "coordinates": {"lat": 23.965916, "lon": 92.277346},
+    "tags": ["orchid", "viewpoint", "highest range", "Vanghmun"],
+    "facts": ["Highest hill range of Tripura", "Known for orchids and pleasant climate", "Betlingchhip Peak is the highest point nearby", "Cleanest village Vanghmun is located here"]
+  },
+  {
+    "id": "dumboor-lake",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Large freshwater lake in Dhalai district formed at the confluence of Raima and Sarma rivers, covering about 41 sq km with around 48 islands. Named after its damaru (drum) shape. Popular for boating, birdwatching, and visits to Narkel Kunja island.",
+    "coordinates": {"lat": 23.47, "lon": 91.85},
+    "tags": ["lake", "boating", "islands", "migratory birds"],
+    "facts": ["Approximately 41 sq km with ~48 islands", "Confluence of Raima and Sarma rivers", "Narkel Kunja developed for tourism", "Winter attracts migratory birds"]
+  }
+]
