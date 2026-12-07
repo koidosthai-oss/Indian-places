@@ -1,1 +1,182 @@
-PLACEHOLDER
+[
+  {
+    "id": "unakoti-heritage-site",
+    "name": "Unakoti Heritage Site (Rock Carvings)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ancient open-air gallery of colossal rock-cut sculptures and bas-reliefs of Hindu deities, primarily Shaivite, carved into the hillsides of Unakoti. Centerpiece is the ~30-foot Unakotiswara Kal Bhairava (Shiva head). Dates to 7th-9th century CE; UNESCO Tentative World Heritage Site since 2022. Also known as Subrai Khung.",
+    "coordinates": {"lat": 24.317, "lon": 92.067},
+    "tags": ["rock-carvings", "shaivite", "unesco-tentative", "heritage", "offbeat", "pilgrimage"],
+    "facts": ["Name means 'one less than a crore' from local legend of 99,99,999 carvings", "About 8 km east of Kailashahar, 178 km from Agartala", "Annual Ashokastami Mela attracts thousands of pilgrims", "ASI protected site with streams and forested setting"]
+  },
+  {
+    "id": "tripura-sundari-temple-matabari",
+    "name": "Tripura Sundari Temple (Matabari)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "One of the 51 Shakti Peethas dedicated to Goddess Tripura Sundari (Tripureshwari), built in 1501 CE by Maharaja Dhanya Manikya in Bengali ek-ratna style on a tortoise-shaped hillock. Features a square sanctum and is adjacent to Kalyan Sagar lake with turtles and fish. State of Tripura is named after this temple.",
+    "coordinates": {"lat": 23.509, "lon": 91.498},
+    "tags": ["shakti-peeth", "temple", "pilgrimage", "heritage", "matabari"],
+    "facts": ["Located at Matabari near Udaipur, about 55 km from Agartala", "Believed site where Sati's right foot fell", "High visitor numbers among NE temples after Kamakhya", "Annual festivals include Lalita Jayanti and Navaratri"]
+  },
+  {
+    "id": "udaipur-town",
+    "name": "Udaipur Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Headquarters of Gomati district and former capital of the Manikya dynasty, known as the temple city with numerous historic lakes and shrines along the Gomati River. Serves as gateway to Matabari and other heritage sites.",
+    "coordinates": {"lat": 23.533, "lon": 91.483},
+    "tags": ["district-headquarters", "temple-town", "gateway", "historic"],
+    "facts": ["Third largest urban area in Tripura, formerly Rangamati", "About 55 km from Agartala", "Home to artificial lakes like Kalyan Sagar, Jagannath Dighi", "Elevated about 22 meters"]
+  },
+  {
+    "id": "bhubaneswari-temple",
+    "name": "Bhuvaneswari Temple",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "17th-century temple dedicated to Goddess Bhuvaneswari, built by Maharaja Govinda Manikya near the ruins of the old royal palace on the banks of the Gomati River in Udaipur.",
+    "coordinates": {"lat": 23.529, "lon": 91.505},
+    "tags": ["temple", "heritage", "royal", "pilgrimage"],
+    "facts": ["Situated close to Old Rajbari ruins", "Part of the historic temple circuit in Udaipur", "Reflects Manikya period patronage"]
+  },
+  {
+    "id": "gunabati-group-of-temples",
+    "name": "Gunabati Group of Temples",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Cluster of three 17th-century brick temples built in 1668 CE in the name of Maharani Gunabati, wife of Maharaja Govinda Manikya. Features terracotta friezes and pyramidal shikhara style typical of the region.",
+    "coordinates": {"lat": 23.538, "lon": 91.503},
+    "tags": ["temples", "brick-architecture", "terracotta", "heritage", "manikya"],
+    "facts": ["Located in Udaipur town lanes", "Stone inscription confirms 1668 construction", "Showcases regional temple craftsmanship", "Accessible short distance from town center"]
+  },
+  {
+    "id": "chabimura-rock-carvings",
+    "name": "Chabimura (Chobimura) Rock Carvings",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Dramatic rock-cut sculptures of Hindu deities including a large 10-armed Mahishasuramardini Durga on steep cliff faces of Devtamura hills along the Gomati River. Dates to 15th-16th centuries; accessible by river or trek through forest.",
+    "coordinates": {"lat": 23.534, "lon": 91.610},
+    "tags": ["rock-carvings", "heritage", "offbeat", "river", "adventure"],
+    "facts": ["About 30 km from Udaipur and 12 km from Amarpur", "Largest relief of Durga in the region at ~10.7 m height", "Eco-tourism site with thick jungle surroundings", "Also known as Chakrakma"]
+  },
+  {
+    "id": "tepania-eco-park",
+    "name": "Tepania Eco Park",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Eco-park established in 1995 inside Radha Kishorepur Reserve Forest, covering about 155 hectares with orchid house (225 species), cactus collection, trails, and wildlife including capped langur. Popular day-trip destination on NH-8.",
+    "coordinates": {"lat": 23.554, "lon": 91.451},
+    "tags": ["eco-park", "orchidarium", "nature", "day-trip"],
+    "facts": ["About 5 km from Udaipur and 45-50 km from Agartala", "Features tree house and cafeteria", "Best visited October to March", "Upgraded over years for tourism"]
+  },
+  {
+    "id": "tirthamukh",
+    "name": "Tirthamukh",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Pilgrimage site near Dumboor Lake associated with the annual Poush Mela on Makar Sankranti. Located in the Amarpur sub-division area of Gomati district.",
+    "coordinates": {"lat": 23.422, "lon": 91.802},
+    "tags": ["pilgrimage", "mela", "spiritual", "lake"],
+    "facts": ["Hosts Holy Poush Mela every year", "Near Dumboor reservoir and Gumti area", "In Amarpur sub-division", "Important local religious fair"]
+  },
+  {
+    "id": "amarpur-town",
+    "name": "Amarpur Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Sub-divisional headquarters and Nagar Panchayat named after King Amar Manikya, featuring Amarsagar artificial lake from the 16th century and serving as gateway to Chabimura and Tirthamukh.",
+    "coordinates": {"lat": 23.526, "lon": 91.659},
+    "tags": ["town", "lake", "gateway", "historic"],
+    "facts": ["Named after Amar Manikya", "About 80-120 km from Agartala via Udaipur", "Amarsagar lake is a historic picnic spot", "Elevation around 24 meters"]
+  },
+  {
+    "id": "old-rajbari-udaipur",
+    "name": "Old Rajbari (Palace Ruins)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ruins of the former royal palace in Udaipur when it served as the capital of the Manikya kingdom. Visited by Rabindranath Tagore; nearby Bhuvaneswari Temple stands close to the remains.",
+    "coordinates": {"lat": 23.530, "lon": 91.500},
+    "tags": ["palace-ruins", "heritage", "manikya", "historic"],
+    "facts": ["Site of old capital before shift to Agartala", "Associated with royal history and Tagore visit", "Part of Udaipur heritage circuit", "Limited standing structures remain"]
+  },
+  {
+    "id": "kalyan-sagar-lake",
+    "name": "Kalyan Sagar Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Sacred artificial lake adjacent to Tripura Sundari Temple (Matabari), home to turtles, large fish, and black softshell turtles under conservation. Integral to the temple complex and local pilgrimage.",
+    "coordinates": {"lat": 23.510, "lon": 91.500},
+    "tags": ["lake", "sacred", "nature", "conservation", "temple-adjacent"],
+    "facts": ["Right next to Matabari temple", "Supports conservation of endangered black softshell turtles", "Part of the Shakti Peeth complex", "Popular for visitors after temple darshan"]
+  },
+  {
+    "id": "ujjayanta-palace",
+    "name": "Ujjayanta Palace (Tripura State Museum)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Iconic white palace built in 1901 by Maharaja Radha Kishore Manikya in Indo-Saracenic style, named by Rabindranath Tagore. Former royal residence and Legislative Assembly; now houses the Tripura State Museum showcasing royal history, art, and Northeast collections. Set amid gardens and lakes in central Agartala.",
+    "coordinates": {"lat": 23.8374, "lon": 91.2827},
+    "tags": ["palace", "museum", "heritage", "manikya", "indo-saracenic", "capital"],
+    "facts": ["Built 1899-1901 at cost of 10 lakh rupees", "Housed Legislative Assembly 1973-2011", "Named by Rabindranath Tagore", "Central landmark of Agartala, West Tripura"]
+  },
+  {
+    "id": "kunjaban-palace",
+    "name": "Kunjaban Palace (Pushbanta / Pushpabanta Palace)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "1917 royal retreat built by Maharaja Birendra Kishore Manikya on a green hillock in Kunjaban, north of Ujjayanta Palace. Former Raj Bhavan until 2018; associated with Rabindranath Tagore who stayed and composed here. Being developed as a cultural museum.",
+    "coordinates": {"lat": 23.853524, "lon": 91.284766},
+    "tags": ["palace", "heritage", "raj-bhavan", "tagore", "manikya", "museum"],
+    "facts": ["Built 1917 by Birendra Kishore Manikya", "Tagore stayed in 1926 and composed works", "Former Governor's residence until 2018", "Located in Kunjaban area, West Tripura"]
+  },
+  {
+    "id": "jagannath-temple-agartala",
+    "name": "Jagannath Temple (Agartala)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "19th-century temple within the Ujjayanta Palace complex dedicated to Jagannath, Balabhadra and Subhadra. Features unique octagonal base and multi-story Tripura-style architecture with orange shikharas.",
+    "coordinates": {"lat": 23.8362757, "lon": 91.2798885},
+    "tags": ["temple", "spiritual", "jagannath", "heritage", "palace-complex"],
+    "facts": ["Located inside Ujjayanta Palace grounds", "Built by Manikya dynasty in 19th century", "Unique octagonal architecture", "Popular pilgrimage site in Agartala"]
+  },
+  {
+    "id": "fourteen-goddess-temple",
+    "name": "Fourteen Goddess Temple (Chaturdasha Devata Mandir)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Historic temple at Old Agartala (Khayerpur) dedicated to the Chaturdasha Devata, blending tribal and Hindu traditions. Built by Maharaja Krishna Manikya after shifting capital; famous for the annual Kharchi Puja festival in July attracting thousands.",
+    "coordinates": {"lat": 23.841387, "lon": 91.345192},
+    "tags": ["temple", "spiritual", "kharchi-puja", "tribal-hindu", "heritage", "offbeat"],
+    "facts": ["About 8-14 km from Agartala in Old Agartala", "Hosts major Kharchi festival", "Idols shifted from Udaipur in 1770s", "Confirmed West Tripura district"]
+  },
+  {
+    "id": "heritage-park-agartala",
+    "name": "Heritage Park (Agartala)",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Landscaped park in Kunjaban area featuring miniature replicas of major Tripura heritage sites including Unakoti, Neermahal, Matabari and Ujjayanta Palace. Inaugurated 2012; offers cultural overview amid greenery.",
+    "coordinates": {"lat": 23.85589, "lon": 91.28462},
+    "tags": ["park", "heritage", "miniature", "cultural", "family"],
+    "facts": ["Inaugurated November 2012", "Showcases models of state heritage sites", "Located near Kunjaban, Agartala", "Popular short visit destination"]
+  },
+  {
+    "id": "khumulwng-eco-park",
+    "name": "Khumulwng Eco Park",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Eco-park and tribal heritage centre in Khumulwng (TTAADC HQ), about 18-22 km from Agartala. Features gardens, lake boating, tribal museum models, and cultural exhibits of Tripura tribes amid nature.",
+    "coordinates": {"lat": 23.79281, "lon": 91.43897},
+    "tags": ["eco-park", "nature", "tribal", "heritage", "boating", "offbeat"],
+    "facts": ["HQ of Tripura Tribal Areas Autonomous District Council", "About 18-22 km from Agartala in Jirania area", "Includes tribal museum and cultural displays", "West Tripura district"]
+  },
+  {
+    "id": "agartala-town",
+    "name": "Agartala Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Capital city of Tripura and headquarters of West Tripura district, situated on the Haora River near the Bangladesh border. Gateway to the state with royal palaces, temples, parks, markets, and modern infrastructure; blends Bengali and tribal cultures.",
+    "coordinates": {"lat": 23.83139, "lon": 91.28694},
+    "tags": ["capital", "town", "gateway", "district-hq", "urban"],
+    "facts": ["State capital and largest city of Tripura", "About 2 km from Bangladesh border", "Elevation around 15-20 m", "Major air, rail and road connectivity"]
+  }
+]
