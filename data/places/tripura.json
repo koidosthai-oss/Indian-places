@@ -1,1 +1,171 @@
-PLACEHOLDER
+[
+  {
+    "id": "dhalai-ambassa-town",
+    "name": "Ambassa Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "District headquarters of Dhalai, a gateway town on the highway with railway station, serving as base for exploring temples, lakes and forests.",
+    "coordinates": {"lat": 23.925, "lon": 91.846},
+    "tags": ["headquarters", "gateway", "railway"],
+    "facts": ["HQ of Dhalai district formed in 1995", "Ambassa Railway Station is a key stop", "About 90-100 km from Agartala", "Base for Longtharai and Dumboor trips"]
+  },
+  {
+    "id": "dhalai-dumboor-lake",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Largest freshwater lake in Tripura, drum-shaped reservoir formed by confluence of Raima and Sarma rivers, with 48 islands, migratory birds and boating.",
+    "coordinates": {"lat": 23.49, "lon": 91.85},
+    "tags": ["lake", "boating", "birds", "islands"],
+    "facts": ["41 sq km area with 48 islands", "Named after Shiva's damaru drum", "Gomati River originates nearby at Tirthamukh", "Pous Sankranti Mela held annually", "Shared border area with Gomati district"]
+  },
+  {
+    "id": "dhalai-narkel-kunja",
+    "name": "Narkel Kunja",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Developed island in Dumboor Lake offering picnic and nature views amid the reservoir's islands and greenery.",
+    "coordinates": {"lat": 23.48, "lon": 91.84},
+    "tags": ["island", "picnic", "lake"],
+    "facts": ["One of the islands in Dumboor Lake developed for visitors", "Accessible by boat", "Popular for day outings"]
+  },
+  {
+    "id": "dhalai-longtharai-mandir",
+    "name": "Longtharai Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Hilltop temple dedicated to Shiva (Longtharai in Kokborok), associated with legend of Shiva resting here on return from Kailash, in the Longtharai hills.",
+    "coordinates": {"lat": 23.88, "lon": 92.04},
+    "tags": ["temple", "shiva", "hill", "tribal"],
+    "facts": ["Longtharai means deep valley or Shiva in Kokborok", "Popular tourist and pilgrimage spot in Dhalai", "About 30 km from Ambassa", "Site of gatherings on Maha Shivratri"]
+  },
+  {
+    "id": "dhalai-kamaleswari-mandir",
+    "name": "Kamaleswari Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Ancient Kali temple in the heart of Kamalpur town, giving the town its name; major local pilgrimage center.",
+    "coordinates": {"lat": 24.1977, "lon": 91.8349},
+    "tags": ["temple", "kali", "pilgrimage"],
+    "facts": ["Kamaleswari is another name for Goddess Kali", "Over 100 years old", "Located in Kamalpur Nagar Panchayat, ~35 km from Ambassa", "Town named after the temple"]
+  },
+  {
+    "id": "dhalai-saika-waterfall",
+    "name": "Saika / Tuisoi Waterfall",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Scenic waterfall in Longtharai Reserve Forest near Kamalpur, also known as Tuisoi or Surma Dongur Tuisui, requiring a short forest trek.",
+    "coordinates": {"lat": 24.15, "lon": 91.90},
+    "tags": ["waterfall", "forest", "trek", "offbeat"],
+    "facts": ["Height around 100-150 feet", "In Longtharai RF near Saikar village", "Popular for nature and adventure", "Also referred as Tuisoi Waterfall"]
+  },
+  {
+    "id": "dhalai-sanaiya-waterfalls",
+    "name": "Sanaiya Waterfalls",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Waterfall in a gorge near Sanaiya Reang Para village of Reang tribe, with panoramic valley views near Bangladesh border; rural tourism spot.",
+    "coordinates": {"lat": 24.10, "lon": 91.85},
+    "tags": ["waterfall", "tribal", "rural-tourism", "border"],
+    "facts": ["In Dhalai, ~130 km from Agartala, 30 km from Kamalpur", "Habitat of Reang tribes with bamboo crafts", "Featured by Tripura Tourism", "Green forested area with jhum cultivation views"]
+  },
+  {
+    "id": "dhalai-tirthamukh",
+    "name": "Tirthamukh",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Holy site near Dumboor Lake where Gomati River originates, site of annual Pous Sankranti Mela on 14 January.",
+    "coordinates": {"lat": 23.422, "lon": 91.802},
+    "tags": ["holy", "mela", "river-origin"],
+    "facts": ["Near Dumboor Lake hydel project", "Famous Pous Sankranti fair", "Confluence area of Raima and Sarma"]
+  },
+  {
+    "id": "dhalai-kamalpur-town",
+    "name": "Kamalpur Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Largest sub-divisional town in Dhalai on the Dhalai river bank, between Atharamura and Longtharai ranges, named after Kamaleswari temple.",
+    "coordinates": {"lat": 24.196, "lon": 91.834},
+    "tags": ["town", "sub-division", "gateway"],
+    "facts": ["Oldest and biggest town in Dhalai", "About 93-122 km from Agartala", "Base for Sanaiya and Saika waterfalls", "Railway connectivity nearby"]
+  },
+  {
+    "id": "dhalai-heritage-park",
+    "name": "Dhalai District Heritage Park",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Park in Ambassa showcasing miniature models of Tripura's heritage sites like Neermahal, Unakoti and Ujjayanta Palace.",
+    "coordinates": {"lat": 23.93, "lon": 91.85},
+    "tags": ["park", "heritage", "miniatures"],
+    "facts": ["Features Mini Tripura section", "Cultural and educational destination", "Near Ambassa town"]
+  },
+  {
+    "id": "unakoti-heritage-site",
+    "name": "Unakoti Heritage Site (Rock Carvings)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ancient open-air gallery of colossal rock-cut sculptures and bas-reliefs of Hindu deities, primarily Shaivite, carved into the hillsides. Centerpiece is the ~30-foot Unakotiswara Kal Bhairava (Shiva head). Dates to 7th-9th century CE; UNESCO Tentative World Heritage Site since 2022. Also known as Subrai Khung.",
+    "coordinates": {"lat": 24.317, "lon": 92.067},
+    "tags": ["rock-carvings", "shaivite", "unesco-tentative", "heritage", "pilgrimage", "offbeat"],
+    "facts": ["Name means 'one less than a crore' from local legend of 99,99,999 carvings", "About 8 km east of Kailashahar, 178 km from Agartala", "Annual Ashokastami Mela attracts thousands of pilgrims", "ASI protected site with streams and forested setting", "Central Shiva head ~30 ft high with 10 ft head-dress"]
+  },
+  {
+    "id": "kailashahar-town",
+    "name": "Kailashahar Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "District headquarters of Unakoti and historic former capital of the Tripuri kingdom. Gateway town on the banks of the Manu River near the Bangladesh border, serving as base for Unakoti rock carvings and local lakes/temples.",
+    "coordinates": {"lat": 24.332, "lon": 92.004},
+    "tags": ["town", "gateway", "headquarters", "historic"],
+    "facts": ["Headquarters of Unakoti district (formed 2012 from North Tripura)", "Elevation around 28-32 metres", "Nearest town to Unakoti site (~8 km)", "On Manu River near Bangladesh border"]
+  },
+  {
+    "id": "khowrabil-lake",
+    "name": "Khowrabil Lake (Rajar Dighi)",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Historic lake near Kailashahar popular for annual traditional water festival with boat races in October-November. Surrounded by scenic areas and close to Chaturdas Devata Mandir.",
+    "coordinates": {"lat": 24.38, "lon": 92.01},
+    "tags": ["lake", "water-festival", "boat-race", "nature"],
+    "facts": ["About 7.2 km from Kailashahar", "Annual boat race during water festival Oct-Nov", "Also known as Rajar Dighi", "Near Chaturdas Devata Mandir"]
+  },
+  {
+    "id": "soteromiar-hawor",
+    "name": "Soteromiar Hawor",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Marshy wetland area fed by Jarail Cherra and Bagua Cherra streams, known for migratory birds from Siberia in winter. Proposed bird sanctuary by forest department; name from legend of 17 drowned Muslims.",
+    "tags": ["wetland", "migratory-birds", "nature", "offbeat"],
+    "facts": ["9 km from Kailashahar HQ", "Winter habitat for Siberian migratory birds", "Fed by two streams meeting in center", "Forest dept proposed as bird centenary/sanctuary"]
+  },
+  {
+    "id": "chaturdas-devata-mandir",
+    "name": "Chaturdas Devata Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Historic temple near Khowrabil Lake linked to ancient capital history of Kailashahar as per Rajmala texts. Attracts devotees exploring Unakoti's spiritual circuit.",
+    "coordinates": {"lat": 24.37, "lon": 92.0},
+    "tags": ["temple", "spiritual", "heritage", "local"],
+    "facts": ["Close to Khowrabil Lake", "Associated with ancient janapath of Kailashahar", "Part of local pilgrimage circuit", "Mentioned in district tourism listings"]
+  },
+  {
+    "id": "udayan-buddha-bihar",
+    "name": "Udayan Buddha Bihar",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Buddhist temple at Pecharthal market place on NH44, established 1933. Features a 4.5 ft idol of eight metals weighing 300 kg; draws devotees on Buddha Jayanti.",
+    "coordinates": {"lat": 24.190811, "lon": 92.101747},
+    "tags": ["buddhist", "temple", "spiritual", "highway"],
+    "facts": ["Established in 1933 at Pecharthal", "Idol of Osto Dhatu (8 metals), 4.5 ft, 300 kg", "33 km from Kailashahar, near Pecharthal RS", "Gatherings on Buddha Purnima April/May"]
+  },
+  {
+    "id": "unakoti-eco-park",
+    "name": "Unakoti Eco Park",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Developed eco-park adjacent to the Unakoti rock carvings site, offering walking trails, green spaces, and views of the forested hills and sculptures.",
+    "coordinates": {"lat": 24.317, "lon": 92.067},
+    "tags": ["eco-park", "nature", "trails", "adjacent-heritage"],
+    "facts": ["Near the entrance to Unakoti Heritage Site", "Pathways and picnic spots amid lush vegetation", "Complements heritage visit with nature relaxation", "Part of tourism development around rock carvings"]
+  }
+]
