@@ -1,1 +1,102 @@
-PLACEHOLDER
+[
+  {
+    "id": "dumboor-lake-dhalai",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Large artificial reservoir in Gandacherra subdivision of Dhalai district, formed by the Gumti Hydroelectric Project. Covers about 41 sq km with around 48 islands, popular for boating, birdwatching of migratory birds, and scenic views resembling Lord Shiva's damaru drum.",
+    "coordinates": {"lat": 23.4925, "lon": 91.8528},
+    "tags": ["Dhalai", "lake", "reservoir", "islands", "boating", "birdwatching"],
+    "facts": ["Formed by confluence of Raima and Sarma rivers and damming of Gomati River.", "Narkel Kunja is a developed coconut palm island with eco-resort facilities.", "Winter hosts migratory birds; annual Tirthamukh Poush Sankranti Mela nearby.", "About 120 km from Agartala; gateway via Gandacherra."]
+  },
+  {
+    "id": "unakoti-heritage-site",
+    "name": "Unakoti Heritage Site (Rock Carvings)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ancient open-air gallery of colossal rock-cut sculptures and bas-reliefs of Hindu deities, primarily Shaivite, carved into the hillsides of Unakoti. Centerpiece is the ~30-foot Unakotiswara Kal Bhairava (Shiva head). Dates to 7th-9th century CE; UNESCO Tentative World Heritage Site since 2022. Also known as Subrai Khung.",
+    "coordinates": {"lat": 24.317, "lon": 92.067},
+    "tags": ["rock-carvings", "shaivite", "unesco-tentative", "heritage", "offbeat", "pilgrimage"],
+    "facts": ["Name means 'one less than a crore' from local legend of 99,99,999 carvings", "About 8 km east of Kailashahar, 178 km from Agartala", "Annual Ashokastami Mela attracts thousands of pilgrims", "ASI protected site with streams and forested setting"]
+  },
+  {
+    "id": "jampui-hills",
+    "name": "Jampui Hills",
+    "state": "Tripura",
+    "category": "hill-station",
+    "description": "Highest hill range in Tripura (~930 m / 3000 ft), known as the Eternal Hills of Spring and Orchid Paradise of India. Features temperate climate, dense greenery, orange orchards, abundant orchids, and panoramic views towards Mizoram and Bangladesh. Home to Mizo villages and Eden Tourist Lodge.",
+    "coordinates": {"lat": 23.965916, "lon": 92.277346},
+    "tags": ["North Tripura", "hill-station", "orchids", "mizo", "viewpoint", "nature", "offbeat"],
+    "facts": ["Highest range in the state with Betlingchhip as summit", "About 70 km from Dharmanagar, 198 km from Agartala", "Famous for seasonal orange harvest and orchid diversity (over 50 species)", "Accessible via Kanchanpur; helipads available", "Source: northtripura.nic.in official tourism, Wikipedia"]
+  },
+  {
+    "id": "betlingchhip-peak",
+    "name": "Betlingchhip Peak (Thaidawr / Shibraikhong)",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Highest peak in Tripura at 930 m (3050 ft), located in the southern Jampui Hills. Offers panoramic vistas of surrounding hills, Chittagong Hill Tracts of Bangladesh, and Mizoram forests. Features a watchtower; popular for short hikes and viewpoints.",
+    "coordinates": {"lat": 23.809782, "lon": 92.260971},
+    "tags": ["North Tripura", "peak", "viewpoint", "highest-point", "nature", "hike"],
+    "facts": ["Official highest point of Tripura state", "Also known as Betalongchhip, Balinchhip, Thaidawr", "Part of Lushai Hills / Jampui range", "Best views on clear days; short trek from nearby villages", "Source: Wikipedia, official district tourism"]
+  },
+  {
+    "id": "vanghmun-village",
+    "name": "Vanghmun Village",
+    "state": "Tripura",
+    "category": "offbeat",
+    "description": "Picturesque hilltop Mizo village in the heart of Jampui Hills, renowned as the cleanest village in Tripura. Features neat wooden houses, hedges, home gardens with orchids, and serves as base for Betlingchhip and Eden Tourist Lodge. Strong community-managed cleanliness.",
+    "coordinates": {"lat": 23.98861, "lon": 92.27833},
+    "tags": ["North Tripura", "village", "cleanest", "mizo", "offbeat", "homestay", "hill"],
+    "facts": ["Headquarters of Jampui RD Block", "About 220 km from Agartala, 55 km from Aizawl", "Offers paying guest facilities by local families", "Elevation around 500-700 m with temperate climate", "Source: northtripura.nic.in, Wikipedia"]
+  },
+  {
+    "id": "shilchhara-buddha-waterfall",
+    "name": "Shilchhara Buddha Waterfall",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Tranquil hidden gem waterfall set amidst lush forest near Pecharthal. Cascading beauty popular for peace, nature walks, and immersive experience in the region's humidity and foliage. One of the lesser-known natural attractions of North Tripura.",
+    "coordinates": {"lat": 24.2094968, "lon": 92.0780133},
+    "tags": ["North Tripura", "waterfall", "hidden-gem", "nature", "adventure", "Pecharthal"],
+    "facts": ["Located near Pecharthal town; about 190-200 km from Agartala", "Also known as Pecharthal Waterfall or Silcherra Waterfall", "Border note: some sources list under Unakoti district due to proximity", "Source: northtripura.nic.in official tourist places"]
+  },
+  {
+    "id": "rowa-wildlife-sanctuary",
+    "name": "Rowa Wildlife Sanctuary",
+    "state": "Tripura",
+    "category": "wildlife",
+    "description": "Compact wildlife sanctuary near Panisagar covering 0.858 sq km, established in 1988. Rich in flora and fauna including primates, birds, and reptiles. Offers quiet trails for casual trekking and bird-watching in a dense forest canopy.",
+    "coordinates": {"lat": 24.29, "lon": 92.17},
+    "tags": ["North Tripura", "wildlife", "sanctuary", "nature", "birdwatching", "Panisagar"],
+    "facts": ["Smallest or one of the smallest sanctuaries in Tripura", "Nearest town Panisagar; about 10 km away", "IUCN category IV; high anthropogenic pressure noted", "Source: Wikipedia, official district tourism, forest department"]
+  },
+  {
+    "id": "kalibari-temple-dharmanagar",
+    "name": "Kalibari Temple (Dharmanagar)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Revered shrine dedicated to Goddess Kali in the bustling town of Dharmanagar. Spiritual centerpiece drawing devotees; focal point for festivals and community gatherings reflecting local devotional traditions.",
+    "coordinates": {"lat": 24.38005, "lon": 92.16276},
+    "tags": ["North Tripura", "temple", "spiritual", "kali", "Dharmanagar", "pilgrimage"],
+    "facts": ["Located in Dharmanagar town, district headquarters", "Known for Kali Puja illuminations", "Cultural and religious significance in the district", "Source: northtripura.nic.in official tourism"]
+  },
+  {
+    "id": "dharmanagar-town",
+    "name": "Dharmanagar Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Headquarters of North Tripura district and second-largest urban center in Tripura after Agartala. Situated on the Juri River near the Bangladesh border; serves as gateway to Jampui Hills, Rowa Sanctuary, and Unakoti. Features markets, temples, and rail connectivity.",
+    "coordinates": {"lat": 24.378528, "lon": 92.178306},
+    "tags": ["North Tripura", "district-headquarters", "town", "gateway", "urban"],
+    "facts": ["About 180-200 km from Agartala", "Important commercial and transport hub", "Known for Kali Puja illuminations", "Elevation around 20-30 m", "Source: Wikipedia, official district site"]
+  },
+  {
+    "id": "kanchanpur-town",
+    "name": "Kanchanpur Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Sub-divisional town and key gateway to the Jampui Hills circuit in North Tripura. Offers access to Mizo villages, viewpoints, and serves as base for travelers heading to Vanghmun and Betlingchhip.",
+    "coordinates": {"lat": 24.03592, "lon": 92.19959},
+    "tags": ["North Tripura", "town", "gateway", "sub-division", "access"],
+    "facts": ["Gateway to Jampui Hills from plains", "About 60-70 km from Dharmanagar", "Sub-divisional headquarters", "Population around 15,000", "Source: local tourism guides, GeoNames"]
+  }
+]
