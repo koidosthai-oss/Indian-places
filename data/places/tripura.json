@@ -1,1 +1,20 @@
-PLACEHOLDER
+[
+  {
+    "id": "dumboor-lake-dhalai",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Large artificial reservoir in Gandacherra subdivision of Dhalai district, formed by the Gumti Hydroelectric Project. Covers about 41 sq km with around 48 islands, popular for boating, birdwatching of migratory birds, and scenic views resembling Lord Shiva's damaru drum.",
+    "coordinates": {
+      "lat": 23.4925,
+      "lon": 91.8528
+    },
+    "tags": ["Dhalai", "lake", "reservoir", "islands", "boating", "birdwatching"],
+    "facts": [
+      "Formed by confluence of Raima and Sarma rivers and damming of Gomati River.",
+      "Narkel Kunja is a developed coconut palm island with eco-resort facilities.",
+      "Winter hosts migratory birds; annual Tirthamukh Poush Sankranti Mela nearby.",
+      "About 120 km from Agartala; gateway via Gandacherra."
+    ]
+  }
+]
