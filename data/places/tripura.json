@@ -1,1 +1,21 @@
-PLACEHOLDER_FOR_CONTENT
+[
+  {
+    "id": "dhalai-dumboor-lake",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Largest freshwater lake in Tripura, formed by the Gumti Hydroelectric Project, featuring 48 islands amid lush green hills and attracting migratory birds in winter.",
+    "coordinates": {
+      "lat": 23.4925,
+      "lon": 91.8528
+    },
+    "tags": ["lake", "boating", "migratory-birds", "islands", "hydro-project"],
+    "facts": [
+      "Located in Gandacherra subdivision, Dhalai district, about 115-120 km from Agartala.",
+      "Shape resembles Lord Shiva's damru (dumboor); confluence of Raima and Sarma rivers.",
+      "Tirthamukh area hosts annual Pous Sankranti Mela on 14 January near the hydel project origin of Gomati River.",
+      "Narkel Kunja island developed with coconut palms and eco-facilities; boating available.",
+      "Sources: dhalai.nic.in official places-of-interest and tourist-place pages; Tripura Tourism."
+    ]
+  }
+]
