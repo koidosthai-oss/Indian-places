@@ -1,1 +1,152 @@
-PLACEHOLDER
+[
+  {
+    "id": "dhalai-dumboor-lake",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Largest freshwater lake in Tripura, formed by the Gumti Hydroelectric Project, featuring 48 islands amid lush green hills and attracting migratory birds in winter.",
+    "coordinates": {
+      "lat": 23.4925,
+      "lon": 91.8528
+    },
+    "tags": ["lake", "boating", "migratory-birds", "islands", "hydro-project"],
+    "facts": [
+      "Located in Gandacherra subdivision, Dhalai district, about 115-120 km from Agartala.",
+      "Shape resembles Lord Shiva's damru (dumboor); confluence of Raima and Sarma rivers.",
+      "Tirthamukh area hosts annual Pous Sankranti Mela on 14 January near the hydel project origin of Gomati River.",
+      "Narkel Kunja island developed with coconut palms and eco-facilities; boating available.",
+      "Sources: dhalai.nic.in official places-of-interest and tourist-place pages; Tripura Tourism."
+    ]
+  },
+  {
+    "id": "dhalai-narkel-kunja",
+    "name": "Narkel Kunja",
+    "state": "Tripura",
+    "category": "offbeat",
+    "description": "Picturesque coconut palm island on Dumboor Lake, developed as a tourist spot with log huts for eco-tourism amid the lake's 48 islets.",
+    "coordinates": {
+      "lat": 23.50,
+      "lon": 91.85
+    },
+    "tags": ["island", "coconut", "eco-tourism", "lake"],
+    "facts": [
+      "One of the developed islands in Dumboor Lake, Dhalai district.",
+      "Planted with hundreds of coconut palms; popular for boat rides and picnics.",
+      "Officially listed among major attractions on dhalai.nic.in.",
+      "Approx. coordinates near lake center; exact island position varies by sources."
+    ]
+  },
+  {
+    "id": "dhalai-longtharai-mandir",
+    "name": "Longtharai Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Revered hilltop temple dedicated to Lord Shiva (Longtharai in Kokborok), associated with local myths of Shiva resting here on return from Kailash.",
+    "coordinates": {
+      "lat": 23.8819,
+      "lon": 92.0449
+    },
+    "tags": ["temple", "shiva", "tribal", "hill", "kokborok"],
+    "facts": [
+      "Most popular tourist and pilgrimage spot in Dhalai district; Longtharai means deep valley or Shiva in tribal dialect.",
+      "Located in Longtharai Valley area, near Chailengta/Manu.",
+      "Myth: Shiva rested on the hill; attracts devotees especially during festivals.",
+      "Coordinates approximate from village/pin sources (799275); hill range spans the district.",
+      "Source: dhalai.nic.in places-of-interest."
+    ]
+  },
+  {
+    "id": "dhalai-kamaleswari-mandir",
+    "name": "Kamaleswari Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Major Kali temple (Kamaleswari is another name for the goddess) in the center of Kamalpur town, giving the subdivision its name.",
+    "coordinates": {
+      "lat": 24.1981,
+      "lon": 91.8364
+    },
+    "tags": ["temple", "kali", "kamalpur", "pilgrimage"],
+    "facts": [
+      "Located in Kamalpur Nagar Panchayat, Dhalai; about 35 km from Ambassa HQ and 122 km from Agartala.",
+      "Major local pilgrimage center; town named after the temple.",
+      "Coordinates from Wikimapia and local reviews (approx. 24°11'53\"N 91°50'10\"E).",
+      "Source: dhalai.nic.in places-of-interest."
+    ]
+  },
+  {
+    "id": "dhalai-saika-waterfall",
+    "name": "Saika Waterfall",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Hidden waterfall (also called Tuisoi or Surma Dongur Tuisui) cascading in Longtharai Reserve Forest near Kamalpur, popular for short treks and forest ambiance.",
+    "coordinates": {
+      "lat": 24.15,
+      "lon": 91.85
+    },
+    "tags": ["waterfall", "forest", "trek", "hidden-gem", "longtharai"],
+    "facts": [
+      "Located in Longtharai Reserve Forest near Saikar/Kamalpur, Dhalai district.",
+      "Approx. 100-150 ft drop; short forest trek required; best post-monsoon.",
+      "Officially listed on dhalai.nic.in; also known locally as Tuisoi.",
+      "Coordinates approximate near Kamalpur area; pollution concerns noted in recent reports.",
+      "Sources: dhalai.nic.in, Tripura Tourism, local reports."
+    ]
+  },
+  {
+    "id": "dhalai-sanaiya-waterfalls",
+    "name": "Sanaiya Waterfalls",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Tiered waterfall in Sanaiya Reang Para village near the Bangladesh border, combining natural beauty with Reang tribal culture and panoramic valley views.",
+    "coordinates": {
+      "lat": 24.20,
+      "lon": 91.90
+    },
+    "tags": ["waterfall", "tribal", "reang", "border", "rural-tourism"],
+    "facts": [
+      "Situated in Dhalai district near Kamalpur, about 30 km from Kamalpur and 130 km from Agartala.",
+      "Habitat of Reang tribes; upper and lower Sanaiya Reang Para villages; bamboo crafts and jhum cultivation views.",
+      "Promoted for rural tourism by Tripura Tourism; gorge waterfall amid rain forest.",
+      "Coordinates approximate; exact site near international border area.",
+      "Source: tripuratourism.gov.in Sanaiya Waterfalls page."
+    ]
+  },
+  {
+    "id": "dhalai-ambassa-town",
+    "name": "Ambassa Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Headquarters of Dhalai district, a municipal council and important railway stop on NH-44, serving as the administrative and commercial gateway to the district's tourism sites.",
+    "coordinates": {
+      "lat": 23.9197,
+      "lon": 91.8450
+    },
+    "tags": ["hq", "railway", "gateway", "municipal"],
+    "facts": [
+      "District HQ of Dhalai since 1995 bifurcation; about 85-90 km from Agartala via NH-44.",
+      "Ambassa railway station is a key stop; connected by road and rail.",
+      "Coordinates from Wikipedia (23°55′10.8″N 91°50′42″E).",
+      "Base for visiting Longtharai, Dumboor, Kamalpur and waterfalls.",
+      "Source: Wikipedia, dhalai.nic.in about-district."
+    ]
+  },
+  {
+    "id": "dhalai-tirthamukh",
+    "name": "Tirthamukh",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Sacred site near the origin of the Gomati River at the Dumboor hydel project, famous for the annual Pous Sankranti Mela and tribal pilgrimages.",
+    "coordinates": {
+      "lat": 23.55,
+      "lon": 91.82
+    },
+    "tags": ["pilgrimage", "mela", "gomati-origin", "tribal", "fair"],
+    "facts": [
+      "Located near Dumboor Lake and Gumti Hydel Project in Gandacherra subdivision, Dhalai.",
+      "Hosts Pous Sankranti Mela every 14 January; confluence-related sacred spot.",
+      "Officially referenced in dhalai.nic.in Dumboor descriptions.",
+      "Coordinates approximate near lake/hydel area.",
+      "Source: dhalai.nic.in, Tripura Tourism."
+    ]
+  }
+]
