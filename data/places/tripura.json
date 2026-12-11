@@ -1,1 +1,456 @@
-PLACEHOLDER_WILL_REPLACE
+[
+  {
+    "id": "unakoti-heritage-site",
+    "name": "Unakoti Heritage Site (Rock Carvings)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ancient open-air gallery of colossal rock-cut sculptures and bas-reliefs of Hindu deities, primarily Shaivite, carved into the hillsides of Unakoti. Centerpiece is the ~30-foot Unakotiswara Kal Bhairava (Shiva head). Dates to 7th-9th century CE; UNESCO Tentative World Heritage Site since 2022. Also known as Subrai Khung.",
+    "coordinates": {
+      "lat": 24.317,
+      "lon": 92.067
+    },
+    "tags": [
+      "rock-carvings",
+      "shaivite",
+      "unesco-tentative",
+      "heritage",
+      "offbeat",
+      "pilgrimage"
+    ],
+    "facts": [
+      "Name means 'one less than a crore' from local legend of 99,99,999 carvings",
+      "About 8 km east of Kailashahar, 178 km from Agartala",
+      "Annual Ashokastami Mela attracts thousands of pilgrims",
+      "ASI protected site with streams and forested setting"
+    ]
+  },
+  {
+    "id": "ambassa-town",
+    "name": "Ambassa Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "District headquarters of Dhalai, a gateway town on NH-44 with railway station connecting to Agartala. Surrounded by hills and forests, it serves as a base for exploring temples, lakes and waterfalls of the district.",
+    "coordinates": {
+      "lat": 23.9197,
+      "lon": 91.845
+    },
+    "tags": [
+      "hq",
+      "gateway",
+      "railway",
+      "base"
+    ],
+    "facts": [
+      "Formed as Dhalai HQ in 1995",
+      "About 85-90 km from Agartala",
+      "Railway station on Lumding-Sabroom line",
+      "Home to Dhalai District Heritage Park with Mini Tripura models"
+    ]
+  },
+  {
+    "id": "dumboor-lake",
+    "name": "Dumboor Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Large reservoir of about 41 sq km shaped like the dumboor (damaru drum) of Lord Shiva, formed by the confluence of Raima and Sarma rivers near Gandacherra. Features 48 islands, migratory birds in winter, boating, and the nearby Tirthamukh pilgrimage site where the Gomati River originates.",
+    "coordinates": {
+      "lat": 23.478,
+      "lon": 91.833
+    },
+    "tags": [
+      "lake",
+      "reservoir",
+      "islands",
+      "migratory-birds",
+      "boating",
+      "nature"
+    ],
+    "facts": [
+      "41 sq km with 48 islands",
+      "Confluence of Raima and Sarma rivers",
+      "Hydel project and Tirthamukh nearby",
+      "Winter migratory birds; Narkel Kunja island developed for tourism",
+      "About 120 km from Agartala"
+    ]
+  },
+  {
+    "id": "narkel-kunja",
+    "name": "Narkel Kunja (Coconut Island)",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Developed island (one of 48) on Dumboor Lake filled with coconut palms, offering cottages, log huts, and tranquil lake views. Popular for day visits or overnight stays with boating access from the mainland jetty near Gandacherra.",
+    "coordinates": {
+      "lat": 23.48,
+      "lon": 91.83
+    },
+    "tags": [
+      "island",
+      "coconut",
+      "resort",
+      "eco-tourism",
+      "offbeat"
+    ],
+    "facts": [
+      "Name means Coconut Grove in Bengali",
+      "Developed by Tripura Tourism",
+      "Log huts inaugurated for visitors",
+      "Reached only by boat"
+    ]
+  },
+  {
+    "id": "longtharai-mandir",
+    "name": "Longtharai Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Sacred hilltop Shiva temple on the Longtharai range. Longtharai is the Kokborok name for Lord Shiva; local legend says Shiva rested here on his return from Kailash. Offers panoramic valley views and is one of the most popular spiritual spots in Dhalai.",
+    "coordinates": {
+      "lat": 23.9,
+      "lon": 91.9
+    },
+    "tags": [
+      "shiva",
+      "hill-temple",
+      "kokborok",
+      "pilgrimage",
+      "views"
+    ],
+    "facts": [
+      "About 7-20 km from Ambassa depending on specific site",
+      "Longtharai means Deep Valley or Shiva in tribal dialect",
+      "Popular among local communities",
+      "Near Longtharai Valley subdivision"
+    ]
+  },
+  {
+    "id": "kamaleswari-mandir",
+    "name": "Kamaleswari Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Important Kali temple in the heart of Kamalpur town (largest sub-divisional town of Dhalai). Kamaleswari is another name for Goddess Kali; the town is named after the temple. Major local pilgrimage centre.",
+    "coordinates": {
+      "lat": 24.1977,
+      "lon": 91.8349
+    },
+    "tags": [
+      "kali",
+      "temple",
+      "pilgrimage",
+      "kamalpur"
+    ],
+    "facts": [
+      "About 35 km from Ambassa, 122 km from Agartala",
+      "Over 100 years old",
+      "Located in Kamalpur Nagar Panchayat",
+      "Town named after the deity"
+    ]
+  },
+  {
+    "id": "saika-waterfall",
+    "name": "Saika Waterfall (Tuisoi / Surma Dongur Tuisui)",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Scenic waterfall in the Longtharai Reserve Forest near Kamalpur and Saikar village. Cascades from a significant height (reported ~100-150 ft) into a pool, accessible via short forest trek. Popular hidden gem for nature lovers and photography.",
+    "tags": [
+      "waterfall",
+      "forest-trek",
+      "hidden-gem",
+      "nature",
+      "offbeat"
+    ],
+    "facts": [
+      "Also known as Tuisoi or Surma Dongur Tuisui",
+      "Near Saikar Bazar / Longtharai RF",
+      "Best after monsoon",
+      "Short trek through dense forest; guide recommended",
+      "Emerging local tourism spot"
+    ]
+  },
+  {
+    "id": "tirthamukh",
+    "name": "Tirthamukh Pilgrimage Ghat",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Sacred confluence and pilgrimage site near Dumboor Lake where the Gomati River originates from the hydel project area. Hosts the annual Pous Sankranti Mela on 14 January, attracting devotees.",
+    "coordinates": {
+      "lat": 23.422,
+      "lon": 91.802
+    },
+    "tags": [
+      "pilgrimage",
+      "confluence",
+      "mela",
+      "gomati-origin"
+    ],
+    "facts": [
+      "Pous Sankranti Mela on 14 January",
+      "Near Dumboor Lake and hydel project",
+      "One of the holier river sites in Tripura",
+      "About 120 km from Agartala"
+    ]
+  },
+  {
+    "id": "karnamani-para-waterfall",
+    "name": "Karnamani Para Waterfall",
+    "state": "Tripura",
+    "category": "offbeat",
+    "description": "Emerging scenic waterfall in the remote Gangannagar area of Dhalai. District administration exploring development as a tourism hub with rural park elements to promote nature tourism and local livelihoods.",
+    "tags": [
+      "waterfall",
+      "emerging",
+      "offbeat",
+      "rural-tourism",
+      "nature"
+    ],
+    "facts": [
+      "In Gangannagar RD Block (Aspirational Block)",
+      "Visited by DM for tourism feasibility in 2026",
+      "Part of efforts to create livelihood opportunities",
+      "Remote forested setting"
+    ]
+  },
+  {
+    "id": "sepahijala-wildlife-sanctuary",
+    "name": "Sepahijala Wildlife Sanctuary",
+    "state": "Tripura",
+    "category": "wildlife",
+    "description": "Premier wildlife sanctuary and bio-complex near Bishalgarh covering about 18.53 sq km of moist deciduous forest. Features a zoological park, botanical garden, orchid collections, several lakes with boating, toy train, and diverse primates including the state animal Phayre’s langur (spectacled monkey). Established as a bio-complex in 1972 and notified as sanctuary in 1987.",
+    "coordinates": {
+      "lat": 23.6644,
+      "lon": 91.3117
+    },
+    "tags": [
+      "wildlife",
+      "sanctuary",
+      "primates",
+      "zoo",
+      "botanical-garden",
+      "boating",
+      "eco-tourism"
+    ],
+    "facts": [
+      "About 25-30 km from Agartala",
+      "Home to Phayre’s langur, capped langur, rhesus and pig-tailed macaques, slow loris",
+      "Includes Clouded Leopard National Park within its landscape",
+      "Abasarika and Amrit Sagar lakes for boating; Forest Rest House available",
+      "Over 150 bird species; winter migratory birds"
+    ]
+  },
+  {
+    "id": "clouded-leopard-national-park",
+    "name": "Clouded Leopard National Park",
+    "state": "Tripura",
+    "category": "wildlife",
+    "description": "India’s only national park dedicated to the Clouded Leopard (Neofelis nebulosa), covering 5.08 sq km within the Sepahijala Wildlife Sanctuary landscape. Offers dedicated enclosures and viewing opportunities for this elusive endangered cat amid natural forest habitat.",
+    "coordinates": {
+      "lat": 23.67,
+      "lon": 91.32
+    },
+    "tags": [
+      "wildlife",
+      "national-park",
+      "clouded-leopard",
+      "conservation",
+      "eco-tourism"
+    ],
+    "facts": [
+      "Established in 2007",
+      "Part of the wider Sepahijala protected area",
+      "Approximately 3-4 km from the main sanctuary entrance",
+      "Focus on conservation and education for the globally threatened species"
+    ]
+  },
+  {
+    "id": "neermahal",
+    "name": "Neermahal (Water Palace)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Former royal summer palace built by Maharaja Bir Bikram Kishore Manikya Bahadur in the middle of Rudrasagar Lake near Melaghar. Completed in the 1930s, it blends Hindu and Mughal architectural styles and is the largest water palace in India (one of only two in the country). Accessible by boat.",
+    "coordinates": {
+      "lat": 23.5065,
+      "lon": 91.3154
+    },
+    "tags": [
+      "heritage",
+      "palace",
+      "water-palace",
+      "royal",
+      "architecture",
+      "boating"
+    ],
+    "facts": [
+      "Also known as Twijilikma Nuyung",
+      "About 53 km from Agartala",
+      "Western Andar Mahal for royal family; eastern open-air theatre",
+      "Annual Neermahal Festival with boat races in December",
+      "Constructed by British firm Martin and Burns starting 1930"
+    ]
+  },
+  {
+    "id": "rudrasagar-lake",
+    "name": "Rudrasagar Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Scenic wetland lake surrounding the Neermahal Water Palace near Melaghar. Popular for boating to the palace, birdwatching (including migratory species), and the annual water festival with traditional boat races. Ramsar-listed wetland of significance.",
+    "coordinates": {
+      "lat": 23.5,
+      "lon": 91.32
+    },
+    "tags": [
+      "lake",
+      "wetland",
+      "boating",
+      "birdwatching",
+      "nature",
+      "ramsar"
+    ],
+    "facts": [
+      "Hosts Neermahal in its centre",
+      "Important for migratory birds in winter",
+      "Site of annual boat races during Neermahal Festival",
+      "About 50-53 km from Agartala"
+    ]
+  },
+  {
+    "id": "kamalasagar-kali-temple",
+    "name": "Kamalasagar Kali Temple (Kasbeswari Kali Mata)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Historic 15th-century hilltop Kali temple built by Maharaja Dhanya Manikya overlooking the artificial Kamalasagar Lake, right beside the India-Bangladesh border near Bishalgarh. Features a sandstone Mahishasurmardini idol and attracts large crowds during Navaratri and other festivals.",
+    "coordinates": {
+      "lat": 23.7402,
+      "lon": 91.1598
+    },
+    "tags": [
+      "spiritual",
+      "temple",
+      "kali",
+      "heritage",
+      "pilgrimage",
+      "border"
+    ],
+    "facts": [
+      "Also known as Kasba Kali Temple or Kasbeswari",
+      "About 27-32 km from Agartala",
+      "Lake dug by the same ruler enhances the setting",
+      "Annual mela during Navaratri in October",
+      "Border location allows views into neighbouring Bangladesh"
+    ]
+  },
+  {
+    "id": "kamalasagar-lake",
+    "name": "Kamalasagar Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Artificial lake constructed in the late 15th century by Maharaja Dhanya Manikya adjacent to the Kamalasagar Kali Temple. Popular picnic and scenic spot with the temple hill reflecting in its waters near the Bangladesh border.",
+    "coordinates": {
+      "lat": 23.744,
+      "lon": 91.175
+    },
+    "tags": [
+      "lake",
+      "artificial",
+      "nature",
+      "picnic",
+      "scenic"
+    ],
+    "facts": [
+      "Created by King Dhanya Manikya (1490-1520)",
+      "Complements the hilltop Kali temple",
+      "About 30 km from Agartala",
+      "Site of annual water-related festivities"
+    ]
+  },
+  {
+    "id": "boxanagar-buddhist-ruins",
+    "name": "Boxanagar Buddhist Ruins",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "ASI-protected Monument of National Importance featuring excavated Buddhist structures including a large square brick stupa (15.4 m), chaityagriha, monastery with cells, and votive stupas. Dates to roughly 6th-9th/12th centuries CE associated with the Samatata/Kharga period; near the Bangladesh border.",
+    "coordinates": {
+      "lat": 23.6164,
+      "lon": 91.1656
+    },
+    "tags": [
+      "heritage",
+      "buddhist",
+      "archaeology",
+      "stupa",
+      "asi",
+      "offbeat"
+    ],
+    "facts": [
+      "Located near Boxanagar village, Sonamura subdivision, about 40 km from Agartala",
+      "Excavated by ASI in early 2000s",
+      "Brick stupa with moulded base and associated monastic complex",
+      "Important evidence of ancient Buddhism in Tripura"
+    ]
+  },
+  {
+    "id": "bishalgarh-town",
+    "name": "Bishalgarh Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Major municipal town in Sepahijala district serving as the primary gateway to Sepahijala Wildlife Sanctuary. Features markets, railway station on the Lumding-Sabroom line, and convenient access to northern district attractions including Kamalasagar.",
+    "coordinates": {
+      "lat": 23.674,
+      "lon": 91.282
+    },
+    "tags": [
+      "town",
+      "gateway",
+      "railway",
+      "base"
+    ],
+    "facts": [
+      "Population around 21,000 (2011)",
+      "About 25 km from Agartala",
+      "Nearest major town to the wildlife sanctuary",
+      "Railway station code BLGH"
+    ]
+  },
+  {
+    "id": "bishramganj-town",
+    "name": "Bishramganj Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "District headquarters of Sepahijala (Sipahijala), a key administrative and road junction town on NH-8 with market and motor stand. Serves as a practical base for exploring the district’s attractions.",
+    "coordinates": {
+      "lat": 23.6078,
+      "lon": 91.3473
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "gateway",
+      "base"
+    ],
+    "facts": [
+      "HQ of Sepahijala district (created 2012)",
+      "About 35 km from Agartala",
+      "Collectorate near market and motor stand",
+      "Important road junction"
+    ]
+  },
+  {
+    "id": "melaghar-town",
+    "name": "Melaghar Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Municipal town near Rudrasagar Lake and Neermahal Water Palace, serving as the main base for visitors to the water palace and associated festivals. Close to the Bangladesh border and Gomati River area.",
+    "coordinates": {
+      "lat": 23.495,
+      "lon": 91.33
+    },
+    "tags": [
+      "town",
+      "base",
+      "gateway"
+    ],
+    "facts": [
+      "About 50-53 km from Agartala",
+      "Municipal Council town",
+      "Primary access point for Neermahal via boat",
+      "Near Sonamura subdivision"
+    ]
+  }
+]
