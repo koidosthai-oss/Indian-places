@@ -1,1 +1,340 @@
-PLACEHOLDER_WILL_REPLACE
+[
+  {
+    "id": "tawang-monastery",
+    "name": "Tawang Monastery (Gaden Namgyal Lhatse)",
+    "state": "Arunachal Pradesh",
+    "category": "spiritual",
+    "description": "Largest Buddhist monastery in India and second-largest in the world, founded in 1680-81 by Merak Lama Lodre Gyatso. Overlooks Tawang Chu valley with a large gilded Buddha, ancient manuscripts, and resident monks of the Gelug school. Birthplace region of the 6th Dalai Lama; major pilgrimage site.",
+    "coordinates": {
+      "lat": 27.58639,
+      "lon": 91.8575
+    },
+    "tags": [
+      "monastery",
+      "buddhist",
+      "gelug",
+      "heritage",
+      "pilgrimage",
+      "largest-in-india"
+    ],
+    "facts": [
+      "Founded 1680-81 by Merak Lama Lodre Gyatso",
+      "Elevation about 3,000 m / 10,000 ft",
+      "Houses large gilded Buddha and rare manuscripts",
+      "About 450-500 resident monks",
+      "Birthplace connection to 6th Dalai Lama"
+    ]
+  },
+  {
+    "id": "sela-pass",
+    "name": "Sela Pass",
+    "state": "Arunachal Pradesh",
+    "category": "nature",
+    "description": "High mountain pass at approximately 4,170 m (13,700 ft) on the route between Tawang and West Kameng, marking the gateway to Tawang. Features Sela Lake (Paradise Lake) and dramatic alpine scenery; often snowbound in winter.",
+    "coordinates": {
+      "lat": 27.5048,
+      "lon": 92.1047
+    },
+    "tags": [
+      "pass",
+      "high-altitude",
+      "alpine",
+      "scenic-drive",
+      "border-area"
+    ],
+    "facts": [
+      "Elevation about 4,170 m",
+      "On Tawang-West Kameng border",
+      "Sela Lake nearby often partially frozen",
+      "Key stop on the Trans-Arunachal Highway",
+      "Requires Inner Line Permit"
+    ]
+  },
+  {
+    "id": "sangetsar-tso",
+    "name": "Sangetsar Tso (Madhuri Lake)",
+    "state": "Arunachal Pradesh",
+    "category": "nature",
+    "description": "High-altitude lake formed by a landslide damming a stream after an earthquake, famous for dead tree stumps rising from the water. Popularly known as Madhuri Lake after a Bollywood film shoot; located on the road toward Bum La.",
+    "coordinates": {
+      "lat": 27.72,
+      "lon": 91.82
+    },
+    "tags": [
+      "lake",
+      "high-altitude",
+      "earthquake-formed",
+      "photography",
+      "offbeat"
+    ],
+    "facts": [
+      "Also known as Madhuri Lake or Shonga-tser Lake",
+      "Elevation around 3,700 m",
+      "Submerged tree trunks create unique landscape",
+      "On Bum La road, about 17-35 km from Tawang",
+      "Army permit often required"
+    ]
+  },
+  {
+    "id": "nuranang-falls",
+    "name": "Nuranang Falls (Jang Falls)",
+    "state": "Arunachal Pradesh",
+    "category": "nature",
+    "description": "Approximately 100-metre high waterfall near Jang village, cascading through dense forest on the Nuranang Chu. Easily accessible short detour from the main Tawang road; popular for photography and picnics.",
+    "coordinates": {
+      "lat": 27.5895,
+      "lon": 91.9841
+    },
+    "tags": [
+      "waterfall",
+      "forest",
+      "photography",
+      "accessible"
+    ],
+    "facts": [
+      "About 100 m high",
+      "Near Jang, ~40 km from Tawang",
+      "Also called Jung Falls or Bong Bong Falls",
+      "Short walk from road",
+      "Named in connection with local legend"
+    ]
+  },
+  {
+    "id": "bum-la-pass",
+    "name": "Bum La Pass",
+    "state": "Arunachal Pradesh",
+    "category": "offbeat",
+    "description": "High mountain pass near the India-China border, reachable by road from Tawang with special permits. Offers views of the frontier landscape; historically significant and controlled by the Indian Army.",
+    "coordinates": {
+      "lat": 27.7237,
+      "lon": 91.8916
+    },
+    "tags": [
+      "pass",
+      "border",
+      "army-permit",
+      "offbeat",
+      "high-altitude"
+    ],
+    "facts": [
+      "Elevation over 15,000 ft",
+      "Requires special Army/ILP permits",
+      "About 37 km from Tawang",
+      "Near the Line of Actual Control",
+      "Scenic but restricted access"
+    ]
+  },
+  {
+    "id": "urgelling-monastery",
+    "name": "Urgelling Monastery",
+    "state": "Arunachal Pradesh",
+    "category": "spiritual",
+    "description": "Small historic monastery near Tawang town believed to be the birthplace of the 6th Dalai Lama, Tsangyang Gyatso. Quiet alternative to the main monastery with cultural significance for the Monpa community.",
+    "coordinates": {
+      "lat": 27.5883,
+      "lon": 91.8653
+    },
+    "tags": [
+      "monastery",
+      "buddhist",
+      "dalai-lama",
+      "heritage",
+      "quiet"
+    ],
+    "facts": [
+      "Birthplace of 6th Dalai Lama",
+      "About 1-3 km from Tawang town",
+      "Smaller and less crowded",
+      "Historical artefacts related to the Dalai Lama",
+      "Gelug tradition"
+    ]
+  },
+  {
+    "id": "tawang-war-memorial",
+    "name": "Tawang War Memorial",
+    "state": "Arunachal Pradesh",
+    "category": "heritage",
+    "description": "Memorial honouring Indian soldiers who fought in the 1962 Sino-Indian War, located near Tawang town with panoramic views of the valley and monastery.",
+    "coordinates": {
+      "lat": 27.5868,
+      "lon": 91.8767
+    },
+    "tags": [
+      "war-memorial",
+      "1962",
+      "history",
+      "viewpoint"
+    ],
+    "facts": [
+      "Commemorates 1962 conflict",
+      "Near Tawang town",
+      "Offers valley and monastery views",
+      "Managed with army support"
+    ]
+  },
+  {
+    "id": "jaswant-garh-memorial",
+    "name": "Jaswant Garh War Memorial",
+    "state": "Arunachal Pradesh",
+    "category": "heritage",
+    "description": "Memorial dedicated to Rifleman Jaswant Singh Rawat who held a position for 72 hours during the 1962 war. Located near Sela Pass with a small museum and preserved bunkers.",
+    "coordinates": {
+      "lat": 27.5602,
+      "lon": 91.998
+    },
+    "tags": [
+      "war-memorial",
+      "1962",
+      "heroism",
+      "history"
+    ],
+    "facts": [
+      "Honours Jaswant Singh Rawat",
+      "Near Sela Pass on Tawang road",
+      "Includes preserved trenches and museum",
+      "Popular stop on the drive"
+    ]
+  },
+  {
+    "id": "pankang-teng-tso",
+    "name": "Pankang Teng Tso (PT Tso)",
+    "state": "Arunachal Pradesh",
+    "category": "nature",
+    "description": "High-altitude lake on the Bum La road, often quieter than Sangetsar Tso. Surrounded by rhododendrons and alpine scenery; freezes in winter.",
+    "coordinates": {
+      "lat": 27.6396,
+      "lon": 91.8559
+    },
+    "tags": [
+      "lake",
+      "high-altitude",
+      "alpine",
+      "quiet",
+      "offbeat"
+    ],
+    "facts": [
+      "About 16-18 km from Tawang",
+      "Elevation around 4,640 m in some reports",
+      "On Bum La route",
+      "Often frozen in winter",
+      "Less crowded alternative"
+    ]
+  },
+  {
+    "id": "tawang-town",
+    "name": "Tawang Town",
+    "state": "Arunachal Pradesh",
+    "category": "other",
+    "description": "District headquarters and main base for exploring Tawang, set at about 3,000 m with markets, monasteries, and views of the surrounding peaks. Gateway for permits and local Monpa culture.",
+    "coordinates": {
+      "lat": 27.58833,
+      "lon": 91.86528
+    },
+    "tags": [
+      "town",
+      "hq",
+      "base",
+      "culture",
+      "monpa"
+    ],
+    "facts": [
+      "District HQ of Tawang",
+      "Elevation ~3,000 m",
+      "Markets and accommodation hub",
+      "Close to main monastery",
+      "Requires Inner Line Permit"
+    ]
+  },
+  {
+    "id": "zemithang",
+    "name": "Zemithang",
+    "state": "Arunachal Pradesh",
+    "category": "offbeat",
+    "description": "Remote village near the Bhutan border in western Tawang, home to the large Gorsam Chorten and traditional Monpa settlements. Offbeat destination requiring a full-day trip.",
+    "coordinates": {
+      "lat": 27.7107,
+      "lon": 91.7301
+    },
+    "tags": [
+      "village",
+      "border",
+      "offbeat",
+      "monpa",
+      "stupa"
+    ],
+    "facts": [
+      "About 85-90 km from Tawang",
+      "Near Bhutan border",
+      "Home to Gorsam Chorten",
+      "Traditional Monpa architecture",
+      "Scenic drive through forests"
+    ]
+  },
+  {
+    "id": "gorsam-chorten",
+    "name": "Gorsam Chorten",
+    "state": "Arunachal Pradesh",
+    "category": "heritage",
+    "description": "Large ancient stupa in the Zemithang valley, modelled after the Boudhanath stupa in Nepal and over 500 years old. Quiet spiritual site with fewer visitors.",
+    "tags": [
+      "stupa",
+      "heritage",
+      "buddhist",
+      "offbeat",
+      "zemithang"
+    ],
+    "facts": [
+      "In Zemithang valley",
+      "Over 500 years old",
+      "Modelled on Boudhanath",
+      "Less visited than main monastery",
+      "Cultural significance for Monpas"
+    ]
+  },
+  {
+    "id": "chakzam-bridge",
+    "name": "Chakzam Bridge",
+    "state": "Arunachal Pradesh",
+    "category": "heritage",
+    "description": "Historic 15th-century iron chain suspension bridge over the Tawang Chu, attributed to the Tibetan engineer Thangtong Gyalpo. Functional engineering marvel near Mukto.",
+    "coordinates": {
+      "lat": 27.5568,
+      "lon": 91.9237
+    },
+    "tags": [
+      "bridge",
+      "heritage",
+      "iron-chain",
+      "historic",
+      "offbeat"
+    ],
+    "facts": [
+      "15th-century iron suspension bridge",
+      "Attributed to Thangtong Gyalpo",
+      "Near Mukto, ~20-25 km from Tawang",
+      "Still functional",
+      "Rare surviving example"
+    ]
+  },
+  {
+    "id": "mago-village",
+    "name": "Mago Village",
+    "state": "Arunachal Pradesh",
+    "category": "offbeat",
+    "description": "Remote high-altitude yak-herders' village in eastern Tawang at about 3,500 m, known for natural hot springs, river confluences, and pastoral Monpa life. Requires permits and a long drive.",
+    "tags": [
+      "village",
+      "hot-springs",
+      "yak-herding",
+      "offbeat",
+      "remote"
+    ],
+    "facts": [
+      "About 85 km east via Jang",
+      "Elevation ~3,500 m",
+      "Natural hot springs",
+      "Pastoral Monpa traditions",
+      "Army checkpoints on route"
+    ]
+  }
+]
