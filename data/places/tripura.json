@@ -16,5 +16,244 @@
       "Annual Ashokastami Mela in April draws thousands of pilgrims.",
       "Central Shiva head is about 30 feet high including 10-foot headdress."
     ]
+  },
+  {
+    "id": "kailashahar-town",
+    "name": "Kailashahar",
+    "state": "Tripura",
+    "category": "other",
+    "description": "District headquarters of Unakoti and historic town on the banks of the Manu River near the Bangladesh border, serving as the base for visiting Unakoti rock carvings and nearby tea estates.",
+    "coordinates": {
+      "lat": 24.33199,
+      "lon": 92.00391
+    },
+    "tags": ["district-hq", "gateway", "tea-estates"],
+    "facts": [
+      "Named after Shiva\u2019s abode Kailasha; fourth-largest urban area in Tripura.",
+      "About 8\u201310 km from Unakoti Heritage Site and 178 km from Agartala.",
+      "Once a prosperous capital area according to Rajmala traditions."
+    ]
+  },
+  {
+    "id": "khowrabil-lake",
+    "name": "Khowrabil Lake",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Historic lake near Kailashahar known for its traditional water festival and boat races held every October\u2013November, attracting local visitors and pilgrims.",
+    "coordinates": {
+      "lat": 24.38,
+      "lon": 92.01
+    },
+    "tags": ["lake", "festival", "boat-race"],
+    "facts": [
+      "Traditional water festival with boat races organized annually in October\u2013November.",
+      "Located about 7 km from Kailashahar town.",
+      "Close to Chaturdas Devata Mandir."
+    ]
+  },
+  {
+    "id": "chaturdas-devata-mandir",
+    "name": "Chaturdas Devata Mandir",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Temple associated with the ancient history of Kailashahar as a former capital, situated near the large Rajar Dighi (Khaowra Bil) lake with planned stone poles.",
+    "coordinates": {
+      "lat": 24.370828,
+      "lon": 91.998113
+    },
+    "tags": ["temple", "heritage", "lake"],
+    "facts": [
+      "Linked to Maharaja Indramanikya\u2019s palace at Rangauti according to Rajmala.",
+      "Adjacent to the large Khaowra Bil / Rajar Dighi lake.",
+      "About 7 km from Kailashahar."
+    ]
+  },
+  {
+    "id": "soteromiar-hawor",
+    "name": "Soteromiar Hawor",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Marshy wetland fed by Jarail Cherra and Bagua Cherra streams, a winter habitat for migratory birds from Siberia and proposed bird sanctuary area.",
+    "coordinates": {
+      "lat": 24.35,
+      "lon": 92.02
+    },
+    "tags": ["wetland", "migratory-birds", "nature"],
+    "facts": [
+      "Named after the legend of 17 Muslims whose boats sank here.",
+      "Visited by swarms of Siberian migratory birds in winter.",
+      "About 9 km from Kailashahar; under wetland transformation plans."
+    ]
+  },
+  {
+    "id": "udayan-buddha-bihar",
+    "name": "Udayan Buddha Bihar",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Buddhist temple at Pecharthal established in 1933, housing a 4.5-foot, 300 kg Ashtadhatu (eight-metal) Buddha idol, popular during Buddha Purnima.",
+    "coordinates": {
+      "lat": 24.190811,
+      "lon": 92.101747
+    },
+    "tags": ["buddhist", "temple", "pecharthal"],
+    "facts": [
+      "Established in 1933; idol made of eight metals.",
+      "Located adjacent to NH44 at Pecharthal market, 33 km from Kailashahar.",
+      "Hundreds gather for Buddha Jayanti celebrations."
+    ]
+  },
+  {
+    "id": "manu-valley-tea-estate",
+    "name": "Manu Valley Tea Estate",
+    "state": "Tripura",
+    "category": "offbeat",
+    "description": "Historic tea plantation established in 1912 near Kailashahar, producing Jewel Tips tea with modern processing facilities amid lush rolling hills.",
+    "coordinates": {
+      "lat": 24.3125,
+      "lon": 91.9603
+    },
+    "tags": ["tea-estate", "heritage", "plantation"],
+    "facts": [
+      "Established in 1912 by Paresh Chandra Chatterjee.",
+      "Produces about 3 million kg of tea annually; exported internationally.",
+      "About 6 km from Kailashahar town."
+    ]
+  },
+  {
+    "id": "unakoti-eco-park",
+    "name": "Unakoti Eco Park",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Nature park near the Unakoti Heritage Site offering walking trails, picnic spots and green surroundings for visitors after exploring the rock carvings.",
+    "tags": ["eco-park", "picnic", "nature"],
+    "facts": [
+      "Located close to the entrance of Unakoti Heritage Site.",
+      "Ideal for relaxation and nature walks amid forested hills."
+    ]
+  },
+  {
+    "id": "kumarghat-town",
+    "name": "Kumarghat",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Railway gateway town in Unakoti district famous for pineapple orchards and serving as the main rail access point to Unakoti rock carvings.",
+    "coordinates": {
+      "lat": 24.15,
+      "lon": 92.03
+    },
+    "tags": ["gateway", "pineapple", "railway"],
+    "facts": [
+      "Nearest major railway station to Unakoti (about 20\u201326 km).",
+      "Renowned for extensive pineapple cultivation.",
+      "Base for Bhabatarini Mandir and nearby attractions."
+    ]
+  },
+  {
+    "id": "jampui-hills",
+    "name": "Jampui Hills",
+    "state": "Tripura",
+    "category": "hill-station",
+    "description": "Highest hill range in Tripura on the Mizoram border, known as the Orchid Paradise of India with dense forests, orange orchards, seasonal mists and panoramic viewpoints.",
+    "coordinates": {
+      "lat": 23.965916,
+      "lon": 92.277346
+    },
+    "tags": ["hill-station", "orchids", "orange-orchards", "viewpoint", "mizo-culture"],
+    "facts": [
+      "Average elevation around 1000 m; highest point Betlingchhip at 930 m.",
+      "Inhabited mainly by Mizo community across villages like Vanghmun.",
+      "Famous for orange cultivation and year-round pleasant climate.",
+      "Eden Tourist Lodge at Vanghmun serves as main overnight base."
+    ]
+  },
+  {
+    "id": "betlingchhip-peak",
+    "name": "Betlingchhip Peak",
+    "state": "Tripura",
+    "category": "nature",
+    "description": "Highest peak in Tripura at 930 metres (also called Thaidawr or Shibraikhong), offering 360-degree views of Mizoram hills, Tripura valleys and distant Bangladesh.",
+    "coordinates": {
+      "lat": 23.809782,
+      "lon": 92.260971
+    },
+    "tags": ["highest-peak", "viewpoint", "trekking", "nature"],
+    "facts": [
+      "Highest point in the state of Tripura at 930 m / 3050 ft.",
+      "Located in the southern part of Jampui Hills range.",
+      "Watchtower constructed for visitors to enjoy panoramic vistas.",
+      "Also known as Betalongchhip, Balinchhip or Thaidawr."
+    ]
+  },
+  {
+    "id": "vanghmun-village",
+    "name": "Vanghmun Village",
+    "state": "Tripura",
+    "category": "offbeat",
+    "description": "Picturesque hilltop village in the heart of Jampui Hills, renowned as the cleanest village in Tripura with neat Mizo homes, orchids, gardens and community-managed hygiene.",
+    "coordinates": {
+      "lat": 23.98861,
+      "lon": 92.27833
+    },
+    "tags": ["cleanest-village", "mizo", "homestay", "offbeat", "orchards"],
+    "facts": [
+      "Headquarters of Jampui Hills RD Block; population around 2350.",
+      "Strict cleanliness guidelines enforced by local village council.",
+      "About 220 km from Agartala and 55 km from Aizawl.",
+      "Base for visiting Betlingchhip Peak and orange orchards."
+    ]
+  },
+  {
+    "id": "rowa-wildlife-sanctuary",
+    "name": "Rowa Wildlife Sanctuary",
+    "state": "Tripura",
+    "category": "wildlife",
+    "description": "Compact wildlife sanctuary near Panisagar covering about 86 hectares, rich in birds, primates, reptiles and medicinal plants despite its small size.",
+    "coordinates": {
+      "lat": 24.29,
+      "lon": 92.17
+    },
+    "tags": ["wildlife", "birdwatching", "nature", "sanctuary"],
+    "facts": [
+      "Established in 1988; area 0.858 km\u00b2 / 85.85 hectares.",
+      "Home to barking deer, wild boar, pig-tailed macaque, Indian rock python and many bird species.",
+      "Nearest town Panisagar (about 5 km); accessible from Dharmanagar (~18\u201323 km).",
+      "Popular for short nature walks and bird-watching among families."
+    ]
+  },
+  {
+    "id": "dharmanagar-town",
+    "name": "Dharmanagar",
+    "state": "Tripura",
+    "category": "other",
+    "description": "District headquarters and gateway town of North Tripura near the Bangladesh and Assam borders, base for exploring Jampui Hills and Rowa Sanctuary.",
+    "coordinates": {
+      "lat": 24.378528,
+      "lon": 92.178306
+    },
+    "tags": ["district-hq", "gateway", "border-town"],
+    "facts": [
+      "Administrative centre of North Tripura district.",
+      "Connected by rail and road; about 180\u2013200 km from Agartala.",
+      "Lies near international border with Bangladesh and state border with Assam.",
+      "Hosts Kalibari Temple and serves as transit point to Jampui Hills."
+    ]
+  },
+  {
+    "id": "kalibari-temple-dharmanagar",
+    "name": "Kalibari Temple Dharmanagar",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Revered Kali temple in the heart of Dharmanagar town, a spiritual centre that draws devotees especially during Kali Puja and Durga Puja festivals.",
+    "coordinates": {
+      "lat": 24.3785,
+      "lon": 92.1783
+    },
+    "tags": ["temple", "kali", "spiritual", "festival"],
+    "facts": [
+      "Dedicated to Goddess Kali; major local pilgrimage site.",
+      "Becomes a hub of celebrations during Kali Puja and Durga Puja.",
+      "Located in Dharmanagar, the district headquarters.",
+      "Coordinates approximate to the town centre pending precise survey."
+    ]
   }
 ]
