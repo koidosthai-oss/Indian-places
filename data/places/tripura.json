@@ -1,1 +1,20 @@
-PLACEHOLDER
+[
+  {
+    "id": "unakoti-heritage-site",
+    "name": "Unakoti Heritage Site",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Ancient Shaivite rock-cut sculptures and bas-reliefs dating to the 7th\u20139th centuries CE in a forested gorge of the Raghunandan hills, featuring a colossal 30-foot Unakotiswara Kal Bhairava Shiva head and giant Ganesha figures.",
+    "coordinates": {
+      "lat": 24.315257,
+      "lon": 92.067309
+    },
+    "tags": ["unesco-tentative", "rock-carvings", "shaivite", "archaeology", "waterfall"],
+    "facts": [
+      "UNESCO World Heritage tentative list since 2022; protected by ASI.",
+      "Legend says Shiva cursed 99,99,999 deities to stone when they failed to wake before dawn en route to Kashi.",
+      "Annual Ashokastami Mela in April draws thousands of pilgrims.",
+      "Central Shiva head is about 30 feet high including 10-foot headdress."
+    ]
+  }
+]
