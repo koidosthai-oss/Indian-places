@@ -9,7 +9,13 @@
       "lat": 26.667,
       "lon": 93.35
     },
-    "tags": ["unesco", "rhino", "tiger-reserve", "safari", "world-heritage"],
+    "tags": [
+      "unesco",
+      "rhino",
+      "tiger-reserve",
+      "safari",
+      "world-heritage"
+    ],
     "facts": [
       "Established as reserve in 1905, national park in 1974, UNESCO site in 1985.",
       "Spans primarily Golaghat and Nagaon districts (also touches others); Bokakhat subdivision is main gateway.",
@@ -27,7 +33,11 @@
       "lat": 26.51,
       "lon": 93.96
     },
-    "tags": ["district-hq", "tea-town", "gateway"],
+    "tags": [
+      "district-hq",
+      "tea-town",
+      "gateway"
+    ],
     "facts": [
       "Headquarters of Golaghat district, formed in 1987.",
       "Well connected via NH-37 and rail at Furkating.",
@@ -44,7 +54,12 @@
       "lat": 26.73468,
       "lon": 94.00522
     },
-    "tags": ["shiva", "temple", "ahom", "heritage"],
+    "tags": [
+      "shiva",
+      "temple",
+      "ahom",
+      "heritage"
+    ],
     "facts": [
       "National protected monument; panchayatana style with subsidiary shrines.",
       "About 1.5 km north of NH-37 near Dergaon.",
@@ -61,7 +76,12 @@
       "lat": 26.60222,
       "lon": 93.73111
     },
-    "tags": ["archaeology", "ruins", "temple", "heritage"],
+    "tags": [
+      "archaeology",
+      "ruins",
+      "temple",
+      "heritage"
+    ],
     "facts": [
       "Located in Numaligarh, part of Deopani Reserve Forest.",
       "Associated with ancient temple remains and local legends of Jarasandha.",
@@ -78,7 +98,12 @@
       "lat": 26.47,
       "lon": 94.09
     },
-    "tags": ["namghar", "vaishnavite", "pilgrimage", "ahom"],
+    "tags": [
+      "namghar",
+      "vaishnavite",
+      "pilgrimage",
+      "ahom"
+    ],
     "facts": [
       "Built in 1681 AD; important pilgrimage centre in Assam.",
       "About 18 km from Golaghat town.",
@@ -95,7 +120,12 @@
       "lat": 26.509362,
       "lon": 93.966188
     },
-    "tags": ["cemetery", "colonial", "heritage", "tea-history"],
+    "tags": [
+      "cemetery",
+      "colonial",
+      "heritage",
+      "tea-history"
+    ],
     "facts": [
       "Oldest grave is of Capt. John Butler (d. 1876), political agent.",
       "Maintained by Golaghat Municipal Board.",
@@ -112,7 +142,12 @@
       "lat": 26.515,
       "lon": 93.967
     },
-    "tags": ["museum", "wildlife", "heritage", "education"],
+    "tags": [
+      "museum",
+      "wildlife",
+      "heritage",
+      "education"
+    ],
     "facts": [
       "Also known as Uncle Robin's Museum or Children's Natural History Museum.",
       "Contains hundreds of dolls and artefacts collected by the naturalist.",
@@ -129,7 +164,12 @@
       "lat": 26.52462,
       "lon": 93.96776
     },
-    "tags": ["church", "baptist", "heritage", "colonial"],
+    "tags": [
+      "church",
+      "baptist",
+      "heritage",
+      "colonial"
+    ],
     "facts": [
       "Founded by American missionary Dr. O. L. Swanson in December 1898.",
       "Assam-type architecture; city heritage building.",
@@ -146,7 +186,13 @@
       "lat": 26.53,
       "lon": 93.95
     },
-    "tags": ["lake", "wetland", "birdwatching", "rural-tourism", "picnic"],
+    "tags": [
+      "lake",
+      "wetland",
+      "birdwatching",
+      "rural-tourism",
+      "picnic"
+    ],
     "facts": [
       "About 62.5 acres; attracts tens of thousands of visitors annually.",
       "Located a few km from Golaghat town.",
@@ -161,13 +207,233 @@
     "description": "Subdivision headquarters and primary gateway town to Kaziranga National Park, situated on NH-37 with easy access to safari ranges and nearby tea gardens.",
     "coordinates": {
       "lat": 26.64,
-      "lon": 93.60
+      "lon": 93.6
     },
-    "tags": ["gateway", "subdivision-hq", "kaziranga"],
+    "tags": [
+      "gateway",
+      "subdivision-hq",
+      "kaziranga"
+    ],
     "facts": [
       "About 20-25 km from main Kaziranga entry points.",
       "Headquarters of Bokakhat subdivision in Golaghat district.",
       "Base for hotels, resorts and tourism services around the national park."
+    ]
+  },
+  {
+    "id": "majuli-island",
+    "name": "Majuli Island",
+    "state": "Assam",
+    "category": "nature",
+    "description": "World's largest river island in the Brahmaputra, formed by river course changes, covering roughly 400-500 sq km. Cultural capital of Assam with neo-Vaishnavite Satras, Mising villages on stilts, wetlands for birds, and traditional crafts. Accessible by ferry from Nimati Ghat near Jorhat.",
+    "coordinates": {
+      "lat": 26.95,
+      "lon": 94.17
+    },
+    "tags": [
+      "river-island",
+      "cultural",
+      "wetlands",
+      "offbeat",
+      "ferry"
+    ],
+    "facts": [
+      "Only island district in India (formed 2016)",
+      "Home to about 22 active Satras preserving Sattriya dance and Bhaona",
+      "Erosion has reduced size over centuries; best October-March",
+      "Gateway Garamur; ferry from Jorhat ~1-2 hours"
+    ]
+  },
+  {
+    "id": "garamur-town-majuli",
+    "name": "Garamur Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Majuli, main settlement and administrative hub on the island. Base for exploring Satras, with markets, lodging, and access to local villages and nature spots.",
+    "coordinates": {
+      "lat": 26.949,
+      "lon": 94.172
+    },
+    "tags": [
+      "town",
+      "headquarters",
+      "gateway",
+      "base"
+    ],
+    "facts": [
+      "Headquarters of Majuli district",
+      "Elevation around 90 metres",
+      "Main ferry landing areas nearby (Kamalabari)",
+      "Connected by road within the island"
+    ]
+  },
+  {
+    "id": "auniati-satra",
+    "name": "Auniati Satra",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "One of the four royal Satras of Majuli, founded around 1653 under Ahom king Jayadhwaj Singha. Famous for Paal Naam rituals, Apsara dance, and a museum with ancient Assamese artefacts, jewellery, and manuscripts. Celibate Vaishnava monastery worshipping Govinda.",
+    "coordinates": {
+      "lat": 26.9402,
+      "lon": 94.1238
+    },
+    "tags": [
+      "satra",
+      "monastery",
+      "vaishnavite",
+      "museum",
+      "heritage",
+      "spiritual"
+    ],
+    "facts": [
+      "Established ~1653 by Niranjan Deva Goswami",
+      "First Satra patronised by Ahom kings",
+      "Museum with royal relics and ivory work",
+      "About 5 km from Kamalabari"
+    ]
+  },
+  {
+    "id": "samaguri-satra",
+    "name": "Samaguri Satra",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Renowned Satra famous for traditional mask-making (Mukha Shilpa) used in Bhaona performances. Artisans craft elaborate masks from bamboo, clay, and cloth depicting mythological characters. Founded in the 17th century; visitors can observe workshops.",
+    "coordinates": {
+      "lat": 26.9613,
+      "lon": 94.2642
+    },
+    "tags": [
+      "satra",
+      "mask-making",
+      "craft",
+      "bhaona",
+      "heritage",
+      "offbeat"
+    ],
+    "facts": [
+      "Famous for Mukha masks for religious dramas",
+      "About 12 km from Kamalabari",
+      "Masks exhibited internationally",
+      "Established ~1663"
+    ]
+  },
+  {
+    "id": "dakhinpat-satra",
+    "name": "Dakhinpat Satra",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Royal Satra founded in 1654 by Banamali Dev under Ahom patronage. Known for Raas Leela performances and Indrabhisar dance. Located in the south-eastern part of the island.",
+    "coordinates": {
+      "lat": 26.9,
+      "lon": 94.25
+    },
+    "tags": [
+      "satra",
+      "raas-leela",
+      "spiritual",
+      "heritage"
+    ],
+    "facts": [
+      "Founded 1654 by Banamali Dev",
+      "One of the four royal Satras",
+      "Famous for Raas festival in November",
+      "South-east of Kamalabari ~20 km"
+    ]
+  },
+  {
+    "id": "kamalabari-satra",
+    "name": "Kamalabari / Uttar Kamalabari Satra",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Prominent Satra near the ferry ghat, centre of art, literature, and Sattriya dance. Uttar Kamalabari branch is renowned for classical Sattriya performances. Founded by Badala Padma Ata.",
+    "coordinates": {
+      "lat": 26.93,
+      "lon": 94.15
+    },
+    "tags": [
+      "satra",
+      "sattriya-dance",
+      "spiritual",
+      "heritage"
+    ],
+    "facts": [
+      "Near main ferry landing on southern side",
+      "Centre for classical studies and boat-making",
+      "Uttar branch known for Sattriya",
+      "Founded late 16th/early 17th century"
+    ]
+  },
+  {
+    "id": "salmora-pottery-village",
+    "name": "Salmora Pottery Village",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Traditional village of the Kumar community practising handmade pottery without a wheel for over 500-600 years. Artisans shape clay into pots, lamps, and instruments using hand-beating techniques. Located in the south-eastern corner, affected by erosion.",
+    "coordinates": {
+      "lat": 26.95,
+      "lon": 94.3
+    },
+    "tags": [
+      "pottery",
+      "craft",
+      "village",
+      "offbeat",
+      "heritage",
+      "kumar"
+    ],
+    "facts": [
+      "Handmade pottery without potter's wheel",
+      "About 25 km from Garamur",
+      "Kumar community tradition linked to Sankardeva era",
+      "Produces tekelis and festival items"
+    ]
+  },
+  {
+    "id": "molai-forest",
+    "name": "Molai Forest",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Man-made forest of about 550 hectares on a Brahmaputra sandbar near Kokilamukh, single-handedly planted and tended by Jadav 'Molai' Payeng since the late 1970s. Now hosts tigers, rhinos, deer, elephants, and diverse birds; a global conservation success story.",
+    "coordinates": {
+      "lat": 26.85,
+      "lon": 94.152
+    },
+    "tags": [
+      "forest",
+      "conservation",
+      "jadav-payeng",
+      "wildlife",
+      "nature",
+      "offbeat"
+    ],
+    "facts": [
+      "Planted by Forest Man of India Jadav Payeng",
+      "Started after 1979 floods; ~1360 acres",
+      "Near Kokilamukh / Majuli area",
+      "Supports elephants, rhinos, tigers and vultures"
+    ]
+  },
+  {
+    "id": "bengenati-satra",
+    "name": "Bengenati Satra",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Satra known for Nammangle, Bhortal, and Uthanaam dances. Shifted locations due to river erosion; preserves antiques and performing arts traditions of the neo-Vaishnavite movement.",
+    "coordinates": {
+      "lat": 26.92,
+      "lon": 94.2
+    },
+    "tags": [
+      "satra",
+      "dance",
+      "spiritual",
+      "heritage"
+    ],
+    "facts": [
+      "Famous for traditional dances",
+      "Affected by Brahmaputra erosion multiple times",
+      "About 4 km east of Kamalabari",
+      "Centre of performing arts"
     ]
   }
 ]
