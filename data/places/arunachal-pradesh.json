@@ -1,1 +1,54 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "tawang-monastery",
+    "name": "Tawang Monastery (Gaden Namgyal Lhatse)",
+    "state": "Arunachal Pradesh",
+    "category": "spiritual",
+    "description": "Largest Buddhist monastery in India and second-largest in the world, founded in 1680-81 by Merak Lama Lodre Gyatso. Overlooks Tawang Chu valley with a large gilded Buddha, ancient manuscripts, and resident monks of the Gelug school. Birthplace region of the 6th Dalai Lama; major pilgrimage site.",
+    "coordinates": {
+      "lat": 27.58639,
+      "lon": 91.8575
+    },
+    "tags": [
+      "monastery",
+      "buddhist",
+      "gelug",
+      "heritage",
+      "pilgrimage",
+      "largest-in-india"
+    ],
+    "facts": [
+      "Founded 1680-81 by Merak Lama Lodre Gyatso",
+      "Elevation about 3,000 m / 10,000 ft",
+      "Houses large gilded Buddha and rare manuscripts",
+      "About 450-500 resident monks",
+      "Birthplace connection to 6th Dalai Lama"
+    ]
+  },
+  {
+    "id": "sela-pass",
+    "name": "Sela Pass",
+    "state": "Arunachal Pradesh",
+    "category": "nature",
+    "description": "High-altitude mountain pass at about 4,170 m (13,700 ft) on the border of Tawang and West Kameng districts. Gateway to Tawang on NH-13, surrounded by snow-capped peaks and Sela Lake (Paradise Lake) which freezes in winter. Scenic stop for views and photography.",
+    "coordinates": {
+      "lat": 27.5048,
+      "lon": 92.1047
+    },
+    "tags": [
+      "pass",
+      "high-altitude",
+      "gateway",
+      "lake",
+      "snow",
+      "scenic"
+    ],
+    "facts": [
+      "Elevation approximately 4,170 metres",
+      "Connects Tawang to Dirang and rest of Arunachal",
+      "Sela Lake freezes in winter months",
+      "Often snow-covered; road conditions vary",
+      "Border note: Tawang / West Kameng districts"
+    ]
+  }
+]
