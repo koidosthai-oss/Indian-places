@@ -1,1 +1,80 @@
-PLACEHOLDER_TO_REPLACE
+[
+  {
+    "id": "hailakandi-town-assam",
+    "name": "Hailakandi Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Hailakandi in the Barak Valley, a quiet administrative and market town surrounded by tea gardens, paddy fields and the meandering Barak River system.",
+    "coordinates": {"lat": 24.684, "lon": 92.561},
+    "tags": ["headquarters", "town", "barak-valley", "gateway"],
+    "facts": ["Headquarters of Hailakandi district, Barak Valley, Assam", "Created as a separate district in 1989 from Cachar", "Town population around 33,637 (2011 census)", "Nearest airport is Silchar (Kumbhirgram) about 50 km away", "Surrounded by extensive tea estates and riverine landscape"]
+  },
+  {
+    "id": "siddyashar-bari-sibmandir-hailakandi",
+    "name": "Siddyashar Bari Sibmandir",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple also known as Siddheshwar Shiva Temple, located near Badarpur Ghat; a major local spiritual site attracting devotees in the Barak Valley.",
+    "coordinates": {"lat": 24.324202, "lon": 92.526848},
+    "tags": ["temple", "shiva", "spiritual", "badarpur-ghat"],
+    "facts": ["Located at Badarpur Ghat in Hailakandi district", "Also called Siddheshwar Shiva Temple or Siddyashar Bari", "Listed among official Assam Tourism places to visit in Hailakandi", "Coordinates 24.3242 N, 92.5268 E from local tourism sources", "Best visited October to March"]
+  },
+  {
+    "id": "pach-pirr-mukam-hailakandi",
+    "name": "Pach Pirr Mukam",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Revered Sufi shrine dedicated to five pirs in southern Hailakandi, offering scenic views over the Barak River and surrounding croplands; important inter-community spiritual site.",
+    "coordinates": {"lat": 24.367903, "lon": 92.656611},
+    "tags": ["sufi", "shrine", "pir", "river-view", "spiritual"],
+    "facts": ["Located in South Hailakandi / Katlichara area", "Also known as Panch Pirar Mukam", "Offers views of the Barak River", "Listed on official Assam Tourism and district sites", "Coordinates 24.3679 N, 92.6566 E from tourism sources"]
+  },
+  {
+    "id": "serispore-tea-estate-hailakandi",
+    "name": "Serispore Tea Estate",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Historic heritage tea plantation in the Barak Valley section of Hailakandi, known for rolling green gardens and colonial-era tea production under Rydak Syndicate.",
+    "coordinates": {"lat": 24.688769, "lon": 92.525622},
+    "tags": ["tea-estate", "heritage", "nature", "colonial"],
+    "facts": ["Located in Hailakandi district, Barak Valley", "Owned by Rydak Syndicate Limited (est. 1898)", "Official Assam Tourism lists it as a place to visit", "Coordinates 24.6888 N, 92.5256 E from tourism sources", "Part of the district’s extensive tea garden landscape of about 17 estates"]
+  },
+  {
+    "id": "inner-line-katakhal-reserve-forest-hailakandi",
+    "name": "Inner Line and Katakhal Reserve Forests",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Important reserved forests in Hailakandi and adjoining areas forming part of the Barak Valley’s remaining tropical wet evergreen and semi-evergreen habitats, supporting biodiversity including primates and birds.",
+    "coordinates": {"lat": 24.1752, "lon": 92.5007},
+    "tags": ["reserve-forest", "wildlife", "biodiversity", "kba"],
+    "facts": ["Includes Inner Line RF (part) and Katakhal RF under Hailakandi Forest Division", "Key Biodiversity Area status noted for Innerline (West) and Katakhal", "Borders Assam-Mizoram region; access requires local guidance and permission", "Central KBA coordinates 24.175 N, 92.501 E", "Known for dense vegetation, streams, primates, birds and elephants"]
+  },
+  {
+    "id": "kalaniyan-hills-kahampara-sculptures-hailakandi",
+    "name": "Kalaniyan Hills / Kahampara Archaeological Site",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Remote hill site near the Assam-Mizoram border with ancient rock-cut Hindu-Buddhist sculptures estimated around 1,500 years old, currently under exploration for heritage and eco-tourism potential.",
+    "tags": ["archaeology", "sculptures", "heritage", "offbeat", "border"],
+    "facts": ["Located in remote Kalaniyan / Kahampara / Kolalian area of Hailakandi district", "Sculptures show Hindu-Buddhist influences similar to Unakoti and Pilak", "Documented by Assam University researchers; ASI interest noted", "Difficult access: ~70 km from Hailakandi town with trek through forest", "Flag: near Assam-Mizoram border; some sources note adjacent Mizoram villages — district administration treating as Hailakandi site. Coordinates TBD"]
+  },
+  {
+    "id": "barak-river-hailakandi-section",
+    "name": "Barak River Hailakandi Section",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic stretch of the Barak River flowing through Hailakandi district, with riverfront views, croplands and calm waters suitable for quiet nature appreciation.",
+    "tags": ["river", "nature", "scenic", "barak"],
+    "facts": ["Major river of the Barak Valley flowing through or along Hailakandi", "Views available from sites such as Pach Pirr Mukam", "Part of the district’s meandering riverine landscape highlighted by tourism sites", "Approximate district centre used for reference; specific points vary", "Best experienced by local boat or riverside walks"]
+  },
+  {
+    "id": "katakhal-town-hailakandi",
+    "name": "Katakhal",
+    "state": "Assam",
+    "category": "other",
+    "description": "Town and railway station in Hailakandi district named after the Katakhal River, serving as a local transport node near the reserve forests and river confluence areas.",
+    "coordinates": {"lat": 24.8309, "lon": 92.6143},
+    "tags": ["town", "railway", "river"],
+    "facts": ["Town and railway station in Hailakandi tehsil", "Named after the Katakhal River which joins the Barak", "Coordinates 24.8309 N, 92.6143 E", "Near Katakhal Reserve Forest", "Local gateway within the district"]
+  }
+]
