@@ -1,1 +1,25 @@
-See local file - will be full in actual
+[
+  {
+    "id": "sivasagar-town-assam",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and historic Ahom capital city in Upper Assam, known for its tanks, temples and colonial-era tea gardens.",
+    "coordinates": {
+      "lat": 26.9889,
+      "lon": 94.639
+    },
+    "tags": [
+      "headquarters",
+      "town",
+      "ahom",
+      "gateway"
+    ],
+    "facts": [
+      "Headquarters of Sivasagar district",
+      "Former Ahom capital Rangpur",
+      "Nearest airport Jorhat ~55 km",
+      "Source: official district site"
+    ]
+  }
+]
