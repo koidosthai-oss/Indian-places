@@ -1,1 +1,182 @@
-PLACEHOLDER
+[
+  {
+    "id": "sivasagar-town-assam",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and historic Ahom capital city in Upper Assam, known for its tanks, temples, palaces and colonial-era tea gardens.",
+    "coordinates": {
+      "lat": 26.9889,
+      "lon": 94.639
+    },
+    "tags": ["headquarters", "town", "ahom", "gateway"],
+    "facts": [
+      "Headquarters of Sivasagar district; formerly known as Sibsagar or Rangpur",
+      "About 360 km from Guwahati and 55 km from Jorhat",
+      "Nearest airport Jorhat; railhead Simaluguri or Sivasagar Town",
+      "Source: official district site, Assam Tourism"
+    ]
+  },
+  {
+    "id": "sivasagar-tank-borpukhuri",
+    "name": "Sivasagar Tank (Borpukhuri)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large man-made tank excavated in 1734 by Queen Ambika in the heart of Sivasagar, with three historic temples on its banks; water level remains stable year-round.",
+    "coordinates": {
+      "lat": 26.992,
+      "lon": 94.634
+    },
+    "tags": ["tank", "lake", "ahom", "nature"],
+    "facts": [
+      "Excavated in 1734 by Queen Ambika, wife of Siva Singha",
+      "Covers roughly 120 acres; depth about 20-27 feet",
+      "Sivadol on its bank is one of the tallest Shiva temples in India",
+      "Source: Wikipedia, official Sivasagar district site"
+    ]
+  },
+  {
+    "id": "sivadol-sivasagar",
+    "name": "Sivadol Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Tallest and most prominent of the three temples on the banks of Sivasagar Tank, dedicated to Lord Shiva, built in 1734 by Queen Ambika with a golden dome.",
+    "coordinates": {
+      "lat": 26.9888,
+      "lon": 94.6313
+    },
+    "tags": ["temple", "shiva", "spiritual", "ahom"],
+    "facts": [
+      "Built in 1734 by Bar Raja Ambika; height about 104 feet (32 m)",
+      "Part of the trio with Vishnudol and Devidol on Sivasagar Tank",
+      "One of the tallest Shiva temples in India; major pilgrimage site",
+      "Source: Wikipedia, Assam Tourism"
+    ]
+  },
+  {
+    "id": "rang-ghar-sivasagar",
+    "name": "Rang Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Two-storeyed oval-shaped royal pavilion and amphitheatre built in 1746 by Swargadeo Pramatta Singha, considered Asia's oldest surviving amphitheatre, used for watching sports and performances.",
+    "coordinates": {
+      "lat": 26.967,
+      "lon": 94.619
+    },
+    "tags": ["amphitheatre", "ahom", "heritage", "pavilion"],
+    "facts": [
+      "Built by Swargadeo Pramatta Singha around 1744-1746",
+      "Roof shaped like an inverted Ahom royal boat; ASI-protected",
+      "About 3 km from Sivasagar town centre near Assam Trunk Road",
+      "Source: Wikipedia, official district site, ASI"
+    ]
+  },
+  {
+    "id": "talatal-ghar-sivasagar",
+    "name": "Talatal Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Multi-storeyed Ahom royal palace complex with underground floors and secret tunnels, completed by Swargadeo Rajeswar Singha, part of the Rangpur capital complex.",
+    "coordinates": {
+      "lat": 26.9663,
+      "lon": 94.6247
+    },
+    "tags": ["palace", "ahom", "heritage", "tunnels"],
+    "facts": [
+      "Seven-storeyed structure with three underground floors; ASI-protected",
+      "About 4 km south of Sivasagar town in former Rangpur",
+      "Built/expanded by Rajeswar Singha (1751-1769); architect Ghanashyam",
+      "Source: Wikipedia, ASI Guwahati Circle"
+    ]
+  },
+  {
+    "id": "joysagar-tank",
+    "name": "Joysagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Largest man-made tank in Asia, excavated in 1697 by Ahom King Rudra Singha in memory of his mother Joymoti, covering over 300 acres with temples on its banks.",
+    "coordinates": {
+      "lat": 26.9524,
+      "lon": 94.6231
+    },
+    "tags": ["tank", "lake", "ahom", "nature"],
+    "facts": [
+      "Excavated in 1697/1707 by Swargadeo Rudra Singha in memory of Sati Joymoti",
+      "Covers about 318 acres; water level higher than surrounding ground",
+      "About 4-5 km west of Sivasagar town; largest man-made tank in Asia",
+      "Source: official district site, Wikipedia, OSM"
+    ]
+  },
+  {
+    "id": "gaurisagar-tank",
+    "name": "Gaurisagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Historic Ahom-era tank with associated temples, excavated by Queen Phuleswari, located near Sivasagar and known for its scenic setting and heritage value.",
+    "coordinates": {
+      "lat": 26.94375,
+      "lon": 94.5379
+    },
+    "tags": ["tank", "lake", "ahom", "nature"],
+    "facts": [
+      "Excavated between 1715-1719 by Queen Phuleswari, consort of Siva Singha",
+      "Associated with Devi Dol, Shiva Dol and Vishnu Dol temples",
+      "Located west of Sivasagar town near Namdang Stone Bridge",
+      "Source: Wikivoyage, local tourism records"
+    ]
+  },
+  {
+    "id": "pani-dihing-wls",
+    "name": "Pani Dihing Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Important bird and wetland sanctuary on the Brahmaputra floodplain, hosting hundreds of migratory bird species in winter, about 22 km from Sivasagar town.",
+    "coordinates": {
+      "lat": 27.12194,
+      "lon": 94.59639
+    },
+    "tags": ["wildlife", "bird-sanctuary", "wetland", "migratory-birds"],
+    "facts": [
+      "Established in 1996; area about 33.93 sq km",
+      "Home to 267+ bird species including migratory waterfowl",
+      "About 22 km from Sivasagar; Important Bird Area",
+      "Source: Wikipedia, forest department records"
+    ]
+  },
+  {
+    "id": "ajan-pir-dargah",
+    "name": "Ajan Pir Dargah",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Sacred Sufi shrine dedicated to 17th-century saint Ajan Fakir (Shah Miran) at Saraguri Chapori near Dikhow Mukh, known for Zikir songs and annual Urs.",
+    "coordinates": {
+      "lat": 27.0066,
+      "lon": 94.4704
+    },
+    "tags": ["dargah", "sufi", "spiritual", "zikir"],
+    "facts": [
+      "Commemorates Ajan Fakir who composed Zikirs in Assamese",
+      "About 22 km northwest of Sivasagar at Saraguri Chapori",
+      "Open to all faiths; annual Urs draws pilgrims",
+      "Source: official district site, local records"
+    ]
+  },
+  {
+    "id": "namdang-stone-bridge",
+    "name": "Namdang Stone Bridge",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic monolithic stone bridge built in 1703 by Ahom King Rudra Singha over the Namdang River on NH 37, connecting Jorhat and Sivasagar.",
+    "coordinates": {
+      "lat": 26.9504,
+      "lon": 94.5452
+    },
+    "tags": ["bridge", "ahom", "heritage", "stone"],
+    "facts": [
+      "Built in 1703 by Swargadeo Rudra Singha",
+      "Spans about 60 m over Namdang River; still in use",
+      "Located near Gaurisagar on the highway",
+      "Source: Wikivoyage, historical records"
+    ]
+  }
+]
