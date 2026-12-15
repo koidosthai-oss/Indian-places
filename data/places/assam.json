@@ -1,1 +1,26 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "hailakandi-town-assam",
+    "name": "Hailakandi Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Hailakandi in the Barak Valley, a quiet administrative and market town surrounded by tea gardens, paddy fields and the meandering Barak River system.",
+    "coordinates": {
+      "lat": 24.684,
+      "lon": 92.561
+    },
+    "tags": [
+      "headquarters",
+      "town",
+      "barak-valley",
+      "gateway"
+    ],
+    "facts": [
+      "Headquarters of Hailakandi district, Barak Valley, Assam",
+      "Created as a separate district in 1989 from Cachar",
+      "Town population around 33,637 (2011 census)",
+      "Nearest airport is Silchar (Kumbhirgram) about 50 km away",
+      "Surrounded by extensive tea estates and riverine landscape"
+    ]
+  }
+]
