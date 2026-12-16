@@ -1,1 +1,166 @@
-PLACEHOLDER_WILL_REPLACE
+[
+  {
+    "id": "sivasagar-town-assam",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and historic Ahom capital city in Upper Assam, known for its tanks, temples, palaces and colonial-era tea gardens.",
+    "coordinates": {
+      "lat": 26.9889,
+      "lon": 94.639
+    },
+    "tags": ["headquarters", "town", "ahom", "gateway"],
+    "facts": [
+      "Headquarters of Sivasagar district; formerly known as Sibsagar or Rangpur",
+      "About 360 km from Guwahati and 55 km from Jorhat",
+      "Nearest airport Jorhat; railhead Simaluguri or Sivasagar Town",
+      "Source: official district site, Assam Tourism"
+    ]
+  },
+  {
+    "id": "kaziranga-national-park-assam",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve on the Brahmaputra floodplains, famous for the world's largest population of one-horned rhinoceroses along with tigers, elephants and diverse birdlife.",
+    "coordinates": {
+      "lat": 26.667,
+      "lon": 93.35
+    },
+    "tags": ["unesco", "rhino", "tiger-reserve", "safari", "national-park"],
+    "facts": [
+      "Spans Golaghat, Nagaon and Biswanath districts; main tourist entry at Kohora (Golaghat area)",
+      "Declared national park 1974, UNESCO 1985; holds about two-thirds of world's one-horned rhinos",
+      "Four main ranges: Kohora (Central), Bagori (Western), Agaratoli (Eastern), Burapahar",
+      "Best time November to April; jeep and elephant safaris available",
+      "Source: Wikipedia, Assam Tourism, UNESCO"
+    ]
+  },
+  {
+    "id": "golaghat-town-assam",
+    "name": "Golaghat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Golaghat in Upper Assam, a tea town and gateway to Kaziranga with colonial-era churches, museums and nearby wildlife areas.",
+    "coordinates": {
+      "lat": 26.52,
+      "lon": 93.97
+    },
+    "tags": ["headquarters", "town", "tea", "gateway"],
+    "facts": [
+      "Headquarters of Golaghat district; elevated to district status 1987",
+      "About 55 km from Jorhat and ~300 km from Guwahati",
+      "Nearest airport Jorhat; railheads Furkating and Golaghat",
+      "Source: Wikipedia, official district site"
+    ]
+  },
+  {
+    "id": "deopahar-archaeological-site-golaghat",
+    "name": "Deopahar Archaeological Site",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Protected archaeological park with 10th-11th century stone temple ruins and sculptures on a hillock near Numaligarh, known for unique stone carvings.",
+    "coordinates": {
+      "lat": 26.60222,
+      "lon": 93.73111
+    },
+    "tags": ["archaeology", "ruins", "temple", "numaligarh"],
+    "facts": [
+      "Located in Numaligarh, Golaghat district; also called Deoparvat",
+      "State-protected archaeological park with site museum under Assam Directorate of Archaeology",
+      "About 5 km from Numaligarh Refinery and 60+ km from Kaziranga",
+      "Associated with ancient temple remains and local legends of Jarasandha",
+      "Source: Wikipedia, golaghat.assam.gov.in"
+    ]
+  },
+  {
+    "id": "negheriting-shiva-doul-golaghat",
+    "name": "Negheriting Shiva Doul",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple on a hillock near Dergaon, originally from the 8th-9th century Kachari period and rebuilt by Ahom king Rajeswar Singha in 1765.",
+    "coordinates": {
+      "lat": 26.73468,
+      "lon": 94.00522
+    },
+    "tags": ["shiva", "temple", "ahom", "panchayatana"],
+    "facts": [
+      "Situated at Dergaon, Golaghat district, ~1.5 km north of NH-37",
+      "Panchayatana style with main Shiva linga and surrounding shrines; ASI protected",
+      "Home to Rhesus macaques; named after local bird Negheri",
+      "Source: Wikipedia, golaghat.assam.gov.in"
+    ]
+  },
+  {
+    "id": "athkhelia-namghar-golaghat",
+    "name": "Athkhelia Namghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Prominent Vaishnavite Namghar pilgrimage site built in 1681 by Ahom king Gadapani at the confluence of Ghiladhari, Matrang and Kakodonga rivers.",
+    "coordinates": {
+      "lat": 26.472,
+      "lon": 94.098
+    },
+    "tags": ["namghar", "vaishnavite", "pilgrimage", "ahom"],
+    "facts": [
+      "Located at Bosa Gaon/Ghiladhari, about 18 km from Golaghat town",
+      "Originally a temple, renamed Namghar under Vaishnavite influence; attracts large crowds in Bhado month",
+      "Name derived from eight kuri (paik) families who maintained it",
+      "Source: Wikipedia, golaghat.assam.gov.in"
+    ]
+  },
+  {
+    "id": "nambor-doigrung-wildlife-sanctuary-golaghat",
+    "name": "Nambor-Doigrung Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary of 97 sq km in Morangi with tropical forests, hot water springs, elephants, gaur and rich birdlife; part of Kaziranga-Karbi Anglong Elephant Reserve.",
+    "coordinates": {
+      "lat": 26.42,
+      "lon": 93.87
+    },
+    "tags": ["wildlife", "sanctuary", "hot-springs", "elephant"],
+    "facts": [
+      "Declared 2003; located ~25 km from Golaghat town in Golaghat district",
+      "Distinct from Nambor WLS in Karbi Anglong; forms part of larger elephant reserve with Garampani",
+      "Home to Hoolock gibbon, tigers, hornbills and rare orchids",
+      "Source: Wikipedia, Assam Forest Department, official reports"
+    ]
+  },
+  {
+    "id": "robin-banerjee-museum-golaghat",
+    "name": "Uncle Robin’s Natural History Museum",
+    "state": "Assam",
+    "category": "other",
+    "description": "Natural history museum in the former home of Padma Shri Dr Robin Banerjee, showcasing wildlife photographs, artifacts and collections focused on Kaziranga and Assam nature.",
+    "coordinates": {
+      "lat": 26.515,
+      "lon": 93.967
+    },
+    "tags": ["museum", "wildlife", "heritage", "robin-banerjee"],
+    "facts": [
+      "Located on Mission Road, Golaghat; established 1990 in Banerjee’s residence",
+      "Contains dolls, mementos, photographs and natural history items especially from Kaziranga",
+      "Also known as Robin Banerjee Museum or Uncle Robin’s Children’s Museum",
+      "Source: Wikipedia, local tourism sites"
+    ]
+  },
+  {
+    "id": "golaghat-baptist-church-assam",
+    "name": "Golaghat Baptist Church",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Baptist church established in 1898 by American missionary Dr O.L. Swanson, one of the oldest and largest in Assam, in Assam-type architecture.",
+    "coordinates": {
+      "lat": 26.5246,
+      "lon": 93.9678
+    },
+    "tags": ["church", "baptist", "heritage", "colonial"],
+    "facts": [
+      "Located in Mission Compound, Golaghat town",
+      "Built 1898; affiliated with Assam Baptist Convention",
+      "One of the earliest mission churches in Upper Assam",
+      "Source: Wikipedia"
+    ]
+  }
+]
