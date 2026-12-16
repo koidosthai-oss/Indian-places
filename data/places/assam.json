@@ -1,1 +1,20 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "sivasagar-town-assam",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and historic Ahom capital city in Upper Assam, known for its tanks, temples, palaces and colonial-era tea gardens.",
+    "coordinates": {
+      "lat": 26.9889,
+      "lon": 94.639
+    },
+    "tags": ["headquarters", "town", "ahom", "gateway"],
+    "facts": [
+      "Headquarters of Sivasagar district; formerly known as Sibsagar or Rangpur",
+      "About 360 km from Guwahati and 55 km from Jorhat",
+      "Nearest airport Jorhat; railhead Simaluguri or Sivasagar Town",
+      "Source: official district site, Assam Tourism"
+    ]
+  }
+]
