@@ -1,1 +1,182 @@
-$(cat /tmp/assam_updated.json)
+[
+  {
+    "id": "hoollongapar-gibbon-wildlife-sanctuary",
+    "name": "Hoollongapar Gibbon Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Isolated evergreen forest sanctuary in Jorhat district, home to India's only ape species the Western Hoolock Gibbon and other primates like the Bengal slow loris, set amid tea gardens.",
+    "coordinates": {
+      "lat": 26.716667,
+      "lon": 94.383333
+    },
+    "tags": ["gibbon", "primate", "sanctuary", "wildlife", "tea-gardens"],
+    "facts": [
+      "Established as sanctuary in 1997; formerly Hollongapar Reserve Forest from 1881.",
+      "Area about 20.98 sq km of Assam plains semi-evergreen forest.",
+      "About 12-20 km from Jorhat town near Mariani.",
+      "Best place in India to spot Hoolock Gibbons."
+    ]
+  },
+  {
+    "id": "tocklai-tea-research-institute",
+    "name": "Tocklai Tea Research Institute",
+    "state": "Assam",
+    "category": "other",
+    "description": "World's oldest and largest tea research institute, founded in 1911 at Cinnamara near Jorhat, conducting scientific research on tea cultivation, processing and quality for Northeast India.",
+    "coordinates": {
+      "lat": 26.729089,
+      "lon": 94.228083
+    },
+    "tags": ["tea", "research", "heritage", "institute", "assam-tea"],
+    "facts": [
+      "Established in 1911 as Tocklai Experimental Station by Indian Tea Association.",
+      "Managed by Tea Research Association; has tea museum and model factory.",
+      "Located on southeast edge of Jorhat near Club Road.",
+      "Pioneered many advances in Assam tea productivity and quality."
+    ]
+  },
+  {
+    "id": "lachit-borphukan-maidam",
+    "name": "Lachit Borphukan Maidam",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Memorial maidam (Ahom burial mound) of the legendary general Lachit Borphukan who defeated the Mughals at the Battle of Saraighat in 1671, located near Hollongapar.",
+    "coordinates": {
+      "lat": 26.782834,
+      "lon": 94.324536
+    },
+    "tags": ["ahom", "heritage", "memorial", "saraighat", "warrior"],
+    "facts": [
+      "Constructed in 1672 by Swargadeo Udayaditya Singha after Lachit's death.",
+      "Located at Gohain Gaon, Meleng-Hulungapar, about 8 km from Gibbon Sanctuary and 15 km from Jorhat.",
+      "Symbol of Assamese resistance against Mughal invasion.",
+      "Features a large statue and landscaped memorial area."
+    ]
+  },
+  {
+    "id": "dhekiakhowa-bornamghar",
+    "name": "Dhekiakhowa Bornamghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite naamghar established by saint Madhavdeva in 1528, famous for a continuously burning earthen oil lamp kindled by the saint himself.",
+    "coordinates": {
+      "lat": 26.47,
+      "lon": 94.19
+    },
+    "tags": ["naamghar", "vaishnavite", "spiritual", "lamp", "sankardeva"],
+    "facts": [
+      "Established by Madhavdeva in 1528 (1450 Saka); lamp burning continuously with mustard oil.",
+      "Located at Dhekiakhowa village, about 15 km east of Jorhat town near NH-37.",
+      "Large complex of about 13 bighas with auditorium and facilities.",
+      "Important centre of Ekasarana Dharma and Assamese Vaishnavite culture."
+    ]
+  },
+  {
+    "id": "nimati-ghat",
+    "name": "Nimati Ghat",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Major river port and ferry ghat on the southern bank of the Brahmaputra River, primary gateway to Majuli Island with scenic views and migratory birds in winter.",
+    "coordinates": {
+      "lat": 26.841284,
+      "lon": 94.246411
+    },
+    "tags": ["ghat", "ferry", "brahmaputra", "majuli", "river"],
+    "facts": [
+      "Main ferry terminal for boats to Majuli, the world's largest river island.",
+      "About 12-15 km north of Jorhat town.",
+      "Scenic sunrise/sunset views over the Brahmaputra; popular for picnics.",
+      "Also known as Neamati Ghat; winter birdwatching spot."
+    ]
+  },
+  {
+    "id": "jorhat-gymkhana-club",
+    "name": "Jorhat Gymkhana Club",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic sports club established in 1876 with one of Asia's oldest golf courses, polo grounds, tennis courts and annual horse racing, reflecting colonial tea-planter heritage.",
+    "coordinates": {
+      "lat": 26.732608,
+      "lon": 94.222263
+    },
+    "tags": ["golf", "heritage", "club", "sports", "colonial"],
+    "facts": [
+      "Established in 1876 by D. Slimmons; third oldest golf club in India.",
+      "Hosts annual Jorhat Races (horse racing) since 1877.",
+      "Located on Club Road in Jorhat with 9-hole golf course.",
+      "Facilities include lawn tennis, swimming, billiards and cricket ground."
+    ]
+  },
+  {
+    "id": "sukapha-samanway-kshetra",
+    "name": "Sukapha Samanway Kshetra",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Memorial and cultural centre dedicated to Chaolung Sukapha, founder of the Ahom kingdom in 1228, featuring statue, museum, amphitheatre and landscaped gardens near Mohbondha.",
+    "coordinates": {
+      "lat": 26.71614,
+      "lon": 94.07821
+    },
+    "tags": ["ahom", "memorial", "sukapha", "heritage", "cultural"],
+    "facts": [
+      "Inaugurated on 2 December 2015 at Mohbondha near Jorhat.",
+      "Celebrates 600 years of Ahom rule; site of Asom Divas celebrations.",
+      "About 15 km from Jorhat town centre.",
+      "Includes galleries on Ahom history and Assamese culture."
+    ]
+  },
+  {
+    "id": "thengal-manor",
+    "name": "Thengal Manor (Thengal Bhawan)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Colonial-style mansion near Titabor built by tea planter Shiva Prasad Barooah, historic as the place from where the first Assamese daily newspaper Dainik Batori was published, now a heritage hotel.",
+    "coordinates": {
+      "lat": 26.641,
+      "lon": 94.191
+    },
+    "tags": ["heritage", "colonial", "tea", "newspaper", "mansion"],
+    "facts": [
+      "Built in late 19th/early 20th century by Siva Prasad Barooah of the Barooah family.",
+      "Birthplace of Dainik Batori, the first Assamese daily newspaper.",
+      "Located at Jalukonibari near Titabor, about 15-20 km from Jorhat.",
+      "Now operates as Thengal Manor heritage hotel with lawns and naamghar."
+    ]
+  },
+  {
+    "id": "jorhat-town",
+    "name": "Jorhat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and cultural capital of Assam, known as the tea capital with numerous tea estates, last Ahom capital area, educational hub and gateway to Majuli and Kaziranga.",
+    "coordinates": {
+      "lat": 26.75,
+      "lon": 94.22
+    },
+    "tags": ["district-hq", "tea-capital", "cultural", "gateway"],
+    "facts": [
+      "Administrative headquarters of Jorhat district in Upper Assam.",
+      "Known as Cultural Capital and Tea Capital of Assam.",
+      "Was the last capital of the Ahom kingdom.",
+      "Base for visiting Gibbon Sanctuary, Nimati Ghat and nearby heritage sites."
+    ]
+  },
+  {
+    "id": "cinnamora-tea-estate",
+    "name": "Cinnamora Tea Estate",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Historic tea estate near Jorhat, one of the earliest commercial tea gardens in Assam established in the mid-19th century, offering scenic plantation views and tea tourism experiences.",
+    "coordinates": {
+      "lat": 26.72,
+      "lon": 94.25
+    },
+    "tags": ["tea-estate", "offbeat", "plantation", "heritage", "assam-tea"],
+    "facts": [
+      "Among the first tea gardens in Assam, linked to early commercial cultivation by Maniram Dewan era.",
+      "Located near Jorhat and Tocklai area amid lush green plantations.",
+      "Popular for tea tourism walks and views of tea bushes.",
+      "Coordinates approximate; part of the extensive tea landscape of Jorhat."
+    ]
+  }
+]
