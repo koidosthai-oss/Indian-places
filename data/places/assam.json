@@ -9,12 +9,507 @@
       "lat": 26.9889,
       "lon": 94.639
     },
-    "tags": ["headquarters", "town", "ahom", "gateway"],
+    "tags": [
+      "headquarters",
+      "town",
+      "ahom",
+      "gateway"
+    ],
     "facts": [
       "Headquarters of Sivasagar district; formerly known as Sibsagar or Rangpur",
       "About 360 km from Guwahati and 55 km from Jorhat",
       "Nearest airport Jorhat; railhead Simaluguri or Sivasagar Town",
       "Source: official district site, Assam Tourism"
+    ]
+  },
+  {
+    "id": "sivasagar-tank-borpukhuri",
+    "name": "Sivasagar Tank (Borpukhuri)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large man-made tank excavated in 1734 by Queen Ambika in the heart of Sivasagar, with three historic temples on its banks; water level remains stable year-round.",
+    "coordinates": {
+      "lat": 26.992,
+      "lon": 94.634
+    },
+    "tags": [
+      "tank",
+      "lake",
+      "ahom",
+      "nature"
+    ],
+    "facts": [
+      "Excavated in 1734 by Queen Ambika, wife of Siva Singha",
+      "Covers roughly 120 acres; depth about 20-27 feet",
+      "Sivadol on its bank is one of the tallest Shiva temples in India",
+      "Source: Wikipedia, official Sivasagar district site"
+    ]
+  },
+  {
+    "id": "sivadol-sivasagar",
+    "name": "Sivadol Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Tallest and most prominent of the three temples on the banks of Sivasagar Tank, dedicated to Lord Shiva, built in 1734 by Queen Ambika with a golden dome.",
+    "coordinates": {
+      "lat": 26.9888,
+      "lon": 94.6313
+    },
+    "tags": [
+      "temple",
+      "shiva",
+      "spiritual",
+      "ahom"
+    ],
+    "facts": [
+      "Built in 1734 by Bar Raja Ambika; height about 104 feet (32 m)",
+      "Part of the trio with Vishnudol and Devidol on Sivasagar Tank",
+      "One of the tallest Shiva temples in India; major pilgrimage site",
+      "Source: Wikipedia, Assam Tourism, ASI"
+    ]
+  },
+  {
+    "id": "vishnudol-sivasagar",
+    "name": "Vishnudol Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic temple dedicated to Lord Vishnu on the banks of Sivasagar Tank, built in 1734 by Queen Ambika as part of the three-dol complex.",
+    "coordinates": {
+      "lat": 26.9895,
+      "lon": 94.632
+    },
+    "tags": [
+      "temple",
+      "vishnu",
+      "spiritual",
+      "ahom"
+    ],
+    "facts": [
+      "Built 1734 by Queen Ambika alongside Sivadol and Devidol",
+      "Located on the eastern bank of Sivasagar Tank",
+      "Features Ahom architectural style with sculptures",
+      "Source: Wikipedia, official tourism records"
+    ]
+  },
+  {
+    "id": "devidol-sivasagar",
+    "name": "Devidol Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Temple dedicated to Goddess Durga on the banks of Sivasagar Tank, part of the 1734 complex built by Queen Ambika.",
+    "coordinates": {
+      "lat": 26.9885,
+      "lon": 94.6305
+    },
+    "tags": [
+      "temple",
+      "devi",
+      "spiritual",
+      "ahom"
+    ],
+    "facts": [
+      "Built in 1734 by Queen Ambika as part of the three temples",
+      "Dedicated to Goddess Durga; western side of the tank complex",
+      "Completes the Sivasagar Tank temple trio",
+      "Source: Assam Tourism, Wikipedia"
+    ]
+  },
+  {
+    "id": "rang-ghar-sivasagar",
+    "name": "Rang Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Two-storeyed oval-shaped royal pavilion and amphitheatre built in 1746 by Swargadeo Pramatta Singha, considered Asia's oldest surviving amphitheatre, used for watching sports and performances.",
+    "coordinates": {
+      "lat": 26.967,
+      "lon": 94.619
+    },
+    "tags": [
+      "amphitheatre",
+      "ahom",
+      "heritage",
+      "pavilion"
+    ],
+    "facts": [
+      "Built by Swargadeo Pramatta Singha around 1744-1746",
+      "Roof shaped like an inverted Ahom royal boat; ASI-protected",
+      "About 3 km from Sivasagar town centre near Assam Trunk Road",
+      "Source: Wikipedia, official district site, ASI"
+    ]
+  },
+  {
+    "id": "talatal-ghar-sivasagar",
+    "name": "Talatal Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Multi-storeyed Ahom royal palace complex with underground floors and secret tunnels, completed by Swargadeo Rajeswar Singha, part of the Rangpur capital complex.",
+    "coordinates": {
+      "lat": 26.9663,
+      "lon": 94.6247
+    },
+    "tags": [
+      "palace",
+      "ahom",
+      "heritage",
+      "tunnels"
+    ],
+    "facts": [
+      "Largest Ahom monument; seven storeys including underground levels",
+      "Built/expanded by Rajeswar Singha; designed by Ghanashyam",
+      "Secret tunnels for royal escape; ASI-protected",
+      "About 4 km from Sivasagar town",
+      "Source: Wikipedia, ASI Guwahati Circle"
+    ]
+  },
+  {
+    "id": "joysagar-tank-sivasagar",
+    "name": "Joysagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Largest man-made tank in India, excavated by Ahom king Rudra Singha in memory of his mother Joymoti, with temples on its banks.",
+    "coordinates": {
+      "lat": 26.9524,
+      "lon": 94.6231
+    },
+    "tags": [
+      "tank",
+      "lake",
+      "ahom",
+      "nature"
+    ],
+    "facts": [
+      "Largest man-made tank in India/Asia; area over 300 acres",
+      "Excavated by Rudra Singha in 1697-1707 in memory of mother Joymoti",
+      "About 5 km from Sivasagar town; water level higher than surroundings",
+      "Source: official district site, Wikipedia"
+    ]
+  },
+  {
+    "id": "gaurisagar-tank-sivasagar",
+    "name": "Gaurisagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Historic Ahom-era tank excavated by Queen Phuleswari, consort of Siva Singha, with temples on its banks.",
+    "coordinates": {
+      "lat": 26.94375,
+      "lon": 94.5379
+    },
+    "tags": [
+      "tank",
+      "ahom",
+      "nature"
+    ],
+    "facts": [
+      "Excavated 1715-1719 by Queen Phuleswari",
+      "About 12 km from Sivasagar town near Gaurisagar",
+      "Part of Ahom water management system with three temples on bank",
+      "Source: Wikipedia, ASI records"
+    ]
+  },
+  {
+    "id": "pani-dihing-wls-sivasagar",
+    "name": "Pani Dihing Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wetland sanctuary important for migratory birds in winter, located about 22 km from Sivasagar town.",
+    "coordinates": {
+      "lat": 27.12194,
+      "lon": 94.59639
+    },
+    "tags": [
+      "wildlife",
+      "sanctuary",
+      "birds",
+      "wetland"
+    ],
+    "facts": [
+      "Established 1996, area 33.93 km²",
+      "Important for bar-headed geese and other migrants",
+      "Bordered by Brahmaputra and Disang rivers",
+      "Source: Wikipedia, forest records"
+    ]
+  },
+  {
+    "id": "ajan-pir-dargah-sivasagar",
+    "name": "Ajan Pir Dargah",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Sufi shrine of 17th-century saint Ajan Fakir from Baghdad, known for Zikir songs promoting harmony.",
+    "coordinates": {
+      "lat": 27.0066,
+      "lon": 94.4704
+    },
+    "tags": [
+      "sufi",
+      "dargah",
+      "spiritual"
+    ],
+    "facts": [
+      "Dedicated to Ajan Fakir (Shah Miran) who came from Baghdad",
+      "About 22 km from Sivasagar at Saraguri Chapori near Dikhowmukh",
+      "Known for Zikir spiritual songs in Assamese",
+      "Source: official district site, Wikipedia"
+    ]
+  },
+  {
+    "id": "hailakandi-town-assam",
+    "name": "Hailakandi Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Hailakandi in the Barak Valley, a quiet administrative and market town surrounded by tea gardens, paddy fields and the meandering Barak River system.",
+    "coordinates": {
+      "lat": 24.684,
+      "lon": 92.561
+    },
+    "tags": [
+      "headquarters",
+      "town",
+      "barak-valley",
+      "gateway"
+    ],
+    "facts": [
+      "Headquarters of Hailakandi district, Barak Valley, Assam",
+      "Created as a separate district in 1989 from Cachar",
+      "Town population around 33,637 (2011 census)",
+      "Nearest airport is Silchar (Kumbhirgram) about 50 km away",
+      "Surrounded by extensive tea estates and riverine landscape"
+    ]
+  },
+  {
+    "id": "siddyashar-bari-sibmandir-hailakandi",
+    "name": "Siddyashar Bari Sibmandir",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple also known as Siddheshwar Shiva Temple, located near Badarpur Ghat; a major local spiritual site attracting devotees in the Barak Valley.",
+    "coordinates": {
+      "lat": 24.324202,
+      "lon": 92.526848
+    },
+    "tags": [
+      "temple",
+      "shiva",
+      "spiritual",
+      "badarpur-ghat"
+    ],
+    "facts": [
+      "Located at Badarpur Ghat in Hailakandi district",
+      "Also called Siddheshwar Shiva Temple or Siddyashar Bari",
+      "Listed among official Assam Tourism places to visit in Hailakandi",
+      "Coordinates 24.3242 N, 92.5268 E from local tourism sources",
+      "Best visited October to March"
+    ]
+  },
+  {
+    "id": "pach-pirr-mukam-hailakandi",
+    "name": "Pach Pirr Mukam",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Revered Sufi shrine dedicated to five pirs in southern Hailakandi, offering scenic views over the Barak River and surrounding croplands; important inter-community spiritual site.",
+    "coordinates": {
+      "lat": 24.367903,
+      "lon": 92.656611
+    },
+    "tags": [
+      "sufi",
+      "shrine",
+      "pir",
+      "river-view",
+      "spiritual"
+    ],
+    "facts": [
+      "Located in South Hailakandi / Katlichara area",
+      "Also known as Panch Pirar Mukam",
+      "Offers views of the Barak River",
+      "Listed on official Assam Tourism and district sites",
+      "Coordinates 24.3679 N, 92.6566 E from tourism sources"
+    ]
+  },
+  {
+    "id": "serispore-tea-estate-hailakandi",
+    "name": "Serispore Tea Estate",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Historic heritage tea plantation in the Barak Valley section of Hailakandi, known for rolling green gardens and colonial-era tea production under Rydak Syndicate.",
+    "coordinates": {
+      "lat": 24.688769,
+      "lon": 92.525622
+    },
+    "tags": [
+      "tea-estate",
+      "heritage",
+      "nature",
+      "colonial"
+    ],
+    "facts": [
+      "Located in Hailakandi district, Barak Valley",
+      "Owned by Rydak Syndicate Limited (est. 1898)",
+      "Official Assam Tourism lists it as a place to visit",
+      "Coordinates 24.6888 N, 92.5256 E from tourism sources",
+      "Part of the district’s extensive tea garden landscape of about 17 estates"
+    ]
+  },
+  {
+    "id": "inner-line-katakhal-reserve-forest-hailakandi",
+    "name": "Inner Line and Katakhal Reserve Forests",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Important reserved forests in Hailakandi and adjoining areas forming part of the Barak Valley’s remaining tropical wet evergreen and semi-evergreen habitats, supporting biodiversity including primates and birds.",
+    "coordinates": {
+      "lat": 24.1752,
+      "lon": 92.5007
+    },
+    "tags": [
+      "reserve-forest",
+      "wildlife",
+      "biodiversity",
+      "kba"
+    ],
+    "facts": [
+      "Includes Inner Line RF (part) and Katakhal RF under Hailakandi Forest Division",
+      "Key Biodiversity Area status noted for Innerline (West) and Katakhal",
+      "Borders Assam-Mizoram region; access requires local guidance and permission",
+      "Central KBA coordinates 24.175 N, 92.501 E",
+      "Known for dense vegetation, streams, primates, birds and elephants"
+    ]
+  },
+  {
+    "id": "kalaniyan-hills-kahampara-sculptures-hailakandi",
+    "name": "Kalaniyan Hills / Kahampara Archaeological Site",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Remote hill site near the Assam-Mizoram border with ancient rock-cut Hindu-Buddhist sculptures estimated around 1,500 years old, currently under exploration for heritage and eco-tourism potential.",
+    "tags": [
+      "archaeology",
+      "sculptures",
+      "heritage",
+      "offbeat",
+      "border"
+    ],
+    "facts": [
+      "Located in remote Kalaniyan / Kahampara / Kolalian area of Hailakandi district",
+      "Sculptures show Hindu-Buddhist influences similar to Unakoti and Pilak",
+      "Documented by Assam University researchers; ASI interest noted",
+      "Difficult access: ~70 km from Hailakandi town with trek through forest",
+      "Flag: near Assam-Mizoram border; some sources note adjacent Mizoram villages — district administration treating as Hailakandi site. Coordinates TBD"
+    ]
+  },
+  {
+    "id": "barak-river-hailakandi-section",
+    "name": "Barak River Hailakandi Section",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic stretch of the Barak River flowing through Hailakandi district, with riverfront views, croplands and calm waters suitable for quiet nature appreciation.",
+    "tags": [
+      "river",
+      "nature",
+      "scenic",
+      "barak"
+    ],
+    "facts": [
+      "Major river of the Barak Valley flowing through or along Hailakandi",
+      "Views available from sites such as Pach Pirr Mukam",
+      "Part of the district’s meandering riverine landscape highlighted by tourism sites",
+      "Approximate district centre used for reference; specific points vary",
+      "Best experienced by local boat or riverside walks"
+    ]
+  },
+  {
+    "id": "katakhal-town-hailakandi",
+    "name": "Katakhal",
+    "state": "Assam",
+    "category": "other",
+    "description": "Town and railway station in Hailakandi district named after the Katakhal River, serving as a local transport node near the reserve forests and river confluence areas.",
+    "coordinates": {
+      "lat": 24.8309,
+      "lon": 92.6143
+    },
+    "tags": [
+      "town",
+      "railway",
+      "river"
+    ],
+    "facts": [
+      "Town and railway station in Hailakandi tehsil",
+      "Named after the Katakhal River which joins the Barak",
+      "Coordinates 24.8309 N, 92.6143 E",
+      "Near Katakhal Reserve Forest",
+      "Local gateway within the district"
+    ]
+  },
+  {
+    "id": "lala-town-hailakandi",
+    "name": "Lala Town",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Notified town and local market centre in southern Hailakandi, offering a glimpse of rural Barak Valley life amid paddy fields, wetlands and proximity to tea gardens and the Mizoram border hills.",
+    "coordinates": {
+      "lat": 24.55,
+      "lon": 92.6
+    },
+    "tags": [
+      "town",
+      "market",
+      "rural",
+      "offbeat",
+      "barak-valley"
+    ],
+    "facts": [
+      "One of two notified towns in Hailakandi district (with HQ)",
+      "Population about 11,771 (2011 Census); high literacy",
+      "Located ~17 km from Hailakandi HQ and ~39 km from Silchar",
+      "Coordinates approx 24.55 N, 92.6 E from Wikipedia/GeoNames",
+      "Known locally as Lala Bazar; railway station nearby"
+    ]
+  },
+  {
+    "id": "katlicherra-hailakandi",
+    "name": "Katlicherra (Katlichara)",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Hilly revenue circle and village area in southern Hailakandi bordering Mizoram, featuring forests, streams, tea gardens and tribal (including Reang) settlements; ideal for offbeat nature and cultural exploration.",
+    "coordinates": {
+      "lat": 24.467,
+      "lon": 92.557
+    },
+    "tags": [
+      "village",
+      "hills",
+      "tribal",
+      "offbeat",
+      "border",
+      "nature"
+    ],
+    "facts": [
+      "Katlichara/Katlicherra is a tehsil/revenue circle in Hailakandi",
+      "Approx coordinates 24.467 N, 92.557 E from mapping sources",
+      "About 10-25 km south of Lala/Hailakandi; near Assam-Mizoram border",
+      "Area known for forests, winding streams and indigenous communities",
+      "Gateway toward remote archaeological sites like Kahampara"
+    ]
+  },
+  {
+    "id": "ron-tila-mohanpur-hailakandi",
+    "name": "Ron Tila (Rantila), Mohanpur",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic hill site near Mohanpur village associated with the 1857 Sepoy Mutiny, where a group of rebel sepoys from Chittagong fought British forces; a modest memorial and local remembrance events mark the spot.",
+    "coordinates": {
+      "lat": 24.73,
+      "lon": 92.62
+    },
+    "tags": [
+      "heritage",
+      "1857",
+      "mutiny",
+      "memorial",
+      "history"
+    ],
+    "facts": [
+      "Site of battle on 21-22 December 1857 involving 34th Native Infantry rebels",
+      "Name means 'battle hill' in local language; ~13-14 km from Hailakandi town",
+      "Official district history notes the freedom struggle event at Ron Tila, Mohanpur",
+      "Local clubs organize annual remembrance; memorial structure present",
+      "Approximate coordinates near Mohanpur village (24.73 N, 92.62 E)"
     ]
   }
 ]
