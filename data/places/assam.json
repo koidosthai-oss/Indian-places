@@ -1,1 +1,20 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "kaziranga-national-park-golaghat",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve spanning Golaghat, Nagaon and other districts, home to the world's largest population of one-horned rhinoceroses along with elephants, tigers, wild buffalo and rich birdlife. Kohora in Golaghat is the main gateway.",
+    "coordinates": {
+      "lat": 26.5775,
+      "lon": 93.1711
+    },
+    "tags": ["unesco", "rhino", "tiger-reserve", "safari", "world-heritage"],
+    "facts": [
+      "Declared UNESCO World Heritage Site in 1985; tiger reserve since 2006.",
+      "Hosts about two-thirds of the global one-horned rhino population.",
+      "Main entry at Kohora on NH-37 in Golaghat district; ranges include Central (Kohora), Western (Bagori), Eastern (Agaratoli).",
+      "Best season November to April; elephant and jeep safaris available."
+    ]
+  }
+]
