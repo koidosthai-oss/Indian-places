@@ -1,1 +1,27 @@
-PLACEHOLDER
+[
+  {
+    "id": "kaziranga-national-park-assam",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve famous for the world's largest population of one-horned rhinoceroses, spanning Golaghat, Nagaon and other districts along the Brahmaputra.",
+    "coordinates": {
+      "lat": 26.667,
+      "lon": 93.35
+    },
+    "tags": [
+      "unesco",
+      "rhino",
+      "tiger-reserve",
+      "national-park",
+      "safari"
+    ],
+    "facts": [
+      "Declared UNESCO World Heritage Site in 1985",
+      "Holds over two-thirds of the global one-horned rhino population",
+      "Main tourist gates Kohora and Agaratoli in Golaghat district",
+      "Declared Tiger Reserve in 2006; elephant and buffalo habitat",
+      "Best visited October to April for jeep and elephant safaris"
+    ]
+  }
+]
