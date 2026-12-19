@@ -1,1 +1,154 @@
-use_file:/workspace/artifacts/karbi_anglong_assam_places.json
+[
+  {
+    "id": "diphu-town-assam",
+    "name": "Diphu Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Karbi Anglong and seat of the Karbi Anglong Autonomous Council, a hill town at about 186 m elevation amid rolling hills, known for Karbi culture, markets, and access to nearby nature sites.",
+    "coordinates": {
+      "lat": 25.83,
+      "lon": 93.43
+    },
+    "tags": ["hill-town", "karbi-culture", "district-hq", "autonomous-council"],
+    "facts": [
+      "HQ of Karbi Anglong district and Autonomous Council.",
+      "Elevation approximately 186 metres (610 feet).",
+      "Name derived from Dimasa: 'Di' for water, 'Phu' for pass through.",
+      "Major festivals include Karbi Youth Festival, Rongker.",
+      "Nearest airport Dimapur (Nagaland), railway station Diphu."
+    ]
+  },
+  {
+    "id": "singhason-peak-assam",
+    "name": "Singhason Peak",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Highest peak in Karbi Anglong district at approximately 1,360 metres, popular for trekking, camping, and panoramic views of hills and forests, also known as Singhasan Peak or Inglongpo, with sacred significance in Karbi folklore.",
+    "coordinates": {
+      "lat": 26.2588,
+      "lon": 93.3704
+    },
+    "tags": ["peak", "trekking", "camping", "highest-point", "karbi-folklore"],
+    "facts": [
+      "Highest point in Karbi Anglong at ~1,360 m.",
+      "About 4 km from Diphu; base camps near Longnit or Rongpi Ronghang.",
+      "Forest trails with wildlife and birdlife including hornbills.",
+      "Sacred to Karbis; associated with Alom-Bilom tree folklore.",
+      "Best season October to March; guides recommended."
+    ]
+  },
+  {
+    "id": "garampani-wildlife-sanctuary-assam",
+    "name": "Garampani Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Small 6.05 sq km wildlife sanctuary in Karbi Anglong notified in 1952, known for hot water springs, waterfalls, hanging bridge, hoolock gibbons, and proximity to Nambor forests with rare orchids.",
+    "coordinates": {
+      "lat": 26.42,
+      "lon": 93.725
+    },
+    "tags": ["wildlife-sanctuary", "hot-springs", "waterfalls", "hoolock-gibbon", "orchids"],
+    "facts": [
+      "Notified 1952; area 6.05 km².",
+      "Features hot springs (Garampani = hot water) and waterfalls.",
+      "Home to hoolock gibbons, golden langurs, elephants, birds.",
+      "Surrounded by Nambor area with 51 orchid species.",
+      "Nearest towns Golaghat (~25-35 km), Diphu (~92 km)."
+    ]
+  },
+  {
+    "id": "marat-longri-wildlife-sanctuary-assam",
+    "name": "Marat Longri Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Large 451 sq km wildlife sanctuary near Diphu in Karbi Anglong, part of the Dhansiri-Lumding Elephant Reserve, with undulating forests supporting elephants, tigers, gibbons, and diverse birds; notified in 2003.",
+    "coordinates": {
+      "lat": 25.90,
+      "lon": 93.29
+    },
+    "tags": ["wildlife-sanctuary", "elephant-reserve", "tiger", "hoolock-gibbon", "hill-forest"],
+    "facts": [
+      "Area 451 km²; notified 2003.",
+      "Part of Dhansiri-Lumding Elephant Reserve.",
+      "Includes reserve forests: Disama, Kaki, Inglongkiri, Miyungdisa.",
+      "Supports Asiatic elephant, tiger, barking deer, birds.",
+      "Accessible from Diphu (~8-10 km); best November-March."
+    ]
+  },
+  {
+    "id": "nothengpi-karbi-heritage-museum-assam",
+    "name": "Nothengpi Karbi Heritage Museum",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Cultural museum near Diphu showcasing Karbi tribal heritage, traditional attire, ornaments, tools, musical instruments, and way of life; architecture inspired by traditional Nothengpi earring.",
+    "coordinates": {
+      "lat": 25.84,
+      "lon": 93.44
+    },
+    "tags": ["museum", "karbi-heritage", "tribal-culture", "artifacts"],
+    "facts": [
+      "Dedicated to Karbi cultural identity and history.",
+      "Exhibits traditional clothing, ornaments, tools, instruments.",
+      "Building design evokes traditional Karbi Nothengpi earring.",
+      "Near Taralangso and Karbi People's Hall.",
+      "Key site during Karbi Youth Festival."
+    ]
+  },
+  {
+    "id": "diphu-botanical-garden-assam",
+    "name": "Diphu Botanical Garden and Arboretum",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Well-maintained botanical garden and arboretum near Matipung, Diphu, spanning about 40 hectares with over 700 plant species including medicinal plants, orchids, and bamboo, plus a lake for boating and children's park.",
+    "coordinates": {
+      "lat": 25.85,
+      "lon": 93.42
+    },
+    "tags": ["botanical-garden", "arboretum", "boating", "medicinal-plants", "orchids"],
+    "facts": [
+      "Approx. 40 hectares; established late 1990s.",
+      "700+ plant species, 600+ medicinal, 25+ orchids, 20+ bamboo.",
+      "Features semi-natural lake with boating and children's park.",
+      "Managed by Forest Department, Karbi Anglong Autonomous Council.",
+      "Entry fee low; open 9 AM to 5 PM."
+    ]
+  },
+  {
+    "id": "kangthilangso-waterfall-assam",
+    "name": "Kangthilangso Waterfall",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic waterfall in the hills of Karbi Anglong (also known as Kaipholangso or Kakochang in some contexts), cascading amid forests and bamboo, popular for nature walks, picnics, and photography near areas like Toko Langso or Den Arong.",
+    "coordinates": {
+      "lat": 26.2865,
+      "lon": 92.9500
+    },
+    "tags": ["waterfall", "picnic", "nature", "hidden-gem", "bamboo-forest"],
+    "facts": [
+      "Also called Kangthi Langso or related to Kaipholangso.",
+      "Located in hilly terrain of Karbi Anglong near Bokajan/Diphu region.",
+      "Surrounded by lush vegetation and streams.",
+      "Accessible via local transport from Bokajan or Diphu.",
+      "Best post-monsoon for full flow."
+    ]
+  },
+  {
+    "id": "taralangso-assam",
+    "name": "Taralangso",
+    "state": "Assam",
+    "category": "other",
+    "description": "Cultural venue near Diphu hosting the annual Karbi Youth Festival, one of the largest tribal youth festivals in Northeast India, featuring traditional dances, music, exhibitions, and community gatherings at the Karbi People's Hall area.",
+    "coordinates": {
+      "lat": 25.845,
+      "lon": 93.435
+    },
+    "tags": ["festival-grounds", "karbi-youth-festival", "cultural", "tribal-festival"],
+    "facts": [
+      "Venue for Karbi Youth Festival (usually mid-February).",
+      "Associated with Karbi People's Hall and heritage museum.",
+      "Showcases traditional music, dance, attire, and cuisine.",
+      "Draws thousands of visitors from the region.",
+      "Important for Karbi identity and cultural preservation."
+    ]
+  }
+]
