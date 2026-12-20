@@ -1,1 +1,22 @@
-PLACEHOLDER_WILL_REPLACE
+[
+  {
+    "id": "silchar-town-cachar-assam",
+    "name": "Silchar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Headquarters of Cachar district and the main urban centre of the Barak Valley, located on the banks of the Barak River. Second-largest city in Assam by population, gateway for tourism to southern Assam, Mizoram and Manipur.",
+    "coordinates": {"lat": 24.82733, "lon": 92.79787},
+    "tags": ["headquarters", "barak-valley", "gateway", "urban"],
+    "facts": ["District HQ of Cachar and commercial hub of Barak Valley.", "Approx 343 km southeast of Guwahati.", "Nearest airport Kumbhirgram (Silchar Airport).", "Best visited Oct\u2013Mar for pleasant weather."]
+  },
+  {
+    "id": "haflong-town-assam",
+    "name": "Haflong Town",
+    "state": "Assam",
+    "category": "hill-station",
+    "description": "District headquarters of Dima Hasao and Assam's only official hill station, known as the Switzerland of the Northeast, set amid the Barail Range at around 680-1000 m with misty valleys, orchids and tribal culture.",
+    "coordinates": {"lat": 25.1648, "lon": 93.0174},
+    "tags": ["hill-station", "headquarters", "viewpoint", "tribal-culture"],
+    "facts": ["Only recognised hill station in Assam; HQ of Dima Hasao district", "Elevation approximately 680-1000 m depending on locality; pleasant climate", "Gateway to Jatinga, Maibang, Panimur and Borail Range treks", "Home to Dimasa, Zeme Naga, Kuki and Hmar communities", "Coordinates 25.1648 N, 93.0174 E from Wikipedia and GeoNames"]
+  }
+]
