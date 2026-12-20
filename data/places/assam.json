@@ -1,0 +1,211 @@
+[
+  {
+    "id": "haflong-town",
+    "name": "Haflong Town",
+    "state": "Assam",
+    "category": "hill-station",
+    "description": "The only hill station in Assam and headquarters of Dima Hasao district, nestled in the Barail range at around 680\u2013900 m elevation, known for misty valleys, colonial-era charm, and panoramic views often called the Switzerland of the East.",
+    "coordinates": {
+      "lat": 25.1648,
+      "lon": 93.0174
+    },
+    "tags": ["hill-station", "district-hq", "viewpoint", "dimasa-culture", "gateway"],
+    "facts": [
+      "Only officially recognized hill station in Assam; name means 'ant hill' in Dimasa.",
+      "Population around 44,000 (2011); elevation roughly 680\u2013966 m depending on source.",
+      "Base for exploring Jatinga, Maibang, Panimur and Barail range treks.",
+      "Served by New Haflong railway station with scenic Vistadome train options."
+    ]
+  },
+  {
+    "id": "haflong-lake",
+    "name": "Haflong Lake",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic natural hill lake in the heart of Haflong town, Y-shaped and surrounded by forested hills, popular for boating, evening strolls, and reflections of the surrounding Barail mountains.",
+    "coordinates": {
+      "lat": 25.1657,
+      "lon": 93.0158
+    },
+    "tags": ["lake", "boating", "picnic", "nature", "hill-station"],
+    "facts": [
+      "Located in central Haflong; particularly beautiful after monsoon.",
+      "Supports local boating and birdwatching activities.",
+      "Coordinates approximate from Wikivoyage and local mapping sources."
+    ]
+  },
+  {
+    "id": "jatinga-village",
+    "name": "Jatinga Village",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Ridge village about 9 km from Haflong, famous worldwide for the seasonal phenomenon of disoriented birds descending at night in foggy monsoon conditions, attracting ornithologists and visitors; inhabited mainly by Khasi-Pnar people.",
+    "coordinates": {
+      "lat": 25.1149,
+      "lon": 92.9437
+    },
+    "tags": ["offbeat", "birdwatching", "village", "khasi", "mystery", "wildlife"],
+    "facts": [
+      "Phenomenon peaks September\u2013October on dark, foggy, moonless nights.",
+      "Birds are disoriented by lights and wind, not committing suicide; many species affected.",
+      "Population around 2,000\u20132,500; about 5\u20139 km from Haflong town.",
+      "Jatinga Bird Watching Centre nearby."
+    ]
+  },
+  {
+    "id": "panimur-waterfall",
+    "name": "Panimur Waterfall",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Wide cascading waterfall on the Kopili River, often called the Niagara of Assam or Northeast, featuring turquoise and white waters over rocky terrain amid hills of the Barail range; major photography and picnic spot.",
+    "coordinates": {
+      "lat": 25.71667,
+      "lon": 92.82333
+    },
+    "tags": ["waterfall", "niagara", "kopili-river", "nature", "photography"],
+    "facts": [
+      "About 116\u2013120 km from Haflong; closer access via Umrangso or Nagaon route.",
+      "Height roughly 50 m in sections; best post-monsoon for strong flow.",
+      "Forms natural boundary area with West Karbi Anglong; Dimasa ritual bathing during Magh Purnima.",
+      "Coordinates from Wikipedia."
+    ]
+  },
+  {
+    "id": "maibang-stone-house",
+    "name": "Maibang Stone House and Dimasa Ruins",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Monolithic stone house (Longthai ni Noh) and archaeological remains of the former Dimasa Kachari kingdom capital on the banks of the Mahur River; 16th\u201318th century heritage site with carvings and historical significance.",
+    "coordinates": {
+      "lat": 25.29528,
+      "lon": 93.13944
+    },
+    "tags": ["heritage", "dimasa", "archaeology", "stone-house", "monolith"],
+    "facts": [
+      "Maibang was capital of Dimasa kingdom; Stone House is key intact relic.",
+      "About 45\u201347 km from Haflong; elevation around 355 m.",
+      "Also known as Longthaini Noh; associated with Dimasa royal history.",
+      "Town population around 6,000\u20138,000."
+    ]
+  },
+  {
+    "id": "umrangso-reservoir",
+    "name": "Umrangso Reservoir (Kopili Lake)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large artificial reservoir formed by the NEEPCO Kopili Hydro Electric Project, surrounded by forested hills and pine slopes near the Meghalaya border; popular for boating, views, and water activities.",
+    "coordinates": {
+      "lat": 25.51357,
+      "lon": 92.73704
+    },
+    "tags": ["reservoir", "lake", "hydro-project", "boating", "nature"],
+    "facts": [
+      "Created in late 1970s\u2013early 1980s as part of 275 MW Kopili project.",
+      "About 112 km from Haflong; town also known as Garampani.",
+      "Site of water carnival and emerging tourism with houseboats.",
+      "Coordinates from Wikipedia for Umrangso town."
+    ]
+  },
+  {
+    "id": "umrangso-town",
+    "name": "Umrangso Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Industrial and emerging tourism town near the Assam-Meghalaya border in Dima Hasao, gateway to the Kopili Reservoir, hot springs, and Amur falcon migration sites, with cool climate and scenic hills.",
+    "coordinates": {
+      "lat": 25.51357,
+      "lon": 92.73704
+    },
+    "tags": ["gateway", "industrial", "border", "tourism"],
+    "facts": [
+      "Population around 9,000\u201310,000; elevation about 640 m.",
+      "Nickname Garampani; about 112 km from Haflong HQ.",
+      "Supports hydro power and growing eco-tourism initiatives."
+    ]
+  },
+  {
+    "id": "thumjang-peak",
+    "name": "Thumjang (Tumjang) Peak",
+    "state": "Assam",
+    "category": "nature",
+    "description": "One of the highest peaks in Dima Hasao at about 1,866 m in the Barail range near Mahur, popular for trekking with views of valleys and hills; also referred to as Seilkal or Mt Tumjang.",
+    "coordinates": {
+      "lat": 25.172,
+      "lon": 93.241
+    },
+    "tags": ["peak", "trekking", "barail", "nature", "adventure"],
+    "facts": [
+      "Elevation around 1,866 m; among the highest in Assam.",
+      "Accessible via trek from villages near Mahur (about 30 km from Haflong).",
+      "Coordinates approximate from topographic and mapping sources (Wikimapia/HiiKER).",
+      "Part of Barail range; suitable for guided treks."
+    ]
+  },
+  {
+    "id": "bendao-baglai-waterfall",
+    "name": "Bendao Baglai Waterfall",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic waterfall near Samparidisa area in Dima Hasao, part of local eco-tourism circuits offering nature immersion and village experiences amid hills.",
+    "coordinates": {
+      "lat": 25.18,
+      "lon": 93.05
+    },
+    "tags": ["waterfall", "nature", "eco-tourism", "offbeat"],
+    "facts": [
+      "Located roughly 13\u201315 km from Haflong area.",
+      "Associated with Samparidisa eco-tourism village initiatives.",
+      "Coordinates approximate; confirm locally."
+    ]
+  },
+  {
+    "id": "hajong-lake",
+    "name": "Hajong Lake",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Lake area in Dima Hasao noted for tortoise sanctuary and wildlife interest, contributing to the district\u2019s biodiversity attractions.",
+    "coordinates": {
+      "lat": 25.3627,
+      "lon": 93.2315
+    },
+    "tags": ["lake", "wildlife", "tortoise", "sanctuary"],
+    "facts": [
+      "Listed among Dima Hasao attractions with tortoise sanctuary aspect.",
+      "About 55\u201367 km from Haflong.",
+      "Coordinates from local tourism compilations."
+    ]
+  },
+  {
+    "id": "thuruk",
+    "name": "Thuruk",
+    "state": "Assam",
+    "category": "nature",
+    "description": "High-elevation area in Dima Hasao known as a winter snowfall spot and trekker\u2019s paradise with scenic views.",
+    "coordinates": {
+      "lat": 25.2177,
+      "lon": 92.8171
+    },
+    "tags": ["snowfall", "trekking", "viewpoint", "nature"],
+    "facts": [
+      "One of the few places in the district to witness occasional winter snowfall.",
+      "About 35\u201338 km from Haflong.",
+      "Coordinates approximate from local sources."
+    ]
+  },
+  {
+    "id": "hangrum-village",
+    "name": "Hangrum Village",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Remote village in Dima Hasao offering offbeat cultural and nature experiences amid the hills.",
+    "coordinates": {
+      "lat": 25.1386,
+      "lon": 93.3021
+    },
+    "tags": ["village", "offbeat", "culture"],
+    "facts": [
+      "Part of lesser-visited areas for cultural immersion.",
+      "Coordinates from local compilations; verify access."
+    ]
+  }
+]
