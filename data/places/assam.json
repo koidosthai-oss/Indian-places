@@ -1,1 +1,25 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "golaghat-town-assam",
+    "name": "Golaghat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Golaghat in Upper Assam, a historic tea and trading town on the Dhansiri River with colonial-era sites, museums and easy access to Kaziranga.",
+    "coordinates": {
+      "lat": 26.51167,
+      "lon": 93.95951
+    },
+    "tags": [
+      "headquarters",
+      "tea-town",
+      "gateway",
+      "urban"
+    ],
+    "facts": [
+      "HQ of Golaghat district since 1987 elevation from subdivision.",
+      "Approx 286 km from Guwahati; connected via NH-37 and Dhodar Ali.",
+      "Nearest major airport Jorhat (Rowriah); rail at Furkating.",
+      "Coordinates from GeoNames and map sources."
+    ]
+  }
+]
