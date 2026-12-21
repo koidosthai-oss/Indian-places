@@ -1,1 +1,232 @@
-PLACEHOLDER_TO_REPLACE
+[
+  {
+    "id": "sivasagar-town-assam",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and historic Ahom capital in Upper Assam, known as the ocean of Shiva, serving as gateway to major Ahom monuments and tea gardens.",
+    "coordinates": {
+      "lat": 26.9889,
+      "lon": 94.639
+    },
+    "tags": [
+      "headquarters",
+      "ahom-capital",
+      "gateway",
+      "urban"
+    ],
+    "facts": [
+      "Former capital of Ahom kingdom from 1699 to 1788.",
+      "About 360 km northeast of Guwahati; connected by NH and rail.",
+      "Nearest airport Jorhat (Rowriah); elevation around 95 m.",
+      "Coordinates from Wikipedia and GeoNames sources."
+    ]
+  },
+  {
+    "id": "sivasagar-tank-borpukhuri-assam",
+    "name": "Sivasagar Tank (Borpukhuri)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large man-made tank excavated in 1734 by Queen Ambika, wife of Siva Singha, in the heart of Sivasagar town; one of the largest in Assam with three temples on its banks.",
+    "coordinates": {
+      "lat": 26.992,
+      "lon": 94.634
+    },
+    "tags": [
+      "tank",
+      "man-made-lake",
+      "ahom",
+      "heritage-waterbody"
+    ],
+    "facts": [
+      "Also called Borpukhuri or Sivasagar Lake; covers about 120-257 acres depending on source.",
+      "Water level remains stable year-round due to advanced Ahom hydrology.",
+      "Home to migratory birds in winter; central to town layout.",
+      "Coordinates from Wikipedia and Wikidata."
+    ]
+  },
+  {
+    "id": "sivadol-sivasagar-assam",
+    "name": "Sivadol Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Tallest Shiva temple in Assam at about 104 feet, built in 1734 by Queen Ambika on the bank of Sivasagar Tank; part of the trio with Vishnudol and Devidol, ASI protected.",
+    "coordinates": {
+      "lat": 26.9888,
+      "lon": 94.6331
+    },
+    "tags": [
+      "shiva-temple",
+      "ahom",
+      "asi-protected",
+      "tallest"
+    ],
+    "facts": [
+      "Height approximately 104 ft (32 m) with golden dome; Nilachal style architecture.",
+      "Built alongside Vishnudol and Devidol by Queen Ambika.",
+      "Active temple with daily worship; major pilgrimage site especially during Mahashivaratri.",
+      "Coordinates approximate from Wikivoyage and map sources."
+    ]
+  },
+  {
+    "id": "rang-ghar-sivasagar-assam",
+    "name": "Rang Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Two-storeyed oval amphitheatre built by Ahom king Pramatta Singha around 1744-1751, considered one of the oldest surviving amphitheatres in Asia; used for royal sports and Bihu festivals.",
+    "coordinates": {
+      "lat": 26.967,
+      "lon": 94.619
+    },
+    "tags": [
+      "amphitheatre",
+      "ahom",
+      "asi-protected",
+      "monument"
+    ],
+    "facts": [
+      "Roof shaped like inverted royal Ahom boat; ASI monument N-AS-35.",
+      "Located about 3 km from town center beside Assam Trunk Road.",
+      "Originally built in bamboo/wood by Rudra Singha, rebuilt in brick by Pramatta Singha.",
+      "Coordinates from Wikipedia, Mapcarta and Wikimedia geotags."
+    ]
+  },
+  {
+    "id": "talatal-ghar-sivasagar-assam",
+    "name": "Talatal Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Multi-storeyed Ahom palace and military base with underground levels at Rangpur, largest Ahom monument; built primarily by Rajeswar Singha in 1765 with secret tunnels.",
+    "coordinates": {
+      "lat": 26.9663,
+      "lon": 94.6247
+    },
+    "tags": [
+      "palace",
+      "ahom",
+      "asi-protected",
+      "underground"
+    ],
+    "facts": [
+      "Seven storeys (three underground); ASI protected; about 4 km from town.",
+      "Served as royal court, administrative and military headquarters.",
+      "Architect Ghanashyam Khanikar; indigenous brick and cement.",
+      "Coordinates from Wikipedia, DBpedia and camera geotags."
+    ]
+  },
+  {
+    "id": "joysagar-tank-sivasagar-assam",
+    "name": "Joysagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Largest man-made tank in Asia, excavated in about 45 days by Ahom king Rudra Singha in 1697-1707 in memory of his mother Joymoti; covers over 300 acres with temples on banks.",
+    "coordinates": {
+      "lat": 26.9524,
+      "lon": 94.6231
+    },
+    "tags": [
+      "tank",
+      "largest-man-made",
+      "ahom",
+      "migratory-birds"
+    ],
+    "facts": [
+      "About 5 km from Sivasagar town; water level higher than surrounding ground.",
+      "Associated temples include Joydol (Vishnu), Shiva Dol and Devi Dol.",
+      "Recently enhanced with heritage park and signage by district administration.",
+      "Coordinates from Mapcarta, Wikimapia and tourism sources (Wikipedia coords inaccurate)."
+    ]
+  },
+  {
+    "id": "kareng-ghar-garhgaon-sivasagar-assam",
+    "name": "Kareng Ghar (Gargaon Palace)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Seven-storeyed royal palace at Garhgaon, former Ahom capital, rebuilt in brick by Rajeswar Singha around 1752; grand example of Ahom architecture with surrounding walls.",
+    "coordinates": {
+      "lat": 26.9366,
+      "lon": 94.7452
+    },
+    "tags": [
+      "palace",
+      "ahom",
+      "asi-protected",
+      "capital"
+    ],
+    "facts": [
+      "About 14-15 km east of Sivasagar towards Nazira; Gargaon capital since 1540.",
+      "Originally wooden; present structure by Rajeswar Singha.",
+      "ASI protected; nearby Simaluguri railway.",
+      "Coordinates from Wikipedia and camera geotags."
+    ]
+  },
+  {
+    "id": "gaurisagar-tank-sivasagar-assam",
+    "name": "Gaurisagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large Ahom tank excavated by Queen Phuleswari (1715-1719), wife of Siva Singha, about 12 km from Sivasagar, with three temples (Devidol, Sivadol, Vishnudol) on its northern bank.",
+    "coordinates": {
+      "lat": 26.94375,
+      "lon": 94.5379
+    },
+    "tags": [
+      "tank",
+      "ahom",
+      "temples",
+      "heritage-waterbody"
+    ],
+    "facts": [
+      "Also known as Gourisagar Pukhuri; covers about 150 acres.",
+      "Temples adorned with sandstone sculptures; winter migratory birds.",
+      "ASI listed; near Gaurisagar village.",
+      "Coordinates from Wikipedia and Wikidata."
+    ]
+  },
+  {
+    "id": "pani-dihing-wildlife-sanctuary-sivasagar-assam",
+    "name": "Pani Dihing Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Bird sanctuary and Important Bird Area covering 33.93 sq km of grassland and wetland in northern Sivasagar, established 1996; hosts migratory waterfowl including geese and storks.",
+    "coordinates": {
+      "lat": 27.12194,
+      "lon": 94.59639
+    },
+    "tags": [
+      "bird-sanctuary",
+      "wetland",
+      "migratory-birds",
+      "iba"
+    ],
+    "facts": [
+      "About 22 km from Sivasagar town; bordered by Brahmaputra and Disang rivers.",
+      "165+ bird species recorded; high concentration of geese in winter.",
+      "Established August 1996 by Assam government; surveys by Anwaruddin Choudhury.",
+      "Coordinates from Wikipedia and Mapcarta."
+    ]
+  },
+  {
+    "id": "ajan-pir-dargah-sivasagar-assam",
+    "name": "Ajan Pir Dargah",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Sacred Sufi shrine of 17th-century saint Ajan Fakir (Shah Miran) at Saraguri Chapori near Dikhowmukh, about 22 km from Sivasagar; known for Zikir spiritual songs and communal harmony.",
+    "coordinates": {
+      "lat": 27.00655,
+      "lon": 94.47055
+    },
+    "tags": [
+      "dargah",
+      "sufi",
+      "zikirs",
+      "heritage"
+    ],
+    "facts": [
+      "Saint from Baghdad who composed Assamese Zikirs and unified communities.",
+      "Located on Brahmaputra bank at Saraguri Chapori; annual Urs held.",
+      "About 22 km northwest of town; open to all faiths.",
+      "Coordinates from Wikimedia geotags and tourism sources."
+    ]
+  }
+]
