@@ -1,1 +1,1 @@
-$(cat /tmp/assam_updated_nagaon.json)
+$(cat /workspace/artifacts/tinsukia_assam_places.json)
