@@ -1,1 +1,173 @@
-$(cat /workspace/artifacts/assam_with_dibrugarh.json)
+[
+  {
+    "id": "dibru-saikhowa-national-park",
+    "name": "Dibru-Saikhowa National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Biosphere reserve and national park in the floodplains of the Brahmaputra and Lohit rivers, known for feral horses, white-winged wood ducks, riverine forests, and excellent birdwatching.",
+    "coordinates": {
+      "lat": 27.667,
+      "lon": 95.383
+    },
+    "tags": ["national-park", "biosphere-reserve", "birdwatching", "feral-horses", "wetland"],
+    "facts": [
+      "Spans Tinsukia and Dibrugarh districts; core area about 340 km².",
+      "Declared national park in 1999; Biosphere Reserve in 1997.",
+      "Home to rare white-winged wood duck and feral horses.",
+      "Best accessed from Guijan or Tinsukia; boat safaris common.",
+      "Coordinates approximate from Wikipedia 27°40′N 95°23′E."
+    ]
+  },
+  {
+    "id": "tilinga-mandir",
+    "name": "Tilinga Mandir (Bell Temple)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Unique Shiva temple at Bordubi near Tinsukia, famous for thousands of bells hung by devotees around a sacred banyan tree where a Shiva Linga emerged in 1965; listed in Limca Book of Records for largest bell collection.",
+    "coordinates": {
+      "lat": 27.393,
+      "lon": 95.318
+    },
+    "tags": ["temple", "shiva", "bells", "offbeat", "limca-record"],
+    "facts": [
+      "Located in Bordubi, about 15-20 km from Tinsukia.",
+      "Shiva Linga appeared near peepal/banyan tree in 1965.",
+      "Devotees hang bells for fulfilled wishes; thousands of bells of various sizes.",
+      "Free entry; popular on Mondays.",
+      "Coordinates approx 27.393, 95.318 from sources."
+    ]
+  },
+  {
+    "id": "na-pukhuri-park",
+    "name": "Na-Pukhuri (Marut Nandan Kanan)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic cluster of nine interconnected ponds built in the late 18th century by Matak king Sarbananda Singha, now developed as a park with pathways, fountains, and green spaces in Tinsukia town.",
+    "coordinates": {
+      "lat": 27.482,
+      "lon": 95.364
+    },
+    "tags": ["heritage", "ponds", "park", "matak-kingdom", "urban"],
+    "facts": [
+      "Built around 1792 during Matak Kingdom period.",
+      "Central pond covers about 11.75 acres; now a public park.",
+      "Located in south-eastern part of Tinsukia town.",
+      "Features pathways, jogging tracks, and fountains.",
+      "Coordinates approx 27.482, 95.364 from Wikivoyage."
+    ]
+  },
+  {
+    "id": "digboi-town",
+    "name": "Digboi Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Oil city of Assam and site of Asia's oldest oil refinery (established 1901), with colonial bungalows, oil museum, golf course, and gateway to nearby rainforests and tea gardens in Tinsukia district.",
+    "coordinates": {
+      "lat": 27.393,
+      "lon": 95.618
+    },
+    "tags": ["oil-town", "heritage", "refinery", "gateway", "tea"],
+    "facts": [
+      "Home to the first oil well in Asia drilled in 1889-1901.",
+      "Digboi Oil Refinery is one of the oldest operational refineries.",
+      "Features Centenary Museum, WWII memorial, and 18-hole golf course.",
+      "About 30-40 km from Tinsukia; elevation around 150-165 m.",
+      "Coordinates from GeoNames 27.39321, 95.61839."
+    ]
+  },
+  {
+    "id": "dehing-patkai-national-park",
+    "name": "Dehing Patkai National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Largest stretch of lowland rainforest in India, known as the Amazon of the East, in the Patkai hills foothills; upgraded from wildlife sanctuary to national park in 2020-2021, rich in biodiversity including hoolock gibbons and elephants.",
+    "coordinates": {
+      "lat": 27.331,
+      "lon": 95.526
+    },
+    "tags": ["national-park", "rainforest", "amazon-of-the-east", "biodiversity", "elephants"],
+    "facts": [
+      "Covers about 231.65 km² across Tinsukia and Dibrugarh districts.",
+      "Declared sanctuary in 2004; national park in 2020/2021.",
+      "Part of Dehing Patkai Landscape and Elephant Reserve.",
+      "Access via Soraipung, Joypur, or Margherita ranges.",
+      "Coordinates from Wikipedia 27°19′52″N 95°31′34″E."
+    ]
+  },
+  {
+    "id": "maguri-beel",
+    "name": "Maguri Motapung Beel",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Important wetland and lake near Dibru-Saikhowa National Park in Tinsukia district, popular for birdwatching, boating, and spotting migratory birds; connected to the Dibru River.",
+    "coordinates": {
+      "lat": 27.577,
+      "lon": 95.395
+    },
+    "tags": ["wetland", "birdwatching", "lake", "migratory-birds", "eco-tourism"],
+    "facts": [
+      "Located near Motapung village, about 9-10 km from Tinsukia.",
+      "Surface area around 9.6 km²; important IBA site.",
+      "Gateway via Guijan Ferry Ghat to Dibru-Saikhowa.",
+      "Supports local livelihoods through fishing and tourism.",
+      "Coordinates from Wikipedia 27.576722, 95.395250."
+    ]
+  },
+  {
+    "id": "bherjan-borajan-padumoni-wls",
+    "name": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Small protected area of three disjunct forest patches (total 7.22 km²) in Tinsukia district, notable for high primate density including hoolock gibbons and various bird species.",
+    "coordinates": {
+      "lat": 27.53,
+      "lon": 95.37
+    },
+    "tags": ["wildlife-sanctuary", "primates", "hoolock-gibbon", "forest-patches"],
+    "facts": [
+      "Established in 1999; consists of Bherjan, Borajan, and Padumoni forests.",
+      "Highest biomass of primates in the Indian subcontinent in these patches.",
+      "Near Tinsukia town; surrounded by tea gardens.",
+      "Important for birdwatching with over 80 species recorded.",
+      "Coordinates approximate 27.53°N 95.37°E from Wikipedia."
+    ]
+  },
+  {
+    "id": "tinsukia-town",
+    "name": "Tinsukia Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Commercial capital and headquarters of Tinsukia district in Upper Assam, gateway to tea gardens, oil fields, and major wildlife areas like Dibru-Saikhowa and Dehing Patkai.",
+    "coordinates": {
+      "lat": 27.489,
+      "lon": 95.36
+    },
+    "tags": ["headquarters", "gateway", "commercial", "tea-hub"],
+    "facts": [
+      "District HQ and major trade center of Upper Assam.",
+      "Well connected by rail and road; near Digboi oil fields.",
+      "Base for visits to national parks and wetlands.",
+      "Historic Matak Kingdom connections via Na-Pukhuri.",
+      "Approximate coordinates 27.49, 95.36 from standard sources."
+    ]
+  },
+  {
+    "id": "lekhapani",
+    "name": "Lekhapani",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Frontier town at the eastern tip of Tinsukia district near the Assam-Arunachal border, starting point of the historic Stilwell Road (Ledo Road) built during WWII, with colonial relics and scenic Patkai foothills.",
+    "coordinates": {
+      "lat": 27.3,
+      "lon": 95.75
+    },
+    "tags": ["offbeat", "wwii", "stilwell-road", "border", "frontier"],
+    "facts": [
+      "Starting point of the historic Stilwell/Ledo Road to Myanmar/China.",
+      "Located in the Patkai foothills near Margherita.",
+      "Ideal for offbeat travel, biking, and history enthusiasts.",
+      "Near coal fields and tea gardens.",
+      "Coordinates approximate; exact TBD from detailed maps."
+    ]
+  }
+]
