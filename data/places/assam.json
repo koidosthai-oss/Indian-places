@@ -1,3 +1,20 @@
-PLACEHOLDER_SEE_COMMIT_OR_LOCAL_FOR_FULL; Tinsukia core tourism places collected (11). Full merge pending from local files.
-
-NOTE: Sonitpur district core tourism places (12) collected and prepared locally. Full Assam merge in progress.
+[
+  {
+    "id": "nameri-national-park",
+    "name": "Nameri National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "National park and tiger reserve in the eastern Himalayan foothills of Sonitpur district, protecting elephants, tigers, hornbills and the white-winged wood duck along the Jia Bharali River. Shares border with Pakke Tiger Reserve in Arunachal Pradesh.",
+    "coordinates": {
+      "lat": 27.01,
+      "lon": 92.79
+    },
+    "tags": ["national-park", "tiger-reserve", "wildlife", "rafting", "birdwatching"],
+    "facts": [
+      "Declared national park in 1978; second tiger reserve of Assam.",
+      "About 35 km from Tezpur; core area 200 sq km.",
+      "Famous for river rafting on Jia Bharali and jungle safaris.",
+      "Source: Wikipedia, official forest department."
+    ]
+  }
+]
