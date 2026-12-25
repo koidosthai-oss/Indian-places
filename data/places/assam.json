@@ -16,5 +16,185 @@
       "Famous for river rafting on Jia Bharali and jungle safaris.",
       "Source: Wikipedia, official forest department."
     ]
+  },
+  {
+    "id": "sivasagar-town",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Headquarters of Sivasagar district and former capital of the Ahom kingdom (Rangpur), known for its historic tanks, temples and Ahom monuments from the 18th century.",
+    "coordinates": {
+      "lat": 26.9844,
+      "lon": 94.6375
+    },
+    "tags": ["district-headquarters", "ahom-heritage", "tea-oil-hub"],
+    "facts": [
+      "Formerly known as Rangpur; capital under Ahom kings from 1699.",
+      "Named after the Sivasagar tank excavated by Queen Ambika.",
+      "Important centre for tea and oil industries in Upper Assam.",
+      "Source: Wikipedia, district official site."
+    ]
+  },
+  {
+    "id": "sivasagar-tank",
+    "name": "Sivasagar Tank (Borpukhuri)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large man-made tank in the heart of Sivasagar town, excavated by Ahom queen Ambika in 1733-34, with three historic temples on its banks including the tall Sivadol.",
+    "coordinates": {
+      "lat": 26.992,
+      "lon": 94.634
+    },
+    "tags": ["man-made-tank", "ahom-heritage", "picnic-spot"],
+    "facts": [
+      "Covers about 120-257 acres; water level remains stable.",
+      "Built by Queen Ambika, wife of Swargadeo Siva Singha, in 1734.",
+      "Surrounded by Sivadol, Vishnudol and Devidol temples.",
+      "Source: Wikipedia, Assam Tourism, district site."
+    ]
+  },
+  {
+    "id": "sivadol-sivasagar",
+    "name": "Sivadol (Shiva Dol)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Tallest Shiva temple in Assam (104 feet) standing on the bank of Sivasagar Tank, built in 1734 by Queen Ambika; part of the trio of Ahom temples with Vishnudol and Devidol.",
+    "coordinates": {
+      "lat": 26.9888,
+      "lon": 94.6313
+    },
+    "tags": ["ahom-temple", "shiva-temple", "asi-protected"],
+    "facts": [
+      "Height 104 feet with golden dome; ASI protected monument.",
+      "Built in 1734 by Bar Raja Ambika during reign of Siva Singha.",
+      "Octagonal sanctum with intricate carvings of Hindu deities.",
+      "Source: Wikipedia, ASI Guwahati Circle."
+    ]
+  },
+  {
+    "id": "rang-ghar",
+    "name": "Rang Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Two-storeyed oval brick amphitheatre built by Ahom king Pramatta Singha (1744-51), used as royal pavilion for watching sports and performances; one of the oldest surviving amphitheatres in Asia.",
+    "coordinates": {
+      "lat": 26.967,
+      "lon": 94.619
+    },
+    "tags": ["ahom-monument", "amphitheatre", "asi-protected"],
+    "facts": [
+      "Rebuilt in brick by Swargadeo Pramatta Singha; roof shaped like Ahom boat.",
+      "Located about 3 km from Sivasagar town centre near Rangpur.",
+      "ASI protected; entry fee for visitors.",
+      "Source: Wikipedia, district official site."
+    ]
+  },
+  {
+    "id": "talatal-ghar",
+    "name": "Talatal Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Largest Ahom monument, a multi-storeyed palace with three underground floors and secret tunnels, built by Swargadeo Rajeswar Singha around 1765 as administrative and military headquarters at Rangpur.",
+    "coordinates": {
+      "lat": 26.9663,
+      "lon": 94.6247
+    },
+    "tags": ["ahom-palace", "underground-tunnels", "asi-protected"],
+    "facts": [
+      "Originally seven storeys (four above, three underground); tunnels to Dikhow River and Garhgaon.",
+      "Architect Ghanashyam from Cooch Behar; brick and indigenous cement.",
+      "About 3-4 km from Sivasagar town; part of Rangpur complex.",
+      "Source: Wikipedia, ASI, district site."
+    ]
+  },
+  {
+    "id": "joysagar-tank",
+    "name": "Joysagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Largest man-made tank in Asia (about 318 acres), excavated in 45 days in 1697 by Ahom king Rudra Singha in memory of his mother Joymoti; temples including Joydol on its northern bank.",
+    "coordinates": {
+      "lat": 26.9524,
+      "lon": 94.6231
+    },
+    "tags": ["man-made-tank", "ahom-heritage", "migratory-birds"],
+    "facts": [
+      "Largest artificial tank in India/Asia; water level higher than surrounding land.",
+      "Built by Swargadeo Rudra Singha in 1697 in honour of Joymoti.",
+      "Home to migratory birds; nearby Joydol (Keshavnarayan Vishnu temple).",
+      "Source: Wikipedia, district official site."
+    ]
+  },
+  {
+    "id": "kareng-ghar-garhgaon",
+    "name": "Kareng Ghar (Garhgaon Palace)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Multi-storeyed brick palace at historic Garhgaon, former Ahom capital founded in 1540 by Suklenmung; present structure rebuilt around 1752 by Rajeswar Singha, protected by ASI.",
+    "coordinates": {
+      "lat": 26.9355,
+      "lon": 94.7443
+    },
+    "tags": ["ahom-palace", "former-capital", "asi-protected"],
+    "facts": [
+      "Garhgaon was Ahom capital from 1540 until shift to Rangpur.",
+      "Present Kareng Ghar rebuilt by Swargadeo Rajeswar Singha c. 1752.",
+      "About 13-15 km east of Sivasagar town near Nazira.",
+      "Source: Wikipedia, ASI."
+    ]
+  },
+  {
+    "id": "gaurisagar-tank",
+    "name": "Gaurisagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large artificial tank excavated between 1715-19 by Queen Phuleswari, consort of Siva Singha; three temples (Devidol, Sivadol, Vishnudol) stand on its northern bank, 12 km from Sivasagar.",
+    "coordinates": {
+      "lat": 26.94375,
+      "lon": 94.5379
+    },
+    "tags": ["man-made-tank", "ahom-heritage", "temples"],
+    "facts": [
+      "Built by Queen Phuleswari Devi (1715-1719).",
+      "Covers about 150 acres; second largest after Joysagar in some accounts.",
+      "Three Ahom temples on northern bank with sandstone sculptures.",
+      "Source: Wikipedia, ASI."
+    ]
+  },
+  {
+    "id": "panidehing-wildlife-sanctuary",
+    "name": "Panidehing Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wetland bird sanctuary of 33.93 sq km in northern Sivasagar district, established 1996, rich in migratory waterfowl including bar-headed geese, ducks and storks between Disang and Demow rivers.",
+    "coordinates": {
+      "lat": 27.1219,
+      "lon": 94.5964
+    },
+    "tags": ["bird-sanctuary", "wetland", "migratory-birds"],
+    "facts": [
+      "Declared bird sanctuary in 1996; Important Bird Area.",
+      "About 22 km north of Sivasagar town.",
+      "Hosts 165+ bird species including adjutant storks and geese.",
+      "Source: Wikipedia, district official site."
+    ]
+  },
+  {
+    "id": "ajan-pir-dargah",
+    "name": "Ajan Pir Dargah",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Sacred mausoleum of 17th-century Sufi saint Ajan Fakir (Shah Miran) at Saraguri Chapori near Dikhowmukh, about 22 km from Sivasagar; known for Assamese Zikir songs and communal harmony.",
+    "coordinates": {
+      "lat": 27.0066,
+      "lon": 94.4705
+    },
+    "tags": ["sufi-shrine", "dargah", "zikirs"],
+    "facts": [
+      "Ajan Fakir composed Zikirs in Assamese; arrived from Baghdad.",
+      "Located at Saraguri Chapori on Brahmaputra bank.",
+      "Annual Urs celebrated; open to all faiths.",
+      "Source: District official site, local history."
+    ]
   }
 ]
