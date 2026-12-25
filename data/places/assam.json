@@ -1,1 +1,20 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "kaziranga-national-park",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve on the Brahmaputra floodplains, protecting the world's largest population of greater one-horned rhinoceroses along with elephants, wild water buffalo, swamp deer and high tiger density. Spans Golaghat, Nagaon and Biswanath districts; main tourist ranges (Kohora, Bagori, Agaratoli, Burapahar) accessed from Golaghat side via Bokakhat.",
+    "coordinates": {
+      "lat": 26.667,
+      "lon": 93.35
+    },
+    "tags": ["unesco", "rhino", "tiger-reserve", "safari", "world-heritage"],
+    "facts": [
+      "Home to about two-thirds of the global one-horned rhino population.",
+      "Declared a UNESCO World Heritage Site in 1985 and a Tiger Reserve in 2006.",
+      "Best season November to April; elephant and jeep safaris available.",
+      "Main entry points Kohora (central) and Bagori (western) in Golaghat district."
+    ]
+  }
+]
