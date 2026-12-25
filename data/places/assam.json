@@ -9,7 +9,13 @@
       "lat": 26.667,
       "lon": 93.35
     },
-    "tags": ["UNESCO", "rhino", "safari", "tiger-reserve", "Brahmaputra"],
+    "tags": [
+      "UNESCO",
+      "rhino",
+      "safari",
+      "tiger-reserve",
+      "Brahmaputra"
+    ],
     "facts": [
       "Established as reserve in 1905, national park in 1974, UNESCO site in 1985",
       "Protects about two-thirds of the global one-horned rhinoceros population",
@@ -28,7 +34,13 @@
       "lat": 26.73468,
       "lon": 94.00522
     },
-    "tags": ["Shiva", "Ahom", "temple", "heritage", "Dergaon"],
+    "tags": [
+      "Shiva",
+      "Ahom",
+      "temple",
+      "heritage",
+      "Dergaon"
+    ],
     "facts": [
       "National protected monument",
       "Panchayatana style with subsidiary shrines for Vishnu, Ganesha, Surya and Durga",
@@ -46,7 +58,13 @@
       "lat": 26.60222,
       "lon": 93.73111
     },
-    "tags": ["archaeology", "ruins", "temple", "Numaligarh", "sculpture"],
+    "tags": [
+      "archaeology",
+      "ruins",
+      "temple",
+      "Numaligarh",
+      "sculpture"
+    ],
     "facts": [
       "Managed by Directorate of Archaeology, Government of Assam",
       "Also known as Deoparvat or Deoparbat",
@@ -64,7 +82,13 @@
       "lat": 26.4722,
       "lon": 94.0985
     },
-    "tags": ["Vaishnavite", "Namghar", "Ahom", "pilgrimage", "confluence"],
+    "tags": [
+      "Vaishnavite",
+      "Namghar",
+      "Ahom",
+      "pilgrimage",
+      "confluence"
+    ],
     "facts": [
       "Important Assamese pilgrimage centre",
       "Named after the eight khels or kuri of the original families",
@@ -82,7 +106,13 @@
       "lat": 26.524,
       "lon": 93.962
     },
-    "tags": ["cultural", "statue", "Chutiya", "park", "heritage"],
+    "tags": [
+      "cultural",
+      "statue",
+      "Chutiya",
+      "park",
+      "heritage"
+    ],
     "facts": [
       "Initiated by Government of Assam in 2009",
       "Life-size statue sculpted by Dr Ranjit Kumar Borua",
@@ -100,7 +130,13 @@
       "lat": 26.5526,
       "lon": 93.949
     },
-    "tags": ["wetland", "lake", "birdwatching", "picnic", "rural-tourism"],
+    "tags": [
+      "wetland",
+      "lake",
+      "birdwatching",
+      "picnic",
+      "rural-tourism"
+    ],
     "facts": [
       "Covers approximately 62.5 acres",
       "Attracts migratory birds in winter",
@@ -118,7 +154,13 @@
       "lat": 26.418,
       "lon": 93.872
     },
-    "tags": ["sanctuary", "elephant-reserve", "orchids", "hot-springs", "forest"],
+    "tags": [
+      "sanctuary",
+      "elephant-reserve",
+      "orchids",
+      "hot-springs",
+      "forest"
+    ],
     "facts": [
       "Notified in 2003",
       "About 25 km from Golaghat town",
@@ -136,7 +178,13 @@
       "lat": 26.5094,
       "lon": 93.9662
     },
-    "tags": ["cemetery", "British", "colonial", "tea-history", "heritage"],
+    "tags": [
+      "cemetery",
+      "British",
+      "colonial",
+      "tea-history",
+      "heritage"
+    ],
     "facts": [
       "Oldest grave of Capt. John Butler who died in 1876",
       "Managed by Golaghat Municipal Board",
@@ -154,7 +202,13 @@
       "lat": 26.5246,
       "lon": 93.9678
     },
-    "tags": ["Baptist", "church", "mission", "heritage", "Christian"],
+    "tags": [
+      "Baptist",
+      "church",
+      "mission",
+      "heritage",
+      "Christian"
+    ],
     "facts": [
       "Built in Assam Type architectural style",
       "Headquarters area for Assam Baptist Convention",
@@ -172,7 +226,12 @@
       "lat": 26.5108,
       "lon": 93.9744
     },
-    "tags": ["HQ", "tea-gardens", "gateway", "Upper-Assam"],
+    "tags": [
+      "HQ",
+      "tea-gardens",
+      "gateway",
+      "Upper-Assam"
+    ],
     "facts": [
       "Became a full district in 1987",
       "Well connected via NH-37 and NH-39",
@@ -190,12 +249,199 @@
       "lat": 26.6402,
       "lon": 93.6005
     },
-    "tags": ["gateway", "Kaziranga", "subdivision", "tourism-base"],
+    "tags": [
+      "gateway",
+      "Kaziranga",
+      "subdivision",
+      "tourism-base"
+    ],
     "facts": [
       "About 23 km from Kaziranga National Park",
       "Headquarters of Bokakhat subdivision",
       "Municipality board town with good road connectivity",
       "Nearby Kaipholangso waterfall in adjacent Karbi Anglong"
+    ]
+  },
+  {
+    "id": "biswanath-chariali-town",
+    "name": "Biswanath Chariali Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Biswanath district, a municipal town on the north bank of the Brahmaputra serving as a gateway to the historic Biswanath Ghat and surrounding tea gardens and forests.",
+    "coordinates": {
+      "lat": 26.72667,
+      "lon": 93.147765
+    },
+    "tags": [
+      "HQ",
+      "gateway",
+      "north-bank",
+      "tea-gardens"
+    ],
+    "facts": [
+      "Became district HQ when Biswanath district was created in 2015 from Sonitpur",
+      "Named after the ancient Biswanath Ghat and temple complex to the south",
+      "Population around 19,000 as per 2011 census; well-connected by road and rail",
+      "Base for exploring Gupta Kashi and nearby wildlife corridors"
+    ]
+  },
+  {
+    "id": "biswanath-ghat",
+    "name": "Biswanath Ghat (Gupta Kashi)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient pilgrimage site on the Brahmaputra at the confluence with the Buriganga river, known as Gupta Kashi for its submerged Shiva temple ruins and seasonal worship.",
+    "coordinates": {
+      "lat": 26.66148,
+      "lon": 93.16578
+    },
+    "tags": [
+      "Gupta-Kashi",
+      "Shiva",
+      "Brahmaputra",
+      "pilgrimage",
+      "river-port"
+    ],
+    "facts": [
+      "Called Gupta Kashi due to the secret construction legend involving Banasura or comparison to ancient Kashi",
+      "Temple ruins submerge in summer; temporary worship structures in winter draw devotees",
+      "Historical inland water port used by British and still by cargo vessels",
+      "Site of Guxai Bihu mela and island visits to Umatumuni"
+    ]
+  },
+  {
+    "id": "biswanath-shiva-temple",
+    "name": "Biswanath Shiva Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Current Shiva temple near Biswanath Ghat built after the 1897 earthquake damaged earlier structures, associated with the ancient Gupta Kashi pilgrimage tradition.",
+    "coordinates": {
+      "lat": 26.6615,
+      "lon": 93.166
+    },
+    "tags": [
+      "Shiva",
+      "temple",
+      "Ahom-era",
+      "heritage"
+    ],
+    "facts": [
+      "Earlier temple partly raised after 1897 earthquake but current structure replaces submerged ones",
+      "Linked to legends of Banasura and the Hari-Hara Yuddha",
+      "Part of the broader Biswanath Ghat complex with stone ruins visible in low water",
+      "Attracts pilgrims especially during Bihu and winter seasons"
+    ]
+  },
+  {
+    "id": "umatumuni-island",
+    "name": "Umatumuni Island",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Archaeologically significant river island near Biswanath Ghat on the Brahmaputra, reachable by boat and known for historical and cultural importance.",
+    "coordinates": {
+      "lat": 26.655,
+      "lon": 93.17
+    },
+    "tags": [
+      "island",
+      "archaeology",
+      "Brahmaputra",
+      "offbeat"
+    ],
+    "facts": [
+      "Visited from Biswanath Ghat by local boats",
+      "Associated with ancient ruins and historical narratives of the region",
+      "Offers scenic river views and is popular with visitors exploring Gupta Kashi",
+      "Part of the seasonal pilgrimage circuit at the ghat"
+    ]
+  },
+  {
+    "id": "behali-wildlife-sanctuary",
+    "name": "Behali Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Semi-evergreen forest sanctuary in the foothills acting as an important elephant corridor between Nameri National Park and Kaziranga, proposed as wildlife sanctuary in 2022.",
+    "coordinates": {
+      "lat": 26.85,
+      "lon": 93.3
+    },
+    "tags": [
+      "elephant-corridor",
+      "IBA",
+      "semi-evergreen",
+      "foothills"
+    ],
+    "facts": [
+      "Declared reserved forest in 1917; proposed Wildlife Sanctuary in 2022",
+      "Recognized as Important Bird Area and Key Biodiversity Area",
+      "Borders Arunachal Pradesh to the north; part of Sonitpur Elephant Reserve",
+      "Total area about 140 sq km supporting migration of elephants and other species"
+    ]
+  },
+  {
+    "id": "gohpur-town",
+    "name": "Gohpur Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Historic town and subdivision headquarters in eastern Biswanath district, known for its role in regional history and as a base near the Brahmaputra and forests.",
+    "coordinates": {
+      "lat": 26.88445,
+      "lon": 93.69711
+    },
+    "tags": [
+      "subdivision",
+      "historic",
+      "north-bank"
+    ],
+    "facts": [
+      "Part of the area amalgamated to form Biswanath district in 2015",
+      "Connected by road and near railway; serves surrounding rural and forest areas",
+      "Region has historical associations with Chutia and Ahom kingdoms",
+      "Gateway toward eastern parts of the district and nearby rivers"
+    ]
+  },
+  {
+    "id": "bharali-river-biswanath",
+    "name": "Bharali River (Biswanath section)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Major river flowing through western Biswanath district, historically forming a boundary between kingdoms and now supporting local ecology and riverine tourism near the town.",
+    "coordinates": {
+      "lat": 26.72,
+      "lon": 93.14
+    },
+    "tags": [
+      "river",
+      "confluence",
+      "historical-boundary"
+    ],
+    "facts": [
+      "Historically marked borders between Baro Bhuyans, Chutia, Koch and Ahom territories",
+      "Joins the broader river system near Biswanath Chariali",
+      "Supports local fishing, agriculture and scenic views",
+      "Part of the north bank Brahmaputra tributary network"
+    ]
+  },
+  {
+    "id": "borgang-river-biswanath",
+    "name": "Borgang River",
+    "state": "Assam",
+    "category": "nature",
+    "description": "River forming the western boundary of Behali area in Biswanath district, contributing to the forest ecology and local landscapes near the Arunachal foothills.",
+    "coordinates": {
+      "lat": 26.84,
+      "lon": 93.28
+    },
+    "tags": [
+      "river",
+      "forest-boundary",
+      "foothills"
+    ],
+    "facts": [
+      "Borders Behali Reserved Forest / Sanctuary to the west",
+      "Part of the drainage system in the Eastern Himalayan foothills",
+      "Area noted for occasional erosion and scenic riverine forests",
+      "Supports biodiversity corridor connecting protected areas"
     ]
   }
 ]
