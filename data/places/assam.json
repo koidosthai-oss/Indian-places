@@ -1,1 +1,201 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "kaziranga-national-park",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve spanning Golaghat, Nagaon and Biswanath districts, renowned for the world's largest population of one-horned rhinoceroses and high tiger density.",
+    "coordinates": {
+      "lat": 26.667,
+      "lon": 93.35
+    },
+    "tags": ["UNESCO", "rhino", "safari", "tiger-reserve", "Brahmaputra"],
+    "facts": [
+      "Established as reserve in 1905, national park in 1974, UNESCO site in 1985",
+      "Protects about two-thirds of the global one-horned rhinoceros population",
+      "Highest density of Royal Bengal tigers among protected areas",
+      "Main access via Bokakhat and Kohora ranges in Golaghat district",
+      "Open for safaris November to April; elephant and jeep options"
+    ]
+  },
+  {
+    "id": "negheriting-shiva-doul",
+    "name": "Negheriting Shiva Doul",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple on a hillock near Dergaon, originally constructed in the 8th-9th century by Kacharis and rebuilt in 1765 by Ahom king Rajeswar Singha.",
+    "coordinates": {
+      "lat": 26.73468,
+      "lon": 94.00522
+    },
+    "tags": ["Shiva", "Ahom", "temple", "heritage", "Dergaon"],
+    "facts": [
+      "National protected monument",
+      "Panchayatana style with subsidiary shrines for Vishnu, Ganesha, Surya and Durga",
+      "Features a large Banalinga; habitat of Rhesus macaques",
+      "About 1.5 km north of NH-37 near Dergaon"
+    ]
+  },
+  {
+    "id": "deopahar-archaeological-site",
+    "name": "Deopahar Archaeological Site",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Ruins of a 10th-11th century stone temple complex near Numaligarh, featuring sculptures and protected as an archaeological park with site museum.",
+    "coordinates": {
+      "lat": 26.60222,
+      "lon": 93.73111
+    },
+    "tags": ["archaeology", "ruins", "temple", "Numaligarh", "sculpture"],
+    "facts": [
+      "Managed by Directorate of Archaeology, Government of Assam",
+      "Also known as Deoparvat or Deoparbat",
+      "Located within Deopani Reserve Forest near Numaligarh Refinery",
+      "Associated with ancient mythology of Jarasandha kingdom"
+    ]
+  },
+  {
+    "id": "athkhelia-namghar",
+    "name": "Athkhelia Namghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite Namghar built in 1681 by Ahom king Gadapani at the confluence of Ghiladhari, Mokrong and Kakodonga rivers in Ghiladhari.",
+    "coordinates": {
+      "lat": 26.4722,
+      "lon": 94.0985
+    },
+    "tags": ["Vaishnavite", "Namghar", "Ahom", "pilgrimage", "confluence"],
+    "facts": [
+      "Important Assamese pilgrimage centre",
+      "Named after the eight khels or kuri of the original families",
+      "Approximately 18-20 km from Golaghat town",
+      "Site of historical significance during Ahom period"
+    ]
+  },
+  {
+    "id": "birangana-sadhoni-kalakshetra",
+    "name": "Birangana Sadhoni Kalakshetra",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Cultural and recreational complex near Golaghat town dedicated to Chutiya queen Sati Sadhani, featuring a life-size statue, auditorium, park and lake.",
+    "coordinates": {
+      "lat": 26.524,
+      "lon": 93.962
+    },
+    "tags": ["cultural", "statue", "Chutiya", "park", "heritage"],
+    "facts": [
+      "Initiated by Government of Assam in 2009",
+      "Life-size statue sculpted by Dr Ranjit Kumar Borua",
+      "Celebrates Sati Sadhani Divas annually on 21 April",
+      "Includes open-air auditorium and children's park"
+    ]
+  },
+  {
+    "id": "jugibari-beelpaar",
+    "name": "Jugibari Beelpaar",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic freshwater wetland and lake at Jugibari village, popular for picnics, birdwatching, sunrise-sunset views and community-based rural tourism.",
+    "coordinates": {
+      "lat": 26.5526,
+      "lon": 93.949
+    },
+    "tags": ["wetland", "lake", "birdwatching", "picnic", "rural-tourism"],
+    "facts": [
+      "Covers approximately 62.5 acres",
+      "Attracts migratory birds in winter",
+      "Supports women SHGs and local handmade products",
+      "About 5 km from Golaghat town"
+    ]
+  },
+  {
+    "id": "nambor-doigrung-wildlife-sanctuary",
+    "name": "Nambor-Doigrung Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary covering 97 sq km in Morangi area of Golaghat district with tropical semi-evergreen forests, hot springs, elephants, gaur and rare orchids; part of Kaziranga-Karbi Anglong Elephant Reserve.",
+    "coordinates": {
+      "lat": 26.418,
+      "lon": 93.872
+    },
+    "tags": ["sanctuary", "elephant-reserve", "orchids", "hot-springs", "forest"],
+    "facts": [
+      "Notified in 2003",
+      "About 25 km from Golaghat town",
+      "Forms complex with Garampani and Nambor sanctuaries",
+      "Known for hoolock gibbons, hornbills and biodiversity"
+    ]
+  },
+  {
+    "id": "golaghat-british-cemetery",
+    "name": "Golaghat British Cemetery",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic cemetery established in 1876 containing 28 graves of British tea estate officers and families, one of the oldest in Assam from the colonial period.",
+    "coordinates": {
+      "lat": 26.5094,
+      "lon": 93.9662
+    },
+    "tags": ["cemetery", "British", "colonial", "tea-history", "heritage"],
+    "facts": [
+      "Oldest grave of Capt. John Butler who died in 1876",
+      "Managed by Golaghat Municipal Board",
+      "Includes graves of tea managers and their families",
+      "Open for public viewing"
+    ]
+  },
+  {
+    "id": "golaghat-baptist-church",
+    "name": "Golaghat Baptist Church",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Baptist church established in 1898 by American missionary Dr. O. L. Swanson, one of the oldest and largest in Assam, affiliated with Assam Baptist Convention.",
+    "coordinates": {
+      "lat": 26.5246,
+      "lon": 93.9678
+    },
+    "tags": ["Baptist", "church", "mission", "heritage", "Christian"],
+    "facts": [
+      "Built in Assam Type architectural style",
+      "Headquarters area for Assam Baptist Convention",
+      "Celebrated centenary in 1999",
+      "Located in Mission Compound, Golaghat"
+    ]
+  },
+  {
+    "id": "golaghat-town",
+    "name": "Golaghat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Golaghat, a scenic town amid tea gardens serving as a base for exploring Kaziranga, historical sites and Upper Assam culture.",
+    "coordinates": {
+      "lat": 26.5108,
+      "lon": 93.9744
+    },
+    "tags": ["HQ", "tea-gardens", "gateway", "Upper-Assam"],
+    "facts": [
+      "Became a full district in 1987",
+      "Well connected via NH-37 and NH-39",
+      "Home to Natural History Museum and British Cemetery",
+      "Elevation around 100 metres"
+    ]
+  },
+  {
+    "id": "bokakhat-town",
+    "name": "Bokakhat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Key town and primary gateway to Kaziranga National Park in Golaghat district, base for safaris and nearby attractions.",
+    "coordinates": {
+      "lat": 26.6402,
+      "lon": 93.6005
+    },
+    "tags": ["gateway", "Kaziranga", "subdivision", "tourism-base"],
+    "facts": [
+      "About 23 km from Kaziranga National Park",
+      "Headquarters of Bokakhat subdivision",
+      "Municipality board town with good road connectivity",
+      "Nearby Kaipholangso waterfall in adjacent Karbi Anglong"
+    ]
+  }
+]
