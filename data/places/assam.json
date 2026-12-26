@@ -1,1 +1,102 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "sivasagar-town",
+    "name": "Sivasagar Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Headquarters of Sivasagar district and historic heart of the Ahom kingdom in Upper Assam. Known for tea estates, oil industry, and as the base for exploring nearby Ahom monuments.",
+    "coordinates": {"lat": 26.9889, "lon": 94.639},
+    "tags": ["district-headquarters", "ahom-capital", "tea-oil"],
+    "facts": ["Former capital region of the Ahom dynasty that ruled Assam for nearly 600 years.", "Located about 360 km from Guwahati and 55 km east of Jorhat.", "Important center for tea and petroleum production."]
+  },
+  {
+    "id": "sivasagar-tank-borpukhuri",
+    "name": "Sivasagar Tank (Borpukhuri)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Large man-made tank in the heart of Sivasagar town, excavated by Queen Ambika in 1734. Surrounded by the three dols (temples) and known for stable water levels.",
+    "coordinates": {"lat": 26.992, "lon": 94.634},
+    "tags": ["man-made-tank", "ahom", "borpukhuri"],
+    "facts": ["Excavated between 1731-1738 by Bar Raja Ambika, wife of Siva Singha.", "Covers about 120 acres and is one of the largest tanks in Assam.", "Water level remains relatively constant; site of major Shivaratri celebrations."]
+  },
+  {
+    "id": "sivadol-sivasagar",
+    "name": "Sivadol (Shiva Dol)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Tallest Shiva temple in Northeast India, standing 104 feet high on the banks of the Sivasagar Tank. Built in 1734 by Queen Ambika as part of a complex with Vishnudol and Devidol.",
+    "coordinates": {"lat": 26.9888, "lon": 94.6313},
+    "tags": ["shiva-temple", "ahom", "asi-protected"],
+    "facts": ["Height 104 feet (32 m) with golden dome; ASI-protected monument.", "Central temple in the group of three dols on Borpukhuri.", "Major pilgrimage site during Maha Shivaratri with large fairs."]
+  },
+  {
+    "id": "rang-ghar-sivasagar",
+    "name": "Rang Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Two-storeyed oval amphitheatre known as the Colosseum of the East. Built by Ahom king Pramatta Singha for royal viewing of sports, elephant fights, and cultural events.",
+    "coordinates": {"lat": 26.96712, "lon": 94.61906},
+    "tags": ["amphitheatre", "ahom", "asi-protected"],
+    "facts": ["One of the oldest surviving amphitheatres in Asia; roof shaped like an inverted Ahom boat.", "Located about 3-5 km from Sivasagar town near Joysagar.", "ASI-protected; used during Rongali Bihu and royal sports."]
+  },
+  {
+    "id": "talatal-ghar",
+    "name": "Talatal Ghar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Multi-storeyed Ahom palace at Rangpur with three underground levels (Talatal) and above-ground Kareng sections. Features secret passages and is one of the grandest Ahom ruins.",
+    "coordinates": {"lat": 26.9663, "lon": 94.6247},
+    "tags": ["palace", "ahom", "asi-protected"],
+    "facts": ["Completed during the reign of Rajeswar Singha (1751-1769); seven storeys total.", "Underground levels used for escape routes and storage.", "Located near Rang Ghar; part of the Rangpur palace complex."]
+  },
+  {
+    "id": "kareng-ghar-garhgaon",
+    "name": "Kareng Ghar (Garhgaon Palace)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Seven-storey royal palace at Garhgaon, the former Ahom capital. Built mainly in brick by Rajeswar Singha around 1752, with earlier wooden structures dating to the 16th century.",
+    "coordinates": {"lat": 26.9366, "lon": 94.7452},
+    "tags": ["palace", "ahom", "garhgaon"],
+    "facts": ["Located about 14-15 km east of Sivasagar town towards Nazira.", "Garhgaon was the capital founded by Suklenmung in the 1540s.", "ASI-protected; features stepped architecture and defensive walls."]
+  },
+  {
+    "id": "joysagar-tank",
+    "name": "Joysagar Tank",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Largest man-made tank in Assam (and claimed as one of the largest in Asia), excavated by Ahom king Rudra Singha in memory of his mother Joymoti. Surrounded by several temples.",
+    "coordinates": {"lat": 26.9524, "lon": 94.6231},
+    "tags": ["man-made-tank", "ahom", "joymoti"],
+    "facts": ["Excavated in about 45 days around 1697-1707 by Rudra Singha.", "Covers approximately 318 acres; water level higher than surrounding ground.", "Located 4-5 km west of Sivasagar town; home to migratory birds."]
+  },
+  {
+    "id": "panidihing-wildlife-sanctuary",
+    "name": "Panidihing (Pani Dihing) Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wetland and grassland bird sanctuary covering about 34 sq km in northern Sivasagar district. Important site for migratory waterfowl including bar-headed geese and storks.",
+    "coordinates": {"lat": 27.12194, "lon": 94.59639},
+    "tags": ["bird-sanctuary", "wetland", "migratory-birds"],
+    "facts": ["Declared a wildlife sanctuary in 1996; Important Bird Area.", "Located about 22 km from Sivasagar town between Desang and Demow rivers.", "Hosts over 165 bird species; best visited in winter for migratory birds."]
+  },
+  {
+    "id": "namdang-stone-bridge",
+    "name": "Namdang Stone Bridge",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic monolithic stone bridge built in 1703 during the reign of Ahom king Rudra Singha. Carved from a single rock and still carries National Highway traffic near Gaurisagar.",
+    "coordinates": {"lat": 26.950389, "lon": 94.545155},
+    "tags": ["stone-bridge", "ahom", "engineering-marvel"],
+    "facts": ["60 m long, 6.5 m wide; built by craftsmen from Bengal over the Namdang River.", "Still in use on NH-37 after more than 300 years.", "Located about 10-15 km west of Sivasagar town near Gaurisagar."]
+  },
+  {
+    "id": "ghanashyam-house",
+    "name": "Ghanashyam House (Nati Gosain Dol)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Early 18th-century brick structure near Joysagar Tank, built during Rudra Singha's reign. Features a unique blend of Hindu and Islamic architectural elements with terracotta ornamentation.",
+    "coordinates": {"lat": 26.9503, "lon": 94.6180},
+    "tags": ["ahom", "mixed-architecture", "terracotta"],
+    "facts": ["Built by or for architect Ghanashyam (formerly Ghanasyamuddin Khanikar).", "Located on the west bank of Joysagar Tank.", "Part of the Swargadeo Rudrasingha Udyan Complex."]
+  }
+]
