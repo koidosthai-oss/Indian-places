@@ -1,1 +1,102 @@
-PLACEHOLDER_TOO_LARGE
+[
+  {
+    "id": "hamren-town",
+    "name": "Hamren Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Hillside headquarters town of West Karbi Anglong district, serving as the administrative and cultural hub with views of surrounding hills and the Kopili river.",
+    "coordinates": {"lat": 25.9233, "lon": 92.6083},
+    "tags": ["headquarters", "hill-town", "karbi"],
+    "facts": ["District HQ of West Karbi Anglong since 2016 split", "Elevation around 320-430m", "Nearest rail Hojai ~47km"]
+  },
+  {
+    "id": "umswai-valley",
+    "name": "Umswai Valley",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic valley known for hill views, Hill Tiwa tribal culture, and natural beauty in the western hills near the Meghalaya border.",
+    "coordinates": {"lat": 25.9472, "lon": 92.2404},
+    "tags": ["valley", "tiwa-culture", "scenic", "offbeat"],
+    "facts": ["Home to indigenous Tiwa tribe", "Etymology from Khasi language", "Emerging eco-tourism spot"]
+  },
+  {
+    "id": "khanduli-grasslands",
+    "name": "Khanduli Grasslands",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Expansive rolling grasslands near Hamren, often called the New Zealand of the East, ideal for trekking, birding, and panoramic hill views.",
+    "coordinates": {"lat": 25.7386, "lon": 92.4594},
+    "tags": ["grasslands", "trekking", "viewpoint", "hidden-gem"],
+    "facts": ["Approx 26km from Hamren", "Near Assam-Meghalaya border", "Temperate grassland landscape"]
+  },
+  {
+    "id": "amreng-tourist-centre",
+    "name": "Amreng Tourist Centre",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Riverside tourist spot at the confluence of Kapili and Amreng rivers, featuring forested hills, rock formations, and picnic facilities.",
+    "coordinates": null,
+    "tags": ["confluence", "river", "picnic", "nature"],
+    "facts": ["Also known as Panimur or Koka area", "About 30-34km from Lanka", "Government tourist lodge nearby"]
+  },
+  {
+    "id": "baithalangso",
+    "name": "Baithalangso",
+    "state": "Assam",
+    "category": "other",
+    "description": "Hill area and village in the district, offering green hills, forests, and river views as a base for exploring the western plateau.",
+    "coordinates": {"lat": 25.967, "lon": 92.594},
+    "tags": ["hill-area", "village", "gateway"],
+    "facts": ["Population ~1987 (2011)", "Along Karbi Langpi River area", "Assembly constituency seat"]
+  },
+  {
+    "id": "ronghang-rongbong",
+    "name": "Ronghang Rongbong",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Traditional capital of the Karbi king (Lindokpo), a hill complex with cultural significance where the socio-cultural authority of the Ronghang clan resides.",
+    "coordinates": null,
+    "tags": ["heritage", "karbi-king", "cultural", "traditional"],
+    "facts": ["16km from Hamren", "Seat of Karbi Recho", "Divided into three artu neighbourhoods"]
+  },
+  {
+    "id": "shikdamakha-village",
+    "name": "Shikdamakha Village",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Scenic and peaceful clean village noted for high literacy and natural surroundings in the western hills.",
+    "coordinates": null,
+    "tags": ["village", "clean-village", "offbeat"],
+    "facts": ["Officially listed as place of interest", "Hill Tiwa influence nearby"]
+  },
+  {
+    "id": "umwang-tourist-centre",
+    "name": "Umwang Tourist Centre",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Highland grasslands and tableland near the Assam-Meghalaya border, offering open meadows, nature trails, and rural landscapes.",
+    "coordinates": null,
+    "tags": ["grasslands", "plateau", "trekking"],
+    "facts": ["In Donka area", "Ideal for camping and photography", "Near Khanduli"]
+  },
+  {
+    "id": "laru-peak",
+    "name": "Laru Peak",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Highest peak in West Karbi Anglong at 1290 meters, offering forest treks and views of the plateau.",
+    "coordinates": null,
+    "tags": ["peak", "trekking", "highest"],
+    "facts": ["1290m elevation", "District's highest point"]
+  },
+  {
+    "id": "karbi-langpi-hydroelectric-project",
+    "name": "Karbi Langpi Hydroelectric Project",
+    "state": "Assam",
+    "category": "other",
+    "description": "100 MW concrete gravity dam and hydro project on the Karbi Langpi (Borpani) river, a notable infrastructure and landscape feature.",
+    "coordinates": null,
+    "tags": ["dam", "hydroelectric", "river"],
+    "facts": ["Operational 100 MW project", "On Borpani river"]
+  }
+]
