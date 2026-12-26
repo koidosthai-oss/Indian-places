@@ -1,1 +1,202 @@
-PLACEHOLDER
+[
+  {
+    "id": "hamren-town",
+    "name": "Hamren Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Hillside headquarters town of West Karbi Anglong district, serving as the administrative and cultural hub with views of surrounding hills and the Kopili river.",
+    "coordinates": {"lat": 25.9233, "lon": 92.6083},
+    "tags": ["headquarters", "hill-town", "karbi"],
+    "facts": ["District HQ of West Karbi Anglong since 2016 split", "Elevation around 320-430m", "Nearest rail Hojai ~47km"]
+  },
+  {
+    "id": "umswai-valley",
+    "name": "Umswai Valley",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic valley known for hill views, Hill Tiwa tribal culture, and natural beauty in the western hills near the Meghalaya border.",
+    "coordinates": {"lat": 25.9472, "lon": 92.2404},
+    "tags": ["valley", "tiwa-culture", "scenic", "offbeat"],
+    "facts": ["Home to indigenous Tiwa tribe", "Etymology from Khasi language", "Emerging eco-tourism spot"]
+  },
+  {
+    "id": "khanduli-grasslands",
+    "name": "Khanduli Grasslands",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Expansive rolling grasslands near Hamren, often called the New Zealand of the East, ideal for trekking, birding, and panoramic hill views.",
+    "coordinates": {"lat": 25.7386, "lon": 92.4594},
+    "tags": ["grasslands", "trekking", "viewpoint", "hidden-gem"],
+    "facts": ["Approx 26km from Hamren", "Near Assam-Meghalaya border", "Temperate grassland landscape"]
+  },
+  {
+    "id": "amreng-tourist-centre",
+    "name": "Amreng Tourist Centre",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Riverside tourist spot at the confluence of Kapili and Amreng rivers, featuring forested hills, rock formations, and picnic facilities.",
+    "coordinates": null,
+    "tags": ["confluence", "river", "picnic", "nature"],
+    "facts": ["Also known as Panimur or Koka area", "About 30-34km from Lanka", "Government tourist lodge nearby"]
+  },
+  {
+    "id": "baithalangso",
+    "name": "Baithalangso",
+    "state": "Assam",
+    "category": "other",
+    "description": "Hill area and village in the district, offering green hills, forests, and river views as a base for exploring the western plateau.",
+    "coordinates": {"lat": 25.967, "lon": 92.594},
+    "tags": ["hill-area", "village", "gateway"],
+    "facts": ["Population ~1987 (2011)", "Along Karbi Langpi River area", "Assembly constituency seat"]
+  },
+  {
+    "id": "ronghang-rongbong",
+    "name": "Ronghang Rongbong",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Traditional capital of the Karbi king (Lindokpo), a hill complex with cultural significance where the socio-cultural authority of the Ronghang clan resides.",
+    "coordinates": null,
+    "tags": ["heritage", "karbi-king", "cultural", "traditional"],
+    "facts": ["16km from Hamren", "Seat of Karbi Recho", "Divided into three artu neighbourhoods"]
+  },
+  {
+    "id": "shikdamakha-village",
+    "name": "Shikdamakha Village",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Scenic and peaceful clean village noted for high literacy and natural surroundings in the western hills.",
+    "coordinates": null,
+    "tags": ["village", "clean-village", "offbeat"],
+    "facts": ["Officially listed as place of interest", "Hill Tiwa influence nearby"]
+  },
+  {
+    "id": "umwang-tourist-centre",
+    "name": "Umwang Tourist Centre",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Highland grasslands and tableland near the Assam-Meghalaya border, offering open meadows, nature trails, and rural landscapes.",
+    "coordinates": null,
+    "tags": ["grasslands", "plateau", "trekking"],
+    "facts": ["In Donka area", "Ideal for camping and photography", "Near Khanduli"]
+  },
+  {
+    "id": "laru-peak",
+    "name": "Laru Peak",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Highest peak in West Karbi Anglong at 1290 meters, offering forest treks and views of the plateau.",
+    "coordinates": null,
+    "tags": ["peak", "trekking", "highest"],
+    "facts": ["1290m elevation", "District's highest point"]
+  },
+  {
+    "id": "karbi-langpi-hydroelectric-project",
+    "name": "Karbi Langpi Hydroelectric Project",
+    "state": "Assam",
+    "category": "other",
+    "description": "100 MW concrete gravity dam and hydro project on the Karbi Langpi (Borpani) river, a notable infrastructure and landscape feature.",
+    "coordinates": null,
+    "tags": ["dam", "hydroelectric", "river"],
+    "facts": ["Operational 100 MW project", "On Borpani river"]
+  },
+  {
+    "id": "kaziranga-national-park-golaghat",
+    "name": "Kaziranga National Park (Golaghat section)",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve renowned for the world's largest population of greater one-horned rhinoceroses, tigers, elephants, and wild water buffalo, with main tourist gates at Kohora and Agaratoli in Golaghat district.",
+    "coordinates": {"lat": 26.667, "lon": 93.35},
+    "tags": ["unesco", "rhino", "tiger-reserve", "safari", "world-heritage"],
+    "facts": ["Hosts ~2/3 of world's one-horned rhinos", "Open Oct-Apr for jeep and elephant safaris", "Spans Golaghat, Nagaon and other districts", "Central Range at Kohora is main hub"]
+  },
+  {
+    "id": "golaghat-town",
+    "name": "Golaghat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and gateway town in Upper Assam, set amid tea gardens and rivers, serving as base for Kaziranga and nearby heritage sites.",
+    "coordinates": {"lat": 26.52, "lon": 93.97},
+    "tags": ["headquarters", "gateway", "tea-country"],
+    "facts": ["Elevated to district status in 1987", "Nearest major rail Furkating Junction", "About 286 km from Guwahati"]
+  },
+  {
+    "id": "negheriting-shiva-doul",
+    "name": "Negheriting Shiva Doul",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple on a hillock near Dergaon, originally from 8th-9th century Kachari era and reconstructed by Ahom king Rajeswar Singha in 1765, featuring panchayatana style with subsidiary shrines.",
+    "coordinates": {"lat": 26.7346, "lon": 94.0032},
+    "tags": ["shiva-temple", "ahom", "protected-monument", "hillock"],
+    "facts": ["ASI/national protected monument", "3-foot Banalinga in sanctum", "About 1.5 km north of NH-37", "Surrounded by tea gardens"]
+  },
+  {
+    "id": "deopahar-archaeological-site",
+    "name": "Deopahar Archaeological Site",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Hilltop archaeological park near Numaligarh with 10th-11th century stone temple ruins, sculptures and carvings blending local and classical styles, protected by Assam Archaeology.",
+    "coordinates": {"lat": 26.6022, "lon": 93.7311},
+    "tags": ["archaeology", "ruins", "temple", "numaligarh"],
+    "facts": ["Also known as Deoparvat", "Site museum on premises", "Near NH-39/Numaligarh Refinery", "Part of Deopani Reserve Forest"]
+  },
+  {
+    "id": "athkhelia-namghar",
+    "name": "Athkhelia Namghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Prominent Vaishnavite Namghar (prayer hall) at Bosa Gaon near the confluence of Ghiladhari, Mokrong and Kakodonga rivers, built in 1681 by Ahom king Gadapani (Gadadhar Singha).",
+    "coordinates": {"lat": 26.47, "lon": 94.09},
+    "tags": ["namghar", "vaishnavite", "ahom", "pilgrimage"],
+    "facts": ["About 18 km from Golaghat town", "Name linked to eight kuris nearby", "Major pilgrimage centre in Upper Assam"]
+  },
+  {
+    "id": "nambor-doigrung-wildlife-sanctuary",
+    "name": "Nambor-Doigrung Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "97 sq km tropical semi-evergreen sanctuary in Morangi block, part of Kaziranga-Karbi Anglong Elephant Reserve, known for elephants, gaur, orchids and hot springs nearby.",
+    "coordinates": {"lat": 26.36, "lon": 93.86},
+    "tags": ["sanctuary", "elephant-reserve", "orchids", "forest"],
+    "facts": ["Declared 2003", "About 25 km from Golaghat", "Adjoins Karbi Anglong protected areas", "Hot water springs in vicinity"]
+  },
+  {
+    "id": "golaghat-british-cemetery",
+    "name": "Golaghat British Cemetery",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Colonial-era cemetery established in 1876 containing 28 graves of British tea estate officers and families, maintained by the municipal board in central Golaghat.",
+    "coordinates": {"lat": 26.5094, "lon": 93.9662},
+    "tags": ["cemetery", "colonial", "heritage", "tea-history"],
+    "facts": ["Oldest grave Capt. John Butler 1876", "Includes grave of tea manager who died in 1957 plane crash", "Open for public viewing"]
+  },
+  {
+    "id": "birangana-sadhani-kalakshetra",
+    "name": "Birangana Sadhani Kalakshetra",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Cultural and recreational complex near Selengi Gaon dedicated to Chutia queen Sati Sadhani, featuring her life-size statue, auditorium, children's park and boating facilities.",
+    "coordinates": null,
+    "tags": ["cultural-centre", "chutia", "statue", "park"],
+    "facts": ["Initiated 2009 by Assam Government", "About 3 km from Golaghat town", "Named after last great Chutia queen", "Includes open-air auditorium"]
+  },
+  {
+    "id": "kohora-kaziranga-gateway",
+    "name": "Kohora (Kaziranga Central Range)",
+    "state": "Assam",
+    "category": "other",
+    "description": "Main tourist hub and central range gate of Kaziranga National Park on NH-37, with resorts, safari booking and elephant rides access in Golaghat district.",
+    "coordinates": {"lat": 26.605, "lon": 93.392},
+    "tags": ["gateway", "safari-base", "kaziranga"],
+    "facts": ["Most popular entry point for Kaziranga", "Located on NH-37", "Hotels and tourist facilities concentrated here"]
+  },
+  {
+    "id": "bokakhat-town",
+    "name": "Bokakhat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Town and sub-divisional headquarters near Kaziranga's eastern approaches, serving as a secondary gateway with markets and access to park ranges.",
+    "coordinates": {"lat": 26.64, "lon": 93.60},
+    "tags": ["gateway", "town", "kaziranga-access"],
+    "facts": ["Near Eastern Range Agaratoli", "On NH-37 corridor", "Administrative centre for park fringe areas"]
+  }
+]
