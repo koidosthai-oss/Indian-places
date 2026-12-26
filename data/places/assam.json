@@ -1,1 +1,182 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "jorhat-town",
+    "name": "Jorhat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and cultural capital of Assam, known as the Tea Capital for its extensive tea estates. Last capital of the Ahom kingdom until 1824; base for exploring Majuli and nearby sanctuaries.",
+    "coordinates": {
+      "lat": 26.75,
+      "lon": 94.22
+    },
+    "tags": ["district-hq", "tea-capital", "cultural", "gateway"],
+    "facts": [
+      "Named after two markets (jor hat) on the Bhogdoi River.",
+      "About 300 km from Guwahati; connected by air via Rowriah Airport.",
+      "Home to Assam Agricultural University and Tocklai Tea Research Institute.",
+      "Gateway to Majuli Island via Nimati Ghat ferry."
+    ]
+  },
+  {
+    "id": "hoollongapar-gibbon-sanctuary",
+    "name": "Hoollongapar Gibbon Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Small evergreen forest sanctuary of about 21 sq km near Mariani, famous as the habitat of India's only ape species, the western hoolock gibbon, along with capped langurs and the Bengal slow loris.",
+    "coordinates": {
+      "lat": 26.7167,
+      "lon": 94.3833
+    },
+    "tags": ["wildlife", "gibbon", "primate", "sanctuary", "forest"],
+    "facts": [
+      "Established as sanctuary in 1997; originally Hollongapar Reserve Forest from 1881.",
+      "About 20-25 km from Jorhat town; best visited at dawn for gibbon calls.",
+      "Home to seven primate species including hoolock gibbons.",
+      "Isolated forest island surrounded by tea gardens."
+    ]
+  },
+  {
+    "id": "tocklai-tea-research-institute",
+    "name": "Tocklai Tea Research Institute",
+    "state": "Assam",
+    "category": "other",
+    "description": "World's oldest and largest tea research institute, founded in 1911 at Cinnamara. Features a tea museum, model factory, and research on cultivation, processing, and quality of Assam tea.",
+    "coordinates": {
+      "lat": 26.729,
+      "lon": 94.228
+    },
+    "tags": ["tea", "research", "museum", "heritage", "institute"],
+    "facts": [
+      "Established in 1911 as Tocklai Experimental Station by the Indian Tea Association.",
+      "Located in Cinnamara area on the southeast edge of Jorhat.",
+      "Offers guided visits to museum and experimental gardens (prior arrangement recommended).",
+      "Central to the development of Assam tea industry practices."
+    ]
+  },
+  {
+    "id": "dhekiakhowa-bornamghar",
+    "name": "Dhekiakhowa Bornamghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite naamghar established by saint Madhavdeva in the early 16th century. Famous for an earthen lamp that has reportedly burned continuously for nearly 500 years, refueled with mustard oil.",
+    "coordinates": {
+      "lat": 26.47,
+      "lon": 94.19
+    },
+    "tags": ["naamghar", "vaishnavite", "spiritual", "lamp", "madhavdeva"],
+    "facts": [
+      "Established by Madhavdeva (disciple of Sankardeva) around 1461-1528.",
+      "Located about 15 km east of Jorhat near NH-37 in Dhekiakhowa village.",
+      "The continuous-burning lamp is a major point of devotion and legend.",
+      "Complex spans about 13 bighas with auditorium and facilities for cultural programs."
+    ]
+  },
+  {
+    "id": "lachit-borphukan-maidam",
+    "name": "Lachit Borphukan Maidam",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Memorial and burial mound of the legendary Ahom general Lachit Borphukan, who led the victory against the Mughals at the Battle of Saraighat in 1671. Features a statue, museum, and gardens.",
+    "coordinates": {
+      "lat": 26.7828,
+      "lon": 94.3245
+    },
+    "tags": ["heritage", "ahom", "memorial", "maidam", "history"],
+    "facts": [
+      "Constructed in 1672 by Swargadeo Udayaditya Singha after Lachit's death.",
+      "Located at Gohain Gaon / Meleng Hulungapar, about 15 km from Jorhat town.",
+      "Commemorates the hero of the Battle of Saraighat.",
+      "Includes a museum with artefacts related to Ahom military history."
+    ]
+  },
+  {
+    "id": "cinnamara-tea-estate",
+    "name": "Cinnamara Tea Estate",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Historic tea estate area near Jorhat associated with early Assam tea cultivation. The Cinnamara locality is linked to the first commercial tea gardens established in the region in the mid-19th century.",
+    "coordinates": {
+      "lat": 26.7167,
+      "lon": 94.2333
+    },
+    "tags": ["tea-estate", "nature", "heritage", "plantation"],
+    "facts": [
+      "Cinnamara is a key tea-growing locality in Jorhat district.",
+      "Area associated with Maniram Dewan and early indigenous tea entrepreneurship.",
+      "Provides scenic plantation views typical of Upper Assam tea country.",
+      "Near Tocklai Tea Research Institute."
+    ]
+  },
+  {
+    "id": "thengal-manor",
+    "name": "Thengal Manor (Thengal Bhawan)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Colonial-era heritage mansion built in 1929 by Rai Bahadur Siva Prasad Barooah in Jalukonibari village. Site where Assam's first daily newspaper Dainik Batori was launched in 1935; now operates as a heritage hotel.",
+    "coordinates": {
+      "lat": 26.641,
+      "lon": 94.191
+    },
+    "tags": ["heritage", "colonial", "mansion", "hotel", "history"],
+    "facts": [
+      "Built in 1929 by tea planter and philanthropist Siva Prasad Barooah.",
+      "Birthplace of Dainik Batori, Assam's first Assamese daily newspaper (1935).",
+      "Located about 12-15 km from Jorhat in Jalukonibari / Thengal Gaon.",
+      "Restored after the 1950 earthquake; features period architecture and gardens."
+    ]
+  },
+  {
+    "id": "nimati-ghat",
+    "name": "Nimati Ghat",
+    "state": "Assam",
+    "category": "other",
+    "description": "Principal mainland ferry terminal on the south bank of the Brahmaputra River, serving as the main gateway for passenger and vehicle ferries to Majuli Island.",
+    "coordinates": {
+      "lat": 26.841,
+      "lon": 94.246
+    },
+    "tags": ["ferry", "river", "gateway", "brahmaputra", "majuli"],
+    "facts": [
+      "Main embarkation point for ferries to Majuli, about 12-20 km from Jorhat town.",
+      "Offers scenic views of the Brahmaputra and river transport activity.",
+      "Important for both local commerce and tourism access to Majuli satras.",
+      "Winter months attract migratory birds in the vicinity."
+    ]
+  },
+  {
+    "id": "jorhat-science-centre-planetarium",
+    "name": "Jorhat Science Centre and Planetarium",
+    "state": "Assam",
+    "category": "other",
+    "description": "Modern science centre and planetarium near Rajmao Pukhuri, featuring interactive exhibits including a 'Story of Oil' gallery, outdoor science park, and digital planetarium shows.",
+    "coordinates": {
+      "lat": 26.756,
+      "lon": 94.210
+    },
+    "tags": ["science", "planetarium", "education", "family"],
+    "facts": [
+      "Established around 2013 by Assam Science & Technology Department with National Council of Science Museums.",
+      "Located in Atilagaon / near Rajmao Pukhuri in Jorhat town.",
+      "Offers planetarium shows and interactive science exhibits popular with students and families.",
+      "Open most days with modest entry fees."
+    ]
+  },
+  {
+    "id": "jorhat-gymkhana-club",
+    "name": "Jorhat Gymkhana Club",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic sports club established in 1876, featuring one of Asia's oldest golf courses (9-hole), cricket ground, polo facilities, and colonial-era clubhouse. Venue for traditional Jorhat Races.",
+    "coordinates": {
+      "lat": 26.7326,
+      "lon": 94.2223
+    },
+    "tags": ["heritage", "golf", "colonial", "sports", "club"],
+    "facts": [
+      "Established in 1876; golf course ranks among the oldest in Asia.",
+      "Located on Club Road in Jorhat.",
+      "Hosts annual horse races and various sports including cricket and tennis.",
+      "Preserves colonial-era sporting and social history of tea planters."
+    ]
+  }
+]
