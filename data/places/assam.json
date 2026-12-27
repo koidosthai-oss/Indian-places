@@ -1,1 +1,182 @@
-PLACEHOLDER_TO_BE_REPLACED
+[
+  {
+    "id": "tezpur-town-sonitpur",
+    "name": "Tezpur Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Sonitpur and cultural capital of Assam on the north bank of the Brahmaputra, known for its parks, ancient ruins, temples and associations with the legend of Usha and Aniruddha.",
+    "coordinates": {
+      "lat": 26.633,
+      "lon": 92.8
+    },
+    "tags": ["headquarters", "gateway", "cultural-capital", "brahmaputra"],
+    "facts": [
+      "HQ of Sonitpur district",
+      "Also known as the City of Eternal Romance",
+      "Base for Nameri National Park and nearby sanctuaries",
+      "About 180 km from Guwahati"
+    ]
+  },
+  {
+    "id": "agnigarh-hill-sonitpur",
+    "name": "Agnigarh Hill",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Hillock on the banks of the Brahmaputra associated with the legend of Princess Usha and Aniruddha. Site of the fire-fortress built by King Banasura, now a popular viewpoint and park with stairs and landscaped areas.",
+    "coordinates": {
+      "lat": 26.61735,
+      "lon": 92.80233
+    },
+    "tags": ["legend", "viewpoint", "heritage", "usha-aniruddha", "park"],
+    "facts": [
+      "Name means fortress of fire",
+      "Linked to Krishna and Banasura mythology",
+      "Offers views of the Brahmaputra and Kolia Bhomora Bridge",
+      "Coordinates from OSM/Wikidata"
+    ]
+  },
+  {
+    "id": "chitralekha-udyan-cole-park-sonitpur",
+    "name": "Chitralekha Udyan (Cole Park)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Picturesque public park established in 1906 by British Deputy Commissioner Mr. Cole, featuring ancient stone pillars and sculptures from Bamuni Hills, a lake for boating, walkways and recreational facilities.",
+    "coordinates": {
+      "lat": 26.6182,
+      "lon": 92.7938
+    },
+    "tags": ["park", "boating", "heritage-sculptures", "cole", "recreation"],
+    "facts": [
+      "Established 1906 by Mr. Cole",
+      "Renovated in 1996",
+      "Contains remnants from Bamuni Hills and replica of Bhomoraguri inscription",
+      "Located in central Tezpur near Mahabhairab"
+    ]
+  },
+  {
+    "id": "da-parbatia-temple-sonitpur",
+    "name": "Da Parbatia Temple Ruins",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Archaeological site a few kilometres west of Tezpur featuring the finest and oldest specimen of sculptural art in Assam: a 6th-century stone door frame with Gupta-style carvings of Ganga and Yamuna, overlying later Ahom-period temple ruins.",
+    "coordinates": {
+      "lat": 26.631,
+      "lon": 92.757
+    },
+    "tags": ["archaeology", "gupta", "door-frame", "asi", "heritage"],
+    "facts": [
+      "6th-century door frame considered finest in Assam",
+      "Protected by ASI under Ancient Monuments Act",
+      "Excavations in 1924 revealed the antiquity",
+      "Located near west Tezpur on PWD road"
+    ]
+  },
+  {
+    "id": "mahabhairab-temple-sonitpur",
+    "name": "Mahabhairab Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple on a hillock in northern Tezpur, traditionally established by King Banasura. Originally stone-built, now concrete; features a living-stone lingam and is a major local pilgrimage site especially during Sivaratri.",
+    "coordinates": {
+      "lat": 26.63417,
+      "lon": 92.79639
+    },
+    "tags": ["temple", "shiva", "banasura", "pilgrimage", "sivaratri"],
+    "facts": [
+      "Believed founded by King Banasura",
+      "Managed by Government of Assam",
+      "Elevation about 80 m",
+      "Coordinates from Wikipedia"
+    ]
+  },
+  {
+    "id": "padum-pukhuri-sonitpur",
+    "name": "Padum Pukhuri",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Beautiful lotus pond (Padum Pukhuri) in Tezpur with a central island park connected by an iron bridge, featuring a musical fountain, pathways and boating facilities.",
+    "coordinates": {
+      "lat": 26.6224,
+      "lon": 92.7918
+    },
+    "tags": ["lake", "island", "boating", "park", "lotus-pond"],
+    "facts": [
+      "Literally means lotus pond",
+      "Island developed into a park with musical fountain",
+      "Iron bridge connects to the island",
+      "Popular family picnic spot in central Tezpur"
+    ]
+  },
+  {
+    "id": "nameri-national-park-sonitpur",
+    "name": "Nameri National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "National park and tiger reserve in the foothills of the Eastern Himalayas in Sonitpur district, covering 200 km\u00b2. Shares boundary with Pakke Tiger Reserve in Arunachal Pradesh; famous for white-winged wood duck, elephants, tigers and golden mahseer fishing on the Jia-Bharali River.",
+    "coordinates": {
+      "lat": 27.01,
+      "lon": 92.79
+    },
+    "tags": ["national-park", "tiger-reserve", "wildlife", "white-winged-wood-duck", "angling"],
+    "facts": [
+      "Declared national park in 1998; tiger reserve in 2000",
+      "Area 200 km\u00b2 core",
+      "About 35 km from Tezpur",
+      "Coordinates from Wikipedia (27.01000, 92.79000)"
+    ]
+  },
+  {
+    "id": "burachapori-wildlife-sanctuary-sonitpur",
+    "name": "Burachapori Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary of 44.06 km\u00b2 on the south bank of the Brahmaputra in Sonitpur, forming part of the Laokhowa-Burachapori ecosystem and a notified buffer of Kaziranga Tiger Reserve. Habitat for rhinoceros, tiger, Bengal florican and migratory birds.",
+    "coordinates": {
+      "lat": 26.51472,
+      "lon": 92.69278
+    },
+    "tags": ["wildlife-sanctuary", "rhino", "kaziranga-buffer", "birds", "brahmaputra"],
+    "facts": [
+      "Area 44.06 sq km",
+      "Established as sanctuary in 1995 (reserved forest 1974)",
+      "About 40 km from Tezpur",
+      "Coordinates from Wikipedia"
+    ]
+  },
+  {
+    "id": "sonai-rupai-wildlife-sanctuary-sonitpur",
+    "name": "Sonai Rupai Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary of about 175\u2013220 km\u00b2 along the foothills of the Himalayas in northwestern Sonitpur, sharing border with Arunachal Pradesh. Home to tiger, elephant, gaur, white-winged wood duck and other species.",
+    "coordinates": {
+      "lat": 26.89417,
+      "lon": 92.34583
+    },
+    "tags": ["wildlife-sanctuary", "foothills", "elephant", "tiger", "wood-duck"],
+    "facts": [
+      "Declared sanctuary in 1998",
+      "About 52 km from Tezpur",
+      "Part of Nameri Tiger Reserve landscape as satellite core",
+      "Coordinates from Wikipedia"
+    ]
+  },
+  {
+    "id": "kolia-bhomora-setu-sonitpur",
+    "name": "Kolia Bhomora Setu",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "3.015 km long pre-stressed concrete road bridge over the Brahmaputra River connecting Tezpur in Sonitpur on the north bank with Kaliabor in Nagaon on the south bank. Completed in 1987 and named after Ahom general Kolia Bhomora Phukan.",
+    "coordinates": {
+      "lat": 26.5986,
+      "lon": 92.8583
+    },
+    "tags": ["bridge", "brahmaputra", "heritage", "connectivity", "ahom"],
+    "facts": [
+      "Length 3015 metres",
+      "Opened in 1987",
+      "Carries NH-715",
+      "A parallel new bridge opened in 2022"
+    ]
+  }
+]
