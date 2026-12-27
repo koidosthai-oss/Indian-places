@@ -1,1 +1,326 @@
-PLACEHOLDER
+[
+  {
+    "id": "tezpur-town-sonitpur",
+    "name": "Tezpur Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Sonitpur and cultural capital of Assam on the north bank of the Brahmaputra, known for its parks, ancient ruins, temples and associations with the legend of Usha and Aniruddha.",
+    "coordinates": {
+      "lat": 26.633,
+      "lon": 92.8
+    },
+    "tags": ["headquarters", "gateway", "cultural-capital", "brahmaputra"],
+    "facts": [
+      "HQ of Sonitpur district",
+      "Also known as the City of Eternal Romance",
+      "Base for Nameri National Park and nearby sanctuaries",
+      "About 180 km from Guwahati"
+    ]
+  },
+  {
+    "id": "agnigarh-hill-sonitpur",
+    "name": "Agnigarh Hill",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Hillock on the banks of the Brahmaputra associated with the legend of Princess Usha and Aniruddha. Site of the fire-fortress built by King Banasura, now a popular viewpoint and park with stairs and landscaped areas.",
+    "coordinates": {
+      "lat": 26.61735,
+      "lon": 92.80233
+    },
+    "tags": ["legend", "viewpoint", "heritage", "usha-aniruddha", "park"],
+    "facts": [
+      "Name means fortress of fire",
+      "Linked to Krishna and Banasura mythology",
+      "Offers views of the Brahmaputra and Kolia Bhomora Bridge",
+      "Coordinates from OSM/Wikidata"
+    ]
+  },
+  {
+    "id": "chitralekha-udyan-cole-park-sonitpur",
+    "name": "Chitralekha Udyan (Cole Park)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Picturesque public park established in 1906 by British Deputy Commissioner Mr. Cole, featuring ancient stone pillars and sculptures from Bamuni Hills, a lake for boating, walkways and recreational facilities.",
+    "coordinates": {
+      "lat": 26.6182,
+      "lon": 92.7938
+    },
+    "tags": ["park", "boating", "heritage-sculptures", "cole", "recreation"],
+    "facts": [
+      "Established 1906 by Mr. Cole",
+      "Renovated in 1996",
+      "Contains remnants from Bamuni Hills and replica of Bhomoraguri inscription",
+      "Located in central Tezpur near Mahabhairab"
+    ]
+  },
+  {
+    "id": "da-parbatia-temple-sonitpur",
+    "name": "Da Parbatia Temple Ruins",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Archaeological site a few kilometres west of Tezpur featuring the finest and oldest specimen of sculptural art in Assam: a 6th-century stone door frame with Gupta-style carvings of Ganga and Yamuna, overlying later Ahom-period temple ruins.",
+    "coordinates": {
+      "lat": 26.631,
+      "lon": 92.757
+    },
+    "tags": ["archaeology", "gupta", "door-frame", "asi", "heritage"],
+    "facts": [
+      "6th-century door frame considered finest in Assam",
+      "Protected by ASI under Ancient Monuments Act",
+      "Excavations in 1924 revealed the antiquity",
+      "Located near west Tezpur on PWD road"
+    ]
+  },
+  {
+    "id": "mahabhairab-temple-sonitpur",
+    "name": "Mahabhairab Temple",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple on a hillock in northern Tezpur, traditionally established by King Banasura. Originally stone-built, now concrete; features a living-stone lingam and is a major local pilgrimage site especially during Sivaratri.",
+    "coordinates": {
+      "lat": 26.63417,
+      "lon": 92.79639
+    },
+    "tags": ["temple", "shiva", "banasura", "pilgrimage", "sivaratri"],
+    "facts": [
+      "Believed founded by King Banasura",
+      "Managed by Government of Assam",
+      "Elevation about 80 m",
+      "Coordinates from Wikipedia"
+    ]
+  },
+  {
+    "id": "padum-pukhuri-sonitpur",
+    "name": "Padum Pukhuri",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Beautiful lotus pond (Padum Pukhuri) in Tezpur with a central island park connected by an iron bridge, featuring a musical fountain, pathways and boating facilities.",
+    "coordinates": {
+      "lat": 26.6224,
+      "lon": 92.7918
+    },
+    "tags": ["lake", "island", "boating", "park", "lotus-pond"],
+    "facts": [
+      "Literally means lotus pond",
+      "Island developed into a park with musical fountain",
+      "Iron bridge connects to the island",
+      "Popular family picnic spot in central Tezpur"
+    ]
+  },
+  {
+    "id": "nameri-national-park-sonitpur",
+    "name": "Nameri National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "National park and tiger reserve in the foothills of the Eastern Himalayas in Sonitpur district, covering 200 km\u00b2. Shares boundary with Pakke Tiger Reserve in Arunachal Pradesh; famous for white-winged wood duck, elephants, tigers and golden mahseer fishing on the Jia-Bharali River.",
+    "coordinates": {
+      "lat": 27.01,
+      "lon": 92.79
+    },
+    "tags": ["national-park", "tiger-reserve", "wildlife", "white-winged-wood-duck", "angling"],
+    "facts": [
+      "Declared national park in 1998; tiger reserve in 2000",
+      "Area 200 km\u00b2 core",
+      "About 35 km from Tezpur",
+      "Coordinates from Wikipedia (27.01000, 92.79000)"
+    ]
+  },
+  {
+    "id": "burachapori-wildlife-sanctuary-sonitpur",
+    "name": "Burachapori Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary of 44.06 km\u00b2 on the south bank of the Brahmaputra in Sonitpur, forming part of the Laokhowa-Burachapori ecosystem and a notified buffer of Kaziranga Tiger Reserve. Habitat for rhinoceros, tiger, Bengal florican and migratory birds.",
+    "coordinates": {
+      "lat": 26.51472,
+      "lon": 92.69278
+    },
+    "tags": ["wildlife-sanctuary", "rhino", "kaziranga-buffer", "birds", "brahmaputra"],
+    "facts": [
+      "Area 44.06 sq km",
+      "Established as sanctuary in 1995 (reserved forest 1974)",
+      "About 40 km from Tezpur",
+      "Coordinates from Wikipedia"
+    ]
+  },
+  {
+    "id": "sonai-rupai-wildlife-sanctuary-sonitpur",
+    "name": "Sonai Rupai Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary of about 175\u2013220 km\u00b2 along the foothills of the Himalayas in northwestern Sonitpur, sharing border with Arunachal Pradesh. Home to tiger, elephant, gaur, white-winged wood duck and other species.",
+    "coordinates": {
+      "lat": 26.89417,
+      "lon": 92.34583
+    },
+    "tags": ["wildlife-sanctuary", "foothills", "elephant", "tiger", "wood-duck"],
+    "facts": [
+      "Declared sanctuary in 1998",
+      "About 52 km from Tezpur",
+      "Part of Nameri Tiger Reserve landscape as satellite core",
+      "Coordinates from Wikipedia"
+    ]
+  },
+  {
+    "id": "kolia-bhomora-setu-sonitpur",
+    "name": "Kolia Bhomora Setu",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "3.015 km long pre-stressed concrete road bridge over the Brahmaputra River connecting Tezpur in Sonitpur on the north bank with Kaliabor in Nagaon on the south bank. Completed in 1987 and named after Ahom general Kolia Bhomora Phukan.",
+    "coordinates": {
+      "lat": 26.5986,
+      "lon": 92.8583
+    },
+    "tags": ["bridge", "brahmaputra", "heritage", "connectivity", "ahom"],
+    "facts": [
+      "Length 3015 metres",
+      "Opened in 1987",
+      "Carries NH-715",
+      "A parallel new bridge opened in 2022"
+    ]
+  },
+  {
+    "id": "kaziranga-national-park-golaghat",
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "UNESCO World Heritage Site and tiger reserve spanning Golaghat, Nagaon and other districts, famous for the world's largest population of one-horned rhinoceroses, elephants, wild water buffalo, swamp deer and tigers. Offers jeep and elephant safaris across ranges including Kohora (Central) and Bagori (Western) in Golaghat.",
+    "coordinates": {
+      "lat": 26.667,
+      "lon": 93.35
+    },
+    "tags": ["unesco", "rhino", "tiger-reserve", "safari", "world-heritage"],
+    "facts": [
+      "Declared national park in 1974; UNESCO in 1985",
+      "Holds about two-thirds of world's one-horned rhinos",
+      "Administrative HQ at Bokakhat in Golaghat district",
+      "Best season November to April"
+    ]
+  },
+  {
+    "id": "golaghat-town-assam",
+    "name": "Golaghat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Golaghat on the banks of the Dhansiri River, a historic town and gateway to Kaziranga with colonial-era buildings, tea gardens, and cultural sites.",
+    "coordinates": {
+      "lat": 26.524,
+      "lon": 93.963
+    },
+    "tags": ["headquarters", "gateway", "tea", "historic"],
+    "facts": [
+      "HQ of Golaghat district since 1987",
+      "Connected by NH-37 and rail via Furkating",
+      "About 280 km from Guwahati",
+      "Known for tea production and proximity to Kaziranga"
+    ]
+  },
+  {
+    "id": "negheriting-shiva-doul-golaghat",
+    "name": "Negheriting Shiva Doul",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Ancient Shiva temple on a hillock near Dergaon, originally from the 8th-9th century Kachari period and rebuilt in 1765 by Ahom king Rajeswar Singha. Features a Panchayatana layout with subsidiary shrines to Vishnu, Ganesha, Surya and Durga, and a large Banalinga.",
+    "coordinates": {
+      "lat": 26.73468,
+      "lon": 94.00522
+    },
+    "tags": ["temple", "shiva", "ahom", "panchayatana", "asi"],
+    "facts": [
+      "Rebuilt 1765 by Rajeswar Singha",
+      "Protected national monument",
+      "About 1.5 km north of NH-37 at Dergaon",
+      "Home to a population of rhesus monkeys"
+    ]
+  },
+  {
+    "id": "deopahar-archaeological-site-golaghat",
+    "name": "Deopahar Archaeological Site",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Archaeological ruins of a 10th-11th century stone temple complex on a hillock near Numaligarh, featuring carved sculptures and remnants within the Deopani Reserve Forest. Offers views over tea estates and forests.",
+    "coordinates": {
+      "lat": 26.60222,
+      "lon": 93.73111
+    },
+    "tags": ["archaeology", "ruins", "temple", "numaligarh", "heritage"],
+    "facts": [
+      "Dated to 10th-11th century",
+      "Part of Deopani Reserve Forest",
+      "About 5 km from Numaligarh Refinery",
+      "Protected archaeological park with site museum"
+    ]
+  },
+  {
+    "id": "athkhelia-namghar-golaghat",
+    "name": "Athkhelia Namghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Prominent Vaishnavite Namghar (prayer hall) at Bosa Gaon near the confluence of Ghiladhari, Matrang and Kakodonga rivers, established in 1681 by Ahom king Gadapani. A major pilgrimage site for Assamese devotees.",
+    "coordinates": {
+      "lat": 26.47,
+      "lon": 94.09
+    },
+    "tags": ["namghar", "vaishnavite", "pilgrimage", "ahom", "confluence"],
+    "facts": [
+      "Built in 1681 by Gadapani",
+      "Located about 18-20 km from Golaghat town",
+      "Also known as Sri Sri Athkheliya Namghar",
+      "Site of annual festivals and cultural events"
+    ]
+  },
+  {
+    "id": "birangana-sadhoni-kalakshetra-golaghat",
+    "name": "Birangana Sadhoni Kalakshetra",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Cultural and recreational complex in Selengi Gaon near Golaghat town, dedicated to the last Chutiya queen Sati Sadhani. Features a life-size statue, auditoriums, boating lake, children's park and amusement facilities.",
+    "coordinates": {
+      "lat": 26.53,
+      "lon": 93.97
+    },
+    "tags": ["cultural", "heritage", "park", "statue", "sati-sadhani"],
+    "facts": [
+      "Named after Chutiya queen Sati Sadhani",
+      "Development started in 2009 by Government of Assam",
+      "About 3 km from Golaghat town",
+      "Includes open-air auditorium and boating facilities"
+    ]
+  },
+  {
+    "id": "nambor-doigrung-wildlife-sanctuary-golaghat",
+    "name": "Nambor-Doigrung Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary of about 97 km\u00b2 in three blocks in Golaghat district, adjoining Nambor and Garampani areas. Known for hot water springs, orchids, and wildlife including rhinos and elephants in the broader landscape.",
+    "coordinates": {
+      "lat": 26.4185,
+      "lon": 93.8728
+    },
+    "tags": ["wildlife-sanctuary", "hot-spring", "orchids", "forest"],
+    "facts": [
+      "Area approximately 97 sq km across blocks",
+      "Part of larger Nambor complex with Karbi Anglong",
+      "Features hot water springs and seasonal waterfalls",
+      "About 25-35 km from Golaghat town"
+    ]
+  },
+  {
+    "id": "bokakhat-town-golaghat",
+    "name": "Bokakhat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "Town and administrative centre for Kaziranga National Park in Golaghat district, serving as the primary gateway for visitors to the eastern and central ranges with lodges, markets and safari booking facilities.",
+    "coordinates": {
+      "lat": 26.63,
+      "lon": 93.61
+    },
+    "tags": ["gateway", "kaziranga", "town", "safari-base"],
+    "facts": [
+      "HQ of Eastern Assam Wildlife Division",
+      "About 21 km from Kohora range",
+      "Main entry point for many Kaziranga visitors",
+      "Connected by NH-37"
+    ]
+  }
+]
