@@ -1,1 +1,182 @@
-PLACEHOLDER
+[
+  {
+    "id": "jorhat-town",
+    "name": "Jorhat Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and cultural capital of Assam, known as the Tea Capital, serving as the last capital of the Ahom kingdom and gateway to Majuli and tea gardens.",
+    "coordinates": {
+      "lat": 26.75,
+      "lon": 94.22
+    },
+    "tags": ["headquarters", "tea-capital", "cultural", "ahom", "gateway"],
+    "facts": [
+      "Last capital of the Ahom dynasty until 1824",
+      "Known as Cultural Capital of Assam and Tea Capital",
+      "Home to Assam Agricultural University and Tocklai Institute",
+      "Nearest airport Rowriah and railhead for Upper Assam"
+    ]
+  },
+  {
+    "id": "hoollongapar-gibbon-wildlife-sanctuary",
+    "name": "Hoollongapar Gibbon Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Isolated evergreen forest sanctuary near Mariani, the only place in India to see the western hoolock gibbon, India's sole ape species, along with other primates and birds.",
+    "coordinates": {
+      "lat": 26.7167,
+      "lon": 94.3833
+    },
+    "tags": ["gibbon", "primate", "sanctuary", "wildlife", "hoolock"],
+    "facts": [
+      "Established as sanctuary in 1997; former Hollongapar Reserve Forest from 1881",
+      "Covers about 21 sq km of semi-evergreen forest",
+      "Home to western hoolock gibbon, capped langur, and Bengal slow loris",
+      "Located about 20-25 km from Jorhat town near Mariani"
+    ]
+  },
+  {
+    "id": "tocklai-tea-research-institute",
+    "name": "Tocklai Tea Research Institute",
+    "state": "Assam",
+    "category": "other",
+    "description": "World's oldest and largest tea research institute, founded in 1911 at Cinnamara, advancing tea cultivation, processing, and quality for Northeast India estates.",
+    "coordinates": {
+      "lat": 26.729,
+      "lon": 94.228
+    },
+    "tags": ["tea", "research", "institute", "colonial", "museum"],
+    "facts": [
+      "Established 1911 as Tocklai Experimental Station",
+      "Managed by Tea Research Association; has tea museum and model factory",
+      "Located on southeast edge of Jorhat near Club Road",
+      "Supports over 1000 tea estates across Northeast"
+    ]
+  },
+  {
+    "id": "dhekiakhowa-bornamghar",
+    "name": "Dhekiakhowa Bornamghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite naamghar established by Madhavdeva in the 15th-16th century, renowned for an earthen lamp that has burned continuously for centuries.",
+    "coordinates": {
+      "lat": 26.47,
+      "lon": 94.19
+    },
+    "tags": ["naamghar", "vaishnavite", "madhavdeva", "lamp", "pilgrimage"],
+    "facts": [
+      "Founded by Mahapurush Madhavdeva around 1461-1528",
+      "Continuous burning lamp since its kindling by the saint",
+      "Located about 15 km east of Jorhat near NH-37",
+      "Important centre for Neo-Vaishnavite practices and community events"
+    ]
+  },
+  {
+    "id": "lachit-borphukan-maidam",
+    "name": "Lachit Borphukan's Maidam",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Memorial and burial mound of Ahom general Lachit Borphukan, who led the victory against Mughals at the Battle of Saraighat in 1671, located near Meleng.",
+    "coordinates": {
+      "lat": 26.7828,
+      "lon": 94.3245
+    },
+    "tags": ["maidam", "ahom", "memorial", "saraighat", "heritage"],
+    "facts": [
+      "Constructed in 1672 by Swargadeo Udayaditya Singha after Lachit's death",
+      "Honours the hero of the Battle of Saraighat",
+      "Located about 15-16 km from Jorhat town at Gohain Gaon",
+      "Site of recent large statue and development as heritage complex"
+    ]
+  },
+  {
+    "id": "nimati-ghat",
+    "name": "Nimati Ghat",
+    "state": "Assam",
+    "category": "other",
+    "description": "Principal ferry terminal on the Brahmaputra River, main gateway for passenger and vehicle ferries to Majuli, the world's largest river island.",
+    "coordinates": {
+      "lat": 26.86,
+      "lon": 94.24
+    },
+    "tags": ["ferry", "brahmaputra", "majuli", "ghat", "gateway"],
+    "facts": [
+      "About 12-20 km north of Jorhat town",
+      "Daily ferries to Majuli operated by inland waterways",
+      "Scenic river views and local market activity",
+      "Key access point for tourism to Majuli satras"
+    ]
+  },
+  {
+    "id": "jorhat-science-centre-planetarium",
+    "name": "Jorhat Science Centre & Planetarium",
+    "state": "Assam",
+    "category": "other",
+    "description": "Educational science centre and digital planetarium near Rajmao Pukhuri, featuring interactive exhibits, oil industry gallery, and astronomy shows.",
+    "coordinates": {
+      "lat": 26.756,
+      "lon": 94.210
+    },
+    "tags": ["science", "planetarium", "education", "museum", "family"],
+    "facts": [
+      "Inaugurated in 2013 by National Council of Science Museums",
+      "Includes interactive galleries and computerized planetarium dome",
+      "Located in Atilagaon area of Jorhat",
+      "Popular for school groups and families"
+    ]
+  },
+  {
+    "id": "jorhat-gymkhana-club",
+    "name": "Jorhat Gymkhana Club",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic colonial sports club established in 1876, featuring one of Asia's oldest golf courses, polo grounds, racecourse, and other facilities.",
+    "coordinates": {
+      "lat": 26.7326,
+      "lon": 94.2223
+    },
+    "tags": ["gymkhana", "golf", "colonial", "heritage", "sports"],
+    "facts": [
+      "Founded in 1876 by D. Slimmons",
+      "Hosts annual horse races since 1877 and 9-hole golf course",
+      "Third oldest golf club in India",
+      "Located on Club Road, about 4 km from town centre"
+    ]
+  },
+  {
+    "id": "bongal-pukhuri",
+    "name": "Bongal Pukhuri",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic Ahom-era man-made tank near Na-Ali, associated with the assassination of Badan Chandra Borphukan and local folklore about its waters.",
+    "coordinates": {
+      "lat": 26.745,
+      "lon": 94.213
+    },
+    "tags": ["tank", "ahom", "pond", "heritage", "folklore"],
+    "facts": [
+      "Excavated around 1819-20 linked to events involving Rupsing Bongal",
+      "Located near Club Road and Na-Ali in Jorhat",
+      "Traditional belief that water was not used for drinking due to history",
+      "Scenic spot for walks amid urban development"
+    ]
+  },
+  {
+    "id": "thengal-bhawan",
+    "name": "Thengal Bhawan (Thengal Manor)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Colonial-era mansion near Titabor built by Rai Bahadur Siva Prasad Barooah, site of the first Assamese daily newspaper Dainik Batori, now a heritage hotel.",
+    "coordinates": {
+      "lat": 26.641,
+      "lon": 94.191
+    },
+    "tags": ["mansion", "heritage", "newspaper", "colonial", "hotel"],
+    "facts": [
+      "Built in 1880 by Siva Prasad Barooah",
+      "Published first Assamese daily newspaper from a village setting",
+      "Located at Jalukonibari near Titabor, about 20 km from Jorhat",
+      "Functions as heritage hotel with colonial architecture and grounds"
+    ]
+  }
+]
