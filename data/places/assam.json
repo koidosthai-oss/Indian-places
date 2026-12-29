@@ -1,1 +1,146 @@
-PLACEHOLDER_FOR_CONTENT
+[
+  {
+    "id": "charaideo-moidams",
+    "name": "Charaideo Moidams (Maidams)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "UNESCO World Heritage Site (inscribed 2024) consisting of about 90 royal burial mounds of the Tai-Ahom dynasty, the first capital of the Ahoms established by Chaolung Sukaphaa in the 13th century. Hemispherical earthen mounds cover vaulted chambers where kings, queens and royals were interred with belongings; often called the Pyramids of Assam.",
+    "coordinates": {
+      "lat": 26.94194,
+      "lon": 94.87611
+    },
+    "tags": ["unesco", "ahom", "burial-mounds", "heritage", "pyramids"],
+    "facts": [
+      "First cultural World Heritage Site from Northeast India and Assam’s third overall (after Kaziranga and Manas).",
+      "Core zone ~95-96.5 hectares with ~90 best-preserved royal moidams; hundreds more exist across Upper Assam.",
+      "About 28-30 km east of Sivasagar town; open roughly 9:30 AM–5 PM with trails and visitor centre.",
+      "Site of Me-Dam-Me-Phi ancestor worship festival on 31 January; remains a living sacred landscape."
+    ]
+  },
+  {
+    "id": "sonari-town",
+    "name": "Sonari Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Charaideo district, a mid-sized town on the historic Dhodar Ali road. Serves as the administrative and commercial base for exploring Ahom heritage sites, tea gardens and the UNESCO Moidams nearby.",
+    "coordinates": {
+      "lat": 27.026,
+      "lon": 95.016
+    },
+    "tags": ["town", "district-hq", "dhodar-ali", "gateway"],
+    "facts": [
+      "Headquarters of Charaideo district (created 2015 from Sivasagar).",
+      "Located on the centuries-old Dhodar Ali; nearest rail at Bhojo (~3 km).",
+      "Elevation around 97 m; population of the municipal area roughly 17–27 thousand.",
+      "Gateway to Charaideo Moidams (about 15–20 km) and surrounding Ahom sites."
+    ]
+  },
+  {
+    "id": "borpatra-pukhuri",
+    "name": "Borpatra Pukhuri (Raja Pukhuri)",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic large Ahom-era water tank located about 2.5 km east of Sonari town on the northern side of the Dhodar Ali. Excavated under Swargadeo Gadadhar Singha and associated with Borpatra Gohain; also known as Raja Pukhuri.",
+    "coordinates": {
+      "lat": 27.0313,
+      "lon": 95.0612
+    },
+    "tags": ["tank", "ahom", "pukhuri", "heritage", "water-body"],
+    "facts": [
+      "Excavated during the reign of Ahom king Gadadhar Singha as a gesture linked to Borpatra Gohain.",
+      "About 2.5 km east of Sonari along historic Dhodar Ali.",
+      "Represents Ahom hydraulic engineering and royal water management.",
+      "Nearby historic market activity once centred around the tank."
+    ]
+  },
+  {
+    "id": "chalapathar-shyam-gaon-monastery",
+    "name": "Chalapathar (Cholapathar) Shyam Gaon Buddhist Monastery",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "One of the oldest Buddhist monasteries in Assam, serving the Tai-Khamyang (Shyam) community in Chalapathar Shyam Gaon near Sonari. Original establishment around 1901; permanent Thai-style structure completed in 1993 with cultural centre, Pali school and library.",
+    "coordinates": {
+      "lat": 27.028,
+      "lon": 94.909
+    },
+    "tags": ["monastery", "buddhist", "tai-khamyang", "spiritual", "thai-style"],
+    "facts": [
+      "One of the oldest Buddhist temples in Assam; associated with Tai-Khamyang community.",
+      "Original foundation ~1901; present building completed 1993 in Thai architectural style.",
+      "Complex includes cultural centre, Pali school and historic Chala Jnanodaya Library.",
+      "About 15 km from Sonari and 40 km from Sivasagar."
+    ]
+  },
+  {
+    "id": "haridev-bornamghar",
+    "name": "Sri Sri Haridev Bornamghar",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite Namghar (prayer hall) established in 1662 in the name of Mahapurush Haridev. Important centre of Ekasarana Dharma and neo-Vaishnavite tradition in the Charaideo area.",
+    "coordinates": {
+      "lat": 27.0723,
+      "lon": 95.1902
+    },
+    "tags": ["namghar", "vaishnavite", "haridev", "spiritual", "heritage"],
+    "facts": [
+      "Established in 1662 in the name of Mahapurush Sri Sri Haridev.",
+      "Continuing centre of congregational Naam-Prasanga and Ekasarana Dharma practice.",
+      "Located in the broader Charaideo cultural landscape near Sonari.",
+      "Represents over 350 years of continuous Vaishnavite tradition in Upper Assam."
+    ]
+  },
+  {
+    "id": "historical-borhat-bazar",
+    "name": "Historical Borhat Bazar",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Historic market area in Borhat known during Ahom rule as a centre for mineral salt trade and exchange with hill communities. The name derives from ‘Bor’ (big) + ‘hat’ (market); continues as a local weekly market amid tea gardens.",
+    "coordinates": {
+      "lat": 27.164,
+      "lon": 95.276
+    },
+    "tags": ["market", "ahom", "salt-trade", "heritage", "borhat"],
+    "facts": [
+      "During Ahom period, known as a place for finding and trading mineral salt.",
+      "Historic trading point with Naga and other hill communities.",
+      "Located near Borhat in eastern Charaideo; railway station nearby.",
+      "Surrounded by tea gardens; retains commercial heritage character."
+    ]
+  },
+  {
+    "id": "dilighat",
+    "name": "Dilighat (Dilli Ghat)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Scenic riverside picnic and nature spot on the banks of the Dili (Dilhi/Disang) river near the Namrup–Borhat border area. Popular for picnics, rock formations, forests and tea-garden views in the Patkai foothills.",
+    "coordinates": {
+      "lat": 27.1426,
+      "lon": 95.366
+    },
+    "tags": ["riverside", "picnic", "nature", "dilli-river", "offbeat"],
+    "facts": [
+      "Officially listed among Charaideo places of interest on the banks of the Dili/Disang.",
+      "Favourite local destination for picnics especially in winter and New Year.",
+      "Features river-bed rocks, forests and surrounding tea gardens near Patkai foothills.",
+      "Border area note: often associated with Namrup (Dibrugarh) but listed under Charaideo."
+    ]
+  },
+  {
+    "id": "charaideo-assam-arunachal-border",
+    "name": "Assam–Arunachal Pradesh Border Area (Charaideo)",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Eastern border stretches of Charaideo district adjoining Arunachal Pradesh (and Nagaland), offering offbeat access to foothill landscapes, forests and cultural interface zones near Borhat and Sapekhati.",
+    "coordinates": {
+      "lat": 27.14,
+      "lon": 95.28
+    },
+    "tags": ["border", "offbeat", "foothills", "nature"],
+    "facts": [
+      "Officially noted as a place of interest on the Charaideo district portal.",
+      "Eastern edge near Borhat provides views toward Arunachal foothills.",
+      "Part of the broader Upper Assam–Patkai cultural and ecological transition zone.",
+      "Suitable for offbeat exploration combined with Borhat and Dilighat."
+    ]
+  }
+]
