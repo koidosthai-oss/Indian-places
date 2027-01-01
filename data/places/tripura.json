@@ -1,1 +1,178 @@
-CONTENT_FROM_FILE
+[
+  {
+    "id": "ujjayanta-palace-agartala",
+    "name": "Ujjayanta Palace",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Former royal palace of the Manikya dynasty built by Maharaja Radha Kishore Manikya between 1899 and 1901, now housing the Tripura State Museum. Features mixed Indo-Saracenic and European architecture with three domes, the central one 86 feet high, set amid Mughal-style gardens and lakes in the heart of Agartala.",
+    "coordinates": {
+      "lat": 23.8374,
+      "lon": 91.2827
+    },
+    "tags": ["palace", "museum", "royal", "manikya", "tagore"],
+    "facts": [
+      "District: West Tripura (Agartala)",
+      "Name given by Rabindranath Tagore",
+      "Housed State Legislative Assembly until 2011",
+      "Sources: westtripura.nic.in, Wikipedia"
+    ]
+  },
+  {
+    "id": "jagannath-temple-agartala",
+    "name": "Jagannath Temple (Jagannath Bari)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "19th-century Hindu temple within the Ujjayanta Palace grounds dedicated to Jagannath, Balabhadra and Subhadra. Features distinctive octagonal base and four-story tower with orange shikharas in unique Tripura style, hosting major Rath Yatra celebrations.",
+    "coordinates": {
+      "lat": 23.8362757,
+      "lon": 91.2798885
+    },
+    "tags": ["temple", "jagannath", "palace-grounds", "rath-yatra"],
+    "facts": [
+      "District: West Tripura",
+      "Built by Maharaja Radha Kishore Manikya",
+      "Octagonal architecture blending Hindu, Buddhist and Islamic elements",
+      "Sources: Wikipedia, westtripura.nic.in"
+    ]
+  },
+  {
+    "id": "chaturdasha-devta-temple-old-agartala",
+    "name": "Chaturdasha Devta Temple (Fourteen Goddess Temple)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Historic temple in Old Agartala (Khayerpur) dedicated to the fourteen ancestral deities of the Tripuri people. Built by King Krishna Manikya around 1760-61 when the capital shifted, featuring Tripuri dome architecture; major venue for the annual Kharchi Puja festival.",
+    "coordinates": {
+      "lat": 23.8413872,
+      "lon": 91.3451919
+    },
+    "tags": ["temple", "chaturdasha", "kharchi-puja", "old-agartala", "tribal-deities"],
+    "facts": [
+      "District: West Tripura",
+      "About 6-8 km from present Agartala",
+      "Images of only the heads of the fourteen gods",
+      "Sources: Wikipedia, westtripura.nic.in, tripuratourism.gov.in"
+    ]
+  },
+  {
+    "id": "kunjaban-pushpabanta-palace",
+    "name": "Kunjaban Palace (Pushpabanta Palace)",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Former royal recreation palace built in 1917 by Maharaja Birendra Kishore Manikya on a hillock in Kunjaban, about 1 km north of Ujjayanta Palace. Served as Raj Bhavan until 2018; features Indo-Saracenic style and is associated with Rabindranath Tagore's visits and compositions.",
+    "coordinates": {
+      "lat": 23.853524,
+      "lon": 91.284766
+    },
+    "tags": ["palace", "kunjaban", "raj-bhavan", "tagore", "heritage"],
+    "facts": [
+      "District: West Tripura",
+      "Also known as Pushpabanta Palace",
+      "Being developed as a cultural museum",
+      "Sources: Wikipedia (Pushbanta Palace)"
+    ]
+  },
+  {
+    "id": "lakshmi-narayan-temple-agartala",
+    "name": "Lakshmi Narayan Temple",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Hindu temple dedicated to Lakshmi Narayana located within the Ujjayanta Palace grounds. Constructed by Maharaja Birendra Kishore Manikya during his reign (1909-1923), it serves as an important local pilgrimage site with festivals like Krishna Janmashtami.",
+    "coordinates": {
+      "lat": 23.8342332,
+      "lon": 91.2829037
+    },
+    "tags": ["temple", "lakshmi-narayan", "palace-grounds", "vaishnavite"],
+    "facts": [
+      "District: West Tripura",
+      "Founded 1909-1923 by Birendra Kishore Manikya",
+      "Adjacent to Ujjayanta Palace complex",
+      "Sources: Wikipedia"
+    ]
+  },
+  {
+    "id": "heritage-park-agartala",
+    "name": "Heritage Park",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "12-acre public park in Kunjaban inaugurated in 2012, showcasing miniature replicas of Tripura's major heritage sites including Ujjayanta Palace, Neermahal, Unakoti and others, along with natural forest and medicinal plant sections. First heritage park of its kind in Northeast India.",
+    "coordinates": {
+      "lat": 23.85589,
+      "lon": 91.28462
+    },
+    "tags": ["park", "heritage", "miniatures", "kunjaban"],
+    "facts": [
+      "District: West Tripura",
+      "Inaugurated 30 November 2012 by CM Manik Sarkar",
+      "Features Mini-Tripura section with replicas of state landmarks",
+      "Sources: tripura.gov.in, local tourism guides"
+    ]
+  },
+  {
+    "id": "benuban-vihar-agartala",
+    "name": "Benuban Vihar (Venuban Vihar)",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Buddhist monastery and shrine in the Kunjaban area about 2 km north of Agartala, housing metal idols of Buddha and Bodhisattva originally from Burma/Myanmar. Peaceful green grounds; celebrates Buddha Purnima with fervour.",
+    "coordinates": {
+      "lat": 23.852,
+      "lon": 91.283
+    },
+    "tags": ["buddhist", "monastery", "vihar", "kunjaban"],
+    "facts": [
+      "District: West Tripura",
+      "Also spelled Venuban or Venuvan Vihar",
+      "Idols of Myanmar origin",
+      "Sources: tourism guides, Tripura Tourism"
+    ]
+  },
+  {
+    "id": "gedu-mian-mosque-agartala",
+    "name": "Gedu Mian Mosque",
+    "state": "Tripura",
+    "category": "spiritual",
+    "description": "Historic mosque in Agartala associated with the city's cultural and religious landscape, listed among official tourist attractions in the capital reflecting the multi-faith heritage of Tripura.",
+    "tags": ["mosque", "islamic", "heritage", "agartala"],
+    "facts": [
+      "District: West Tripura",
+      "Listed on official Tripura places of interest",
+      "Part of Agartala's diverse religious sites",
+      "Sources: tripura.gov.in"
+    ]
+  },
+  {
+    "id": "akhaura-icp-agartala",
+    "name": "Akhaura Integrated Check Post (ICP)",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Major India-Bangladesh border check post near Agartala facilitating passenger and trade movement. Strategic gateway on the western border, important for cross-border connectivity and local economy.",
+    "coordinates": {
+      "lat": 23.8386,
+      "lon": 91.2544
+    },
+    "tags": ["border", "icp", "bangladesh", "gateway"],
+    "facts": [
+      "District: West Tripura",
+      "Key land border post with Bangladesh",
+      "Supports passenger and goods traffic",
+      "Sources: official border and tourism references"
+    ]
+  },
+  {
+    "id": "agartala-town-west-tripura",
+    "name": "Agartala Town",
+    "state": "Tripura",
+    "category": "other",
+    "description": "Capital of Tripura and headquarters of West Tripura district. Historic seat of the Manikya dynasty, commercial and administrative hub with royal palaces, temples, markets, airport and rail connectivity, serving as the primary gateway to the state's attractions.",
+    "coordinates": {
+      "lat": 23.8315,
+      "lon": 91.2868
+    },
+    "tags": ["capital", "headquarters", "gateway", "urban"],
+    "facts": [
+      "District: West Tripura (HQ)",
+      "Maharaja Bir Bikram Airport (IXA) and Agartala Railway Station",
+      "Named after the legendary king Agarta",
+      "Sources: official district and Wikipedia"
+    ]
+  }
+]
