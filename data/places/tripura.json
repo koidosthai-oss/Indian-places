@@ -1,1 +1,20 @@
-PLACEHOLDER_FOR_CONTENT
+[
+  {
+    "id": "ujjayanta-palace-agartala",
+    "name": "Ujjayanta Palace",
+    "state": "Tripura",
+    "category": "heritage",
+    "description": "Former royal palace of the Manikya dynasty built by Maharaja Radha Kishore Manikya between 1899 and 1901, now housing the Tripura State Museum. Features mixed Indo-Saracenic and European architecture with three domes, the central one 86 feet high, set amid Mughal-style gardens and lakes in the heart of Agartala.",
+    "coordinates": {
+      "lat": 23.8374,
+      "lon": 91.2827
+    },
+    "tags": ["palace", "museum", "royal", "manikya", "tagore"],
+    "facts": [
+      "District: West Tripura (Agartala)",
+      "Name given by Rabindranath Tagore",
+      "Housed State Legislative Assembly until 2011",
+      "Sources: westtripura.nic.in, Wikipedia"
+    ]
+  }
+]
