@@ -1,1 +1,325 @@
-PLACEHOLDER_WILL_REPLACE
+[
+  {
+    "id": "north-lakhimpur-town",
+    "name": "North Lakhimpur Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Lakhimpur on the north bank of the Brahmaputra, serving as the administrative, educational and commercial hub and a key gateway to Arunachal Pradesh via Lilabari Airport and NH-15.",
+    "coordinates": {
+      "lat": 27.2363,
+      "lon": 94.0958
+    },
+    "tags": ["town", "headquarters", "gateway", "airport"],
+    "facts": [
+      "Headquarters of Lakhimpur district, formed as a separate unit after Dhemaji was carved out.",
+      "Nearest airport is Lilabari (about 8-10 km), with rail connections via North Lakhimpur station.",
+      "Name derived from 'Lakhimi' (paddy/Lakshmi) reflecting agricultural prosperity."
+    ]
+  },
+  {
+    "id": "maghnowa-doul",
+    "name": "Maghnowa Doul",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "17th-century Ahom-era Devi temple (also called Phulbari Doul) dedicated to Goddess Kali, an octagonal brick structure about 75 feet high with sculptures, located near Maghnowa Beel and protected as a state archaeological monument.",
+    "coordinates": {
+      "lat": 26.9585,
+      "lon": 93.7985
+    },
+    "tags": ["ahom", "temple", "devi", "archaeology", "heritage"],
+    "facts": [
+      "Constructed during the reign of Swargadeo Rudra Singha around 1705 (some sources note earlier).",
+      "State-protected monument; surface has multiple sculptures of Hindu deities.",
+      "Situated east of the Pichola River in Phulbari/Maghnowa village area."
+    ]
+  },
+  {
+    "id": "pobha-milroy-wildlife-sanctuary",
+    "name": "Pobha (Milroy) Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary covering about 49 sq km in the floodplains near the Subansiri and Brahmaputra, established primarily to protect the Asiatic wild water buffalo (Bubalus arnee); also supports elephants, deer and migratory birds. Formerly known as Milroy Buffalo Sanctuary.",
+    "coordinates": {
+      "lat": 27.05,
+      "lon": 94.0
+    },
+    "tags": ["wildlife", "buffalo", "wetland", "sanctuary"],
+    "facts": [
+      "Created for conservation of wild water buffalo; area approximately 49 square kilometres.",
+      "Located about 20-30 km south of North Lakhimpur town on the northern bank floodplains.",
+      "Important wetland complex and bird area (Pabho Reserve Forest KBA)."
+    ]
+  },
+  {
+    "id": "letekupukhuri",
+    "name": "Letekupukhuri",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic site and pond near Narayanpur recognised as the birthplace of Mahapurush Srimanta Madhabdev, the great Vaishnavite saint and associate of Srimanta Sankardev; a place of pilgrimage for Assamese Vaishnavites.",
+    "coordinates": {
+      "lat": 27.0308,
+      "lon": 93.8631
+    },
+    "tags": ["spiritual", "vaishnavite", "madhabdev", "pilgrimage"],
+    "facts": [
+      "Birthplace of Sri Sri Madhabdev, one of the key figures of the Neo-Vaishnavite movement in Assam.",
+      "Located about 15 km from Narayanpur town.",
+      "Associated with traditional Namghar and religious gatherings."
+    ]
+  },
+  {
+    "id": "basudev-than",
+    "name": "Basudev Than (Narua Satra)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite satra and temple dedicated to Lord Vishnu (Basudev) near Dhakuakhana, originally established in the 14th century by Chutia king Satyanarayan and later associated with the Sankardeva tradition; known for festivals like Raas and Palnaam.",
+    "coordinates": {
+      "lat": 27.2263,
+      "lon": 94.2994
+    },
+    "tags": ["satra", "vaishnavite", "vishnu", "heritage", "spiritual"],
+    "facts": [
+      "Established around 1392 CE during Chutia rule; shifted/re-established in 17th century.",
+      "Located in Gossain Chapari area near Dhakuakhana subdivision.",
+      "Important centre for traditional Assamese Vaishnavite culture and festivals."
+    ]
+  },
+  {
+    "id": "kakoi-reserve-forest",
+    "name": "Kakoi Reserve Forest and Valley",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Reserve forest (established 1927) and riverside picnic valley in the foothills bordering Arunachal Pradesh, featuring tropical semi-evergreen vegetation, Kakoi River, and recent records of clouded leopard; popular for nature walks and picnics.",
+    "coordinates": {
+      "lat": 27.345,
+      "lon": 94.065
+    },
+    "tags": ["nature", "forest", "picnic", "wildlife", "foothills"],
+    "facts": [
+      "Declared reserve forest in 1927 under Lakhimpur Range; shares boundary with Arunachal Pradesh.",
+      "About 19-25 km from North Lakhimpur; near Lilabari.",
+      "Camera traps have recorded clouded leopard; supports diverse flora and fauna."
+    ]
+  },
+  {
+    "id": "bordoibam-bilmukh-bird-sanctuary",
+    "name": "Bordoibam Bilmukh Bird Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Small wetland bird sanctuary (about 11.25 sq km) shared between Lakhimpur and Dhemaji districts, an Important Bird Area supporting migratory and resident waterbirds including whistling teal, lesser adjutant stork and various jacanas.",
+    "coordinates": {
+      "lat": 27.33,
+      "lon": 94.34
+    },
+    "tags": ["wildlife", "birds", "wetland", "iba"],
+    "facts": [
+      "Declared in 1996; area approximately 11.25 square kilometres.",
+      "Shared with Dhemaji district; important for waterbirds.",
+      "Located near the Subansiri riverine areas."
+    ]
+  },
+  {
+    "id": "subansiri-river-lakhimpur",
+    "name": "Subansiri River (Lakhimpur section)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Major tributary of the Brahmaputra flowing through Lakhimpur district, forming the eastern boundary in parts and offering scenic river views, confluences and floodplain landscapes popular for nature observation.",
+    "coordinates": {
+      "lat": 27.15,
+      "lon": 94.25
+    },
+    "tags": ["river", "nature", "brahmaputra", "scenic"],
+    "facts": [
+      "One of the major tributaries of the Brahmaputra originating in Tibet/Arunachal.",
+      "Defines parts of the Lakhimpur-Dhemaji boundary.",
+      "Supports local fisheries and floodplain ecology."
+    ]
+  },
+  {
+    "id": "lilabari-airport",
+    "name": "Lilabari Airport",
+    "state": "Assam",
+    "category": "other",
+    "description": "Regional airport (also known as North Lakhimpur Airport) serving Lakhimpur and nearby areas of Assam and Arunachal Pradesh, located about 8-10 km from North Lakhimpur town.",
+    "coordinates": {
+      "lat": 27.2955,
+      "lon": 94.0976
+    },
+    "tags": ["airport", "transport", "gateway"],
+    "facts": [
+      "Nearest airport for Lakhimpur district; currently served by regional flights.",
+      "Located near Lilabari, approximately 5-10 km from district headquarters.",
+      "Important connectivity point for Upper Assam and Arunachal travel."
+    ]
+  },
+  {
+    "id": "padumoni-than",
+    "name": "Padumoni Than",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Traditional Assamese temple/than (place of worship) near North Lakhimpur, listed among official places of interest, associated with local religious and cultural practices.",
+    "coordinates": {
+      "lat": 27.25,
+      "lon": 94.1
+    },
+    "tags": ["spiritual", "temple", "than", "cultural"],
+    "facts": [
+      "Mentioned in district tourism and Wikivoyage as a visit-worthy temple.",
+      "Located not far from North Lakhimpur town along the national highway.",
+      "Part of the network of local thans and namghars in the district."
+    ]
+  },
+  {
+    "id": "dibrugarh-town",
+    "name": "Dibrugarh Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters and economic hub of Upper Assam, known as the Tea City of India for its vast tea estates; located on the southern bank of the Brahmaputra with airport, railway and industrial significance including oil and gas.",
+    "coordinates": {
+      "lat": 27.48,
+      "lon": 94.91
+    },
+    "tags": ["town", "headquarters", "tea", "gateway"],
+    "facts": [
+      "Headquarters of Dibrugarh district in Upper Assam Division.",
+      "Major tea production centre contributing significantly to Assam's output.",
+      "Served by Mohanbari Airport and broad-gauge railway; gateway to Arunachal Pradesh."
+    ]
+  },
+  {
+    "id": "bogibeel-bridge",
+    "name": "Bogibeel Bridge",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "India's longest combined road-cum-rail bridge (4.94 km) over the Brahmaputra, connecting Dibrugarh on the south bank to Dhemaji on the north; inaugurated in 2018, it features a double rail line on the lower deck and a 3-lane road on the upper deck.",
+    "coordinates": {
+      "lat": 27.4086,
+      "lon": 94.7603
+    },
+    "tags": ["bridge", "heritage", "engineering", "brahmaputra"],
+    "facts": [
+      "Longest rail-cum-road bridge in India; construction began in 2002, opened December 2018.",
+      "Strategic link reducing travel time to Upper Assam and Arunachal Pradesh.",
+      "Bogibeel Ghat nearby supports river tourism and cruises."
+    ]
+  },
+  {
+    "id": "jagannath-temple-dibrugarh",
+    "name": "Jagannath Temple (Srikshetra Dham)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Large modern replica of the Puri Jagannath Temple, built in 2014 in Odisha style with red stone, standing about 85 feet high near Khanikar and Mahatma Gandhi Park; features multiple shrines, yajna kund and intricate carvings.",
+    "coordinates": {
+      "lat": 27.4364,
+      "lon": 94.9314
+    },
+    "tags": ["spiritual", "temple", "jagannath", "replica"],
+    "facts": [
+      "Constructed in 2014 by Sri Sri Jagannath Cultural Trust; second-largest Jagannath temple after Puri.",
+      "Located about 6-7 km from Dibrugarh city centre on the Tinsukia bypass.",
+      "Hosts Rath Yatra and other festivals; open for devotees and visitors."
+    ]
+  },
+  {
+    "id": "namphake-village",
+    "name": "Namphake Village",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Largest Tai Phake settlement in Assam near Naharkatia on the banks of the Burhi Dihing River, featuring a 1850 Buddhist monastery with golden Buddha statue, Mucalinda Tank, pagoda, Ashoka pillar and traditional stilt houses; preserves Tai culture, language and Theravada Buddhism.",
+    "coordinates": {
+      "lat": 27.2827,
+      "lon": 95.3666
+    },
+    "tags": ["offbeat", "village", "buddhist", "tai-phake", "culture"],
+    "facts": [
+      "Tai Phake community migrated from Myanmar's Shan region in the 18th century; monastery established 1850.",
+      "About 37 km from Dibrugarh and 5-6 km from Naharkatia; known for Poi-Nen-Chi festival.",
+      "Eco-tourism with river views, traditional cuisine and cultural immersion."
+    ]
+  },
+  {
+    "id": "raidongia-doul",
+    "name": "Raidongia Doul",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "18th-century Ahom brick temple (doul) in Lejai-Kalakhowa area, octagonal in plan with polygonal sikhara, built around 1750 by Swargadeo Pramatta Singha; originally a Devi temple, now associated with Shiva worship, with sculpted niches.",
+    "coordinates": {
+      "lat": 27.2825,
+      "lon": 94.7928
+    },
+    "tags": ["heritage", "ahom", "temple", "doul", "archaeology"],
+    "facts": [
+      "Constructed during the reign of Swargadeo Pramatta Singha (1744-1751).",
+      "Located about 22-30 km from Dibrugarh in Larua Mouza; height approximately 12.8 metres.",
+      "State-protected historical monument with multi-arched niches containing stone sculptures."
+    ]
+  },
+  {
+    "id": "jokai-reserve-forest",
+    "name": "Jokai Reserve Forest and Botanical Garden",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Broadleaf reserve forest covering about 800 hectares near Dibrugarh, home to the Jokai Botanical Garden cum Germplasm Centre with orchids, medicinal plants and rainforest specimens; supports diverse birds including migratory species and lowland tropical fauna.",
+    "coordinates": {
+      "lat": 27.3633,
+      "lon": 94.9070
+    },
+    "tags": ["nature", "forest", "botanical", "birds", "eco"],
+    "facts": [
+      "Located about 12 km south of Dibrugarh town; includes Sahitya Manishi Upaban and orchid house.",
+      "Rich in medicinal and aromatic plants; approx. 25 varieties of orchids.",
+      "Popular for birdwatching, nature walks and picnics; several forest villages within."
+    ]
+  },
+  {
+    "id": "dehing-patkai-national-park",
+    "name": "Dehing Patkai National Park",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Lowland rainforest national park (Amazon of the East) spanning about 232 sq km across Dibrugarh and Tinsukia districts, declared in 2021 from earlier sanctuary; dipterocarp-dominated forest with high biodiversity including elephants, rare mammals, reptiles and over 200 bird species. Entry via Joypur/Soraipung ranges in Dibrugarh.",
+    "coordinates": {
+      "lat": 27.331,
+      "lon": 95.526
+    },
+    "tags": ["wildlife", "rainforest", "national-park", "biodiversity"],
+    "facts": [
+      "Declared wildlife sanctuary in 2004 and national park in 2021; largest lowland rainforest in India.",
+      "Shared with Tinsukia district; Joypur range entry in Dibrugarh near Naharkatia.",
+      "Part of Dehing Patkai Landscape extending to Arunachal Pradesh; supports Project Elephant."
+    ]
+  },
+  {
+    "id": "bezor-doul",
+    "name": "Bezor Doul",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "Late medieval Ahom brick temple with octagonal garbhagriha in Bezor Pathar area, built by a traditional physician (Bez) who received land from the Ahom king; state-protected monument associated with Vishnu worship.",
+    "coordinates": {
+      "lat": 27.1557,
+      "lon": 94.7734
+    },
+    "tags": ["heritage", "ahom", "temple", "doul", "archaeology"],
+    "facts": [
+      "Datable to late Ahom period; land granted to a Chung khel Bez for medical service to royalty.",
+      "Located about 50 km from Dibrugarh city, near Dimow/Moran area.",
+      "Recognized as state-protected archaeological site with thick walls and octagonal plan."
+    ]
+  },
+  {
+    "id": "tipam-phake-village",
+    "name": "Tipam Phake Village (Tipam Fakial)",
+    "state": "Assam",
+    "category": "offbeat",
+    "description": "Tai Phake Buddhist village near Naharkatia, established around 1835 with a 1850 monastery; preserves unique Tai customs, language, cuisine and architecture including traditional stilt houses, serving as an eco-cultural tourism site.",
+    "coordinates": {
+      "lat": 27.2775,
+      "lon": 95.4083
+    },
+    "tags": ["offbeat", "village", "buddhist", "tai-phake", "culture"],
+    "facts": [
+      "Village established 1835, monastery 1850; about 18 km from Naharkatia and 58 km from Dibrugarh.",
+      "Home to Tai Phake community with Theravada Buddhist traditions.",
+      "Linked to early Ahom history and Chaolung Sukapha associations; welcoming for cultural visits."
+    ]
+  }
+]
