@@ -1,1 +1,172 @@
-PLACEHOLDER_TO_BE_REPLACED_WITH_FULL_LAKHIMPUR_AND_PRIOR
+[
+  {
+    "id": "north-lakhimpur-town",
+    "name": "North Lakhimpur Town",
+    "state": "Assam",
+    "category": "other",
+    "description": "District headquarters of Lakhimpur on the north bank of the Brahmaputra, serving as the administrative, educational and commercial hub and a key gateway to Arunachal Pradesh via Lilabari Airport and NH-15.",
+    "coordinates": {
+      "lat": 27.2363,
+      "lon": 94.0958
+    },
+    "tags": ["town", "headquarters", "gateway", "airport"],
+    "facts": [
+      "Headquarters of Lakhimpur district, formed as a separate unit after Dhemaji was carved out.",
+      "Nearest airport is Lilabari (about 8-10 km), with rail connections via North Lakhimpur station.",
+      "Name derived from 'Lakhimi' (paddy/Lakshmi) reflecting agricultural prosperity."
+    ]
+  },
+  {
+    "id": "maghnowa-doul",
+    "name": "Maghnowa Doul",
+    "state": "Assam",
+    "category": "heritage",
+    "description": "17th-century Ahom-era Devi temple (also called Phulbari Doul) dedicated to Goddess Kali, an octagonal brick structure about 75 feet high with sculptures, located near Maghnowa Beel and protected as a state archaeological monument.",
+    "coordinates": {
+      "lat": 26.9585,
+      "lon": 93.7985
+    },
+    "tags": ["ahom", "temple", "devi", "archaeology", "heritage"],
+    "facts": [
+      "Constructed during the reign of Swargadeo Rudra Singha around 1705 (some sources note earlier).",
+      "State-protected monument; surface has multiple sculptures of Hindu deities.",
+      "Situated east of the Pichola River in Phulbari/Maghnowa village area."
+    ]
+  },
+  {
+    "id": "pobha-milroy-wildlife-sanctuary",
+    "name": "Pobha (Milroy) Wildlife Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Wildlife sanctuary covering about 49 sq km in the floodplains near the Subansiri and Brahmaputra, established primarily to protect the Asiatic wild water buffalo (Bubalus arnee); also supports elephants, deer and migratory birds. Formerly known as Milroy Buffalo Sanctuary.",
+    "coordinates": {
+      "lat": 27.05,
+      "lon": 94.0
+    },
+    "tags": ["wildlife", "buffalo", "wetland", "sanctuary"],
+    "facts": [
+      "Created for conservation of wild water buffalo; area approximately 49 square kilometres.",
+      "Located about 20-30 km south of North Lakhimpur town on the northern bank floodplains.",
+      "Important wetland complex and bird area (Pabho Reserve Forest KBA)."
+    ]
+  },
+  {
+    "id": "letekupukhuri",
+    "name": "Letekupukhuri",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic site and pond near Narayanpur recognised as the birthplace of Mahapurush Srimanta Madhabdev, the great Vaishnavite saint and associate of Srimanta Sankardev; a place of pilgrimage for Assamese Vaishnavites.",
+    "coordinates": {
+      "lat": 27.0308,
+      "lon": 93.8631
+    },
+    "tags": ["spiritual", "vaishnavite", "madhabdev", "pilgrimage"],
+    "facts": [
+      "Birthplace of Sri Sri Madhabdev, one of the key figures of the Neo-Vaishnavite movement in Assam.",
+      "Located about 15 km from Narayanpur town.",
+      "Associated with traditional Namghar and religious gatherings."
+    ]
+  },
+  {
+    "id": "basudev-than",
+    "name": "Basudev Than (Narua Satra)",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Historic Vaishnavite satra and temple dedicated to Lord Vishnu (Basudev) near Dhakuakhana, originally established in the 14th century by Chutia king Satyanarayan and later associated with the Sankardeva tradition; known for festivals like Raas and Palnaam.",
+    "coordinates": {
+      "lat": 27.2263,
+      "lon": 94.2994
+    },
+    "tags": ["satra", "vaishnavite", "vishnu", "heritage", "spiritual"],
+    "facts": [
+      "Established around 1392 CE during Chutia rule; shifted/re-established in 17th century.",
+      "Located in Gossain Chapari area near Dhakuakhana subdivision.",
+      "Important centre for traditional Assamese Vaishnavite culture and festivals."
+    ]
+  },
+  {
+    "id": "kakoi-reserve-forest",
+    "name": "Kakoi Reserve Forest and Valley",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Reserve forest (established 1927) and riverside picnic valley in the foothills bordering Arunachal Pradesh, featuring tropical semi-evergreen vegetation, Kakoi River, and recent records of clouded leopard; popular for nature walks and picnics.",
+    "coordinates": {
+      "lat": 27.345,
+      "lon": 94.065
+    },
+    "tags": ["nature", "forest", "picnic", "wildlife", "foothills"],
+    "facts": [
+      "Declared reserve forest in 1927 under Lakhimpur Range; shares boundary with Arunachal Pradesh.",
+      "About 19-25 km from North Lakhimpur; near Lilabari.",
+      "Camera traps have recorded clouded leopard; supports diverse flora and fauna."
+    ]
+  },
+  {
+    "id": "bordoibam-bilmukh-bird-sanctuary",
+    "name": "Bordoibam Bilmukh Bird Sanctuary",
+    "state": "Assam",
+    "category": "wildlife",
+    "description": "Small wetland bird sanctuary (about 11.25 sq km) shared between Lakhimpur and Dhemaji districts, an Important Bird Area supporting migratory and resident waterbirds including whistling teal, lesser adjutant stork and various jacanas.",
+    "coordinates": {
+      "lat": 27.33,
+      "lon": 94.34
+    },
+    "tags": ["wildlife", "birds", "wetland", "iba"],
+    "facts": [
+      "Declared in 1996; area approximately 11.25 square kilometres.",
+      "Shared with Dhemaji district; important for waterbirds.",
+      "Located near the Subansiri riverine areas."
+    ]
+  },
+  {
+    "id": "subansiri-river-lakhimpur",
+    "name": "Subansiri River (Lakhimpur section)",
+    "state": "Assam",
+    "category": "nature",
+    "description": "Major tributary of the Brahmaputra flowing through Lakhimpur district, forming the eastern boundary in parts and offering scenic river views, confluences and floodplain landscapes popular for nature observation.",
+    "coordinates": {
+      "lat": 27.15,
+      "lon": 94.25
+    },
+    "tags": ["river", "nature", "brahmaputra", "scenic"],
+    "facts": [
+      "One of the major tributaries of the Brahmaputra originating in Tibet/Arunachal.",
+      "Defines parts of the Lakhimpur-Dhemaji boundary.",
+      "Supports local fisheries and floodplain ecology."
+    ]
+  },
+  {
+    "id": "lilabari-airport",
+    "name": "Lilabari Airport",
+    "state": "Assam",
+    "category": "other",
+    "description": "Regional airport (also known as North Lakhimpur Airport) serving Lakhimpur and nearby areas of Assam and Arunachal Pradesh, located about 8-10 km from North Lakhimpur town.",
+    "coordinates": {
+      "lat": 27.2955,
+      "lon": 94.0976
+    },
+    "tags": ["airport", "transport", "gateway"],
+    "facts": [
+      "Nearest airport for Lakhimpur district; currently served by regional flights.",
+      "Located near Lilabari, approximately 5-10 km from district headquarters.",
+      "Important connectivity point for Upper Assam and Arunachal travel."
+    ]
+  },
+  {
+    "id": "padumoni-than",
+    "name": "Padumoni Than",
+    "state": "Assam",
+    "category": "spiritual",
+    "description": "Traditional Assamese temple/than (place of worship) near North Lakhimpur, listed among official places of interest, associated with local religious and cultural practices.",
+    "coordinates": {
+      "lat": 27.25,
+      "lon": 94.1
+    },
+    "tags": ["spiritual", "temple", "than", "cultural"],
+    "facts": [
+      "Mentioned in district tourism and Wikivoyage as a visit-worthy temple.",
+      "Located not far from North Lakhimpur town along the national highway.",
+      "Part of the network of local thans and namghars in the district."
+    ]
+  }
+]
